@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "github-readme",
+  "part": "はじめる",
+  "goal": "作品名・遊び方・作者と素材をREADMEに書ける。",
+  "term": "README",
+  "definition": "リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。",
+  "sequence": [
+    "何の作品かを書く",
+    "遊び方を書く",
+    "作者と素材を書く"
+  ],
+  "practice": "足りない2項目を埋めて、足りない数を0にする。",
+  "question": "初めて見る人が、まず知りたいことは何？",
+  "rubric": "READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。",
+  "project": "practice/readme.sb3",
+  "annotations": {
+    "practice-5": {
+      "links": [
+        {
+          "label": "GitHub Docs：READMEについて",
+          "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+        },
+        {
+          "label": "GitHub Docs：Markdownの基本",
+          "url": "https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+        }
+      ]
+    }
+  }
+}

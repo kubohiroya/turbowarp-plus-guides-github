@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "id": "github-ssh",
+  "part": "一緒に使う",
+  "goal": "登録する鍵と、人に渡してはいけない鍵を見分けられる。",
+  "term": "SSH鍵",
+  "definition": "接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。",
+  "sequence": [
+    "鍵の組を作る",
+    "公開鍵だけを登録する",
+    "接続を試す"
+  ],
+  "practice": "登録する公開鍵を変え、手元の秘密鍵と組にする。",
+  "question": "GitHubに登録するのは、どちらの鍵？",
+  "rubric": "二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。",
+  "project": "practice/ssh.sb3",
+  "title": "SSH鍵を使う",
+  "summary": "秘密鍵と公開鍵の役割を知り、外部のGitからGitHubに接続します。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "ターミナルのGitで送ろうとしたら、「Permission denied (publickey)」だって。"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "GitHubが、だれからの接続か確かめられなかったんだね。鍵を見てみよう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "SSH鍵は二つで一組。公開鍵はGitHubに登録し、秘密鍵は自分のコンピューターから出さないよ。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "どっちのファイルか、どう見分けるの？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "よくある名前なら、「id_ed25519.pub」が公開鍵で、「.pub」が付かない「id_ed25519」が秘密鍵。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "Plus EditorのGitHub接続を使うなら、SSH鍵はなくても大丈夫。ターミナルなど、外部のGitで使うときに用意しよう。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "手元の秘密鍵は「鍵A」。GitHubには「鍵B」が登録されている。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "エラーと同じ表示だ。組が違うんだね。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "GitHubの公開鍵を「鍵A」に変えよう。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "接続できた！"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "本物は「ssh-keygen」で鍵を作り、「.pub」の中身をGitHubのSettingsの「SSH and GPG keys」に登録するよ。最後に「ssh -T git@github.com」で試そう。",
+          "links": [
+            {
+              "label": "GitHub Docs：鍵を作る",
+              "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent"
+            },
+            {
+              "label": "GitHub Docs：公開鍵を登録する",
+              "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account"
+            },
+            {
+              "label": "GitHub Docs：接続を試す",
+              "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection"
+            }
+          ]
+        },
+        {
+          "id": "practice-6",
+          "actor": "pura",
+          "text": "初めてつなぐと、相手が本物か聞かれる。GitHubが公開しているフィンガープリントと同じか、確かめてから進もう。"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "友だちも送れるように、秘密鍵をコピーして渡せばいい？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "それはだめ。秘密鍵を持つ人は、モコとして接続できてしまう。友だちは自分の鍵を作って、共同編集者になろう。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "もし秘密鍵を見せたり送ったりしたら、GitHubから対応する公開鍵を削除して、新しい鍵を作ろう。学校のコンピューターでは、使ってよいか先生に確かめてね。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-ssh-0.svg",
+      "title": "SSH鍵を使う",
+      "description": "登録する鍵と、人に渡してはいけない鍵を見分けられる。",
+      "captions": [
+        "鍵の組を作る",
+        "公開鍵だけを登録する",
+        "接続を試す"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-ssh-1.svg",
+      "title": "SSH鍵",
+      "description": "接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。",
+      "captions": [
+        "SSH鍵",
+        "接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。",
+        "登録する鍵と、人に渡してはいけない鍵を見分けられる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-ssh-2.svg",
+      "title": "SSH鍵を使うの操作",
+      "description": "登録する公開鍵を変え、手元の秘密鍵と組にする。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "登録する公開鍵を変え、手元の秘密鍵と組にする。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-ssh-3.svg",
+      "title": "GitHubに登録するのは、どちらの鍵？",
+      "description": "二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。",
+      "captions": [
+        "GitHubに登録するのは、どちらの鍵？",
+        "接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。",
+        "二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。"
+      ]
+    }
+  ]
+}

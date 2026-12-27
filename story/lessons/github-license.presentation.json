@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "github-license",
+  "part": "はじめる",
+  "goal": "ライセンスがない場合とある場合の違いを説明できる。",
+  "term": "ライセンス",
+  "definition": "作品を使う、直す、配るときの条件を、作者が示したもの。",
+  "sequence": [
+    "使ってよい範囲を考える",
+    "条件に合うライセンスを選ぶ",
+    "LICENSEを置く"
+  ],
+  "practice": "ライセンスを3通りに変え、改造して配る条件を比べる。",
+  "question": "公開してあれば、自由に改造して配っていい？",
+  "rubric": "公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。",
+  "project": "practice/license.sb3",
+  "annotations": {
+    "practice-7": {
+      "links": [
+        {
+          "label": "GitHub Docs：リポジトリのライセンス",
+          "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository"
+        },
+        {
+          "label": "Choose a License（英語）",
+          "url": "https://choosealicense.com/"
+        },
+        {
+          "label": "クリエイティブ・コモンズ",
+          "url": "https://creativecommons.jp/licenses/"
+        }
+      ]
+    }
+  }
+}

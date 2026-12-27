@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "id": "github-template",
+  "part": "はじめる",
+  "goal": "テンプレートとフォークを目的に合わせて選べる。",
+  "term": "テンプレートリポジトリ",
+  "definition": "フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。",
+  "sequence": [
+    "ひな形を選ぶ",
+    "自分のリポジトリを作る",
+    "名前やREADMEを書き換える"
+  ],
+  "practice": "フォークとテンプレートで、最初の履歴を比べる。",
+  "question": "新しい作品を始めるなら、どちらを選ぶ？",
+  "rubric": "最初の履歴と目的の違いから、使い分けを説明できる。",
+  "project": "practice/template.sb3",
+  "title": "テンプレートから始める",
+  "summary": "決まったフォルダーや設定を使って、新しい作品を始めます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "作品を作るたびに、フォルダーとREADMEとLICENSEを用意するのが大変。"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "毎回同じ準備をするなら、ひな形にしておこう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "テンプレートリポジトリからは、同じフォルダーとファイルを持つ新しいリポジトリを作れるよ。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "フォークとは違うの？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "フォークは元の履歴ごと引き継ぐ。元の作品に変更を提案したいときに便利。テンプレートは、新しい作品を始めるためのものだよ。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "まず「フォーク」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "元の履歴をすべて引き継いでいる。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "作り方を「テンプレート」に変えて、比べてみて。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "コミット1個から始まった。まっさらな作品みたい！"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "本物は、テンプレートのページで「Use this template」から「Create a new repository」を選ぶよ。",
+          "links": [
+            {
+              "label": "GitHub Docs：テンプレートから作成",
+              "url": "https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template"
+            },
+            {
+              "label": "GitHub Docs：テンプレートを作る",
+              "url": "https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-template-repository"
+            }
+          ]
+        },
+        {
+          "id": "practice-6",
+          "actor": "pura",
+          "text": "自分のリポジトリをひな形にするなら、Settingsで「Template repository」にチェックを付ける。"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "できたら、すぐ作り始めていい？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "先に、作品名、README、LICENSEの作者名を自分の作品に合わせよう。ひな形のままだと、別の作品の説明が残ってしまう。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "ひな形を後で直しても、もう作ったリポジトリには自動では届かないことも覚えておいてね。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-template-0.svg",
+      "title": "テンプレートから始める",
+      "description": "テンプレートとフォークを目的に合わせて選べる。",
+      "captions": [
+        "ひな形を選ぶ",
+        "自分のリポジトリを作る",
+        "名前やREADMEを書き換える"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-template-1.svg",
+      "title": "テンプレートリポジトリ",
+      "description": "フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。",
+      "captions": [
+        "テンプレートリポジトリ",
+        "フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。",
+        "テンプレートとフォークを目的に合わせて選べる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-template-2.svg",
+      "title": "テンプレートから始めるの操作",
+      "description": "フォークとテンプレートで、最初の履歴を比べる。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "フォークとテンプレートで、最初の履歴を比べる。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-template-3.svg",
+      "title": "新しい作品を始めるなら、どちらを選ぶ？",
+      "description": "最初の履歴と目的の違いから、使い分けを説明できる。",
+      "captions": [
+        "新しい作品を始めるなら、どちらを選ぶ？",
+        "フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。",
+        "最初の履歴と目的の違いから、使い分けを説明できる。"
+      ]
+    }
+  ]
+}

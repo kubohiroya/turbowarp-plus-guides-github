@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "github-education",
+  "part": "一緒に使う",
+  "goal": "申し込みの条件と準備するものを自分で確かめられる。",
+  "term": "GitHub Education",
+  "definition": "学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。",
+  "sequence": [
+    "条件を確かめる",
+    "在学を示すものを用意する",
+    "申し込んで結果を待つ"
+  ],
+  "practice": "証明を用意した場合と、まだの場合を比べる。",
+  "question": "13歳以上で在学中。ほかに何が必要？",
+  "rubric": "条件、必要な書類、家の人や先生に相談することを挙げられる。",
+  "project": "practice/education.sb3",
+  "annotations": {
+    "practice-5": {
+      "links": [
+        {
+          "label": "GitHub Docs：学生として申し込む",
+          "url": "https://docs.github.com/ja/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student"
+        },
+        {
+          "label": "GitHub Docs：うまくいかないとき",
+          "url": "https://docs.github.com/ja/education/about-github-education/github-education-for-students/solving-problems-with-your-github-education-access"
+        }
+      ]
+    }
+  }
+}

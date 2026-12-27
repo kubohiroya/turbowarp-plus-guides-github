@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "github-repository",
+  "part": "はじめる",
+  "goal": "見せたい相手に合う公開範囲を選べる。",
+  "term": "公開範囲",
+  "definition": "リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。",
+  "sequence": [
+    "名前を決める",
+    "公開範囲を選ぶ",
+    "見せたい人が開けるか確かめる"
+  ],
+  "practice": "公開範囲と招待を変え、だれが見られるかを比べる。",
+  "question": "非公開のまま友だちに見せるには、何をすればいい？",
+  "rubric": "PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。",
+  "project": "practice/repository.sb3",
+  "annotations": {
+    "practice-7": {
+      "links": [
+        {
+          "label": "GitHub Docs：新しいリポジトリの作成",
+          "url": "https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository"
+        },
+        {
+          "label": "GitHub Docs：公開範囲の設定",
+          "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility"
+        }
+      ]
+    }
+  }
+}

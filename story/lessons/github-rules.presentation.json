@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "github-rules",
+  "part": "一緒に使う",
+  "goal": "承認と検査の条件から、マージできるか判断できる。",
+  "term": "ルールセット",
+  "definition": "ブランチを変更するときに守る条件を、リポジトリに設定する機能。",
+  "sequence": [
+    "仲間を招待する",
+    "承認と検査を条件にする",
+    "そろってからマージする"
+  ],
+  "practice": "承認の数と検査を変え、マージできる条件を見つける。",
+  "question": "検査は成功。承認は0。マージできる？",
+  "rubric": "承認と検査の両方が必要な理由を説明できる。",
+  "project": "practice/rules.sb3",
+  "annotations": {
+    "practice-7": {
+      "links": [
+        {
+          "label": "GitHub Docs：共同編集者を招待する",
+          "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository"
+        },
+        {
+          "label": "GitHub Docs：ルールセットについて",
+          "url": "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets"
+        },
+        {
+          "label": "Git教室：Issueからマージまで",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/talk-lessons/"
+        }
+      ]
+    }
+  }
+}

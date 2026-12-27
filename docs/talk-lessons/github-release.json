@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "id": "github-release",
+  "part": "公開する",
+  "goal": "変更の種類に合う版の番号を付けられる。",
+  "term": "リリース",
+  "definition": "ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。",
+  "sequence": [
+    "配る状態を決める",
+    "版の番号と説明を付ける",
+    "ファイルを添えて公開する"
+  ],
+  "practice": "1.2.3から、変更の種類ごとに次の番号を確かめる。",
+  "question": "不具合を直しただけなら、どの番号を増やす？",
+  "rubric": "三つの番号の意味と、受け取る人に必要な説明を言える。",
+  "project": "practice/release.sb3",
+  "title": "リリースで配る",
+  "summary": "版の番号と説明を付けて、完成した作品を配ります。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "「最新版.sb3」と「本当の最新版.sb3」、どっちを渡したっけ？"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "番号を付けて、配った版を後から見つけられるようにしよう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "リリースは、タグという目印に、説明と配るファイルを付けたものだよ。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "番号はどう決めるの？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "よくあるのは「1.2.3」のような三つの数字。左から、前と互換性がない変更、機能の追加、不具合の修正で増やすよ。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "左の数字を増やしたら、その右は0に戻す。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "今は1.2.3。変更の種類は「修正」だよ。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "v1.2.4になった。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "「機能追加」に変えると、どうなるかな？ 先に予想してね。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "v1.3.0！ 最後の数字は0に戻るんだ。"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "最後に「互換性なし」。前のセーブデータが使えなくなるような変更だよ。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "v2.0.0だね。"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "作品がGitHubにつながっていれば、「ファイル」メニューの「リリース…」から準備できるよ。変わったことを書いて、SB3を添えよう。",
+          "point": "editor.fileMenu",
+          "links": [
+            {
+              "label": "GitHub Docs：リリースを管理する",
+              "url": "https://docs.github.com/ja/repositories/releasing-projects-on-github/managing-releases-in-a-repository"
+            },
+            {
+              "label": "機能ガイド：リリース",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#release"
+            },
+            {
+              "label": "セマンティック バージョニング",
+              "url": "https://semver.org/lang/ja/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "リリースした後で間違いを見つけたら、ファイルだけ差し替える？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "同じ番号で中身が違うと、また迷ってしまう。直して、新しい番号で出そう。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "公開する前に、添えるファイルを開き直して、最初から遊べるかも確かめてね。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-release-0.svg",
+      "title": "リリースで配る",
+      "description": "変更の種類に合う版の番号を付けられる。",
+      "captions": [
+        "配る状態を決める",
+        "版の番号と説明を付ける",
+        "ファイルを添えて公開する"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-release-1.svg",
+      "title": "リリース",
+      "description": "ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。",
+      "captions": [
+        "リリース",
+        "ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。",
+        "変更の種類に合う版の番号を付けられる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-release-2.svg",
+      "title": "リリースで配るの操作",
+      "description": "1.2.3から、変更の種類ごとに次の番号を確かめる。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "1.2.3から、変更の種類ごとに次の番号を確かめる。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-release-3.svg",
+      "title": "不具合を直しただけなら、どの番号を増やす？",
+      "description": "三つの番号の意味と、受け取る人に必要な説明を言える。",
+      "captions": [
+        "不具合を直しただけなら、どの番号を増やす？",
+        "ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。",
+        "三つの番号の意味と、受け取る人に必要な説明を言える。"
+      ]
+    }
+  ]
+}

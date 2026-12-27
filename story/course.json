@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "github",
+  "title": "プラとモコのGitHub活用講座",
+  "summary": "リポジトリの作成から公開、共同制作まで、GitHubの機能を小さな実習で確かめます。",
+  "lessons": [
+    {
+      "id": "github-repository",
+      "source": "lessons/github-repository.k4.yml",
+      "presentation": "lessons/github-repository.presentation.json"
+    },
+    {
+      "id": "github-readme",
+      "source": "lessons/github-readme.k4.yml",
+      "presentation": "lessons/github-readme.presentation.json"
+    },
+    {
+      "id": "github-license",
+      "source": "lessons/github-license.k4.yml",
+      "presentation": "lessons/github-license.presentation.json"
+    },
+    {
+      "id": "github-template",
+      "source": "lessons/github-template.k4.yml",
+      "presentation": "lessons/github-template.presentation.json"
+    },
+    {
+      "id": "github-release",
+      "source": "lessons/github-release.k4.yml",
+      "presentation": "lessons/github-release.presentation.json"
+    },
+    {
+      "id": "github-pages",
+      "source": "lessons/github-pages.k4.yml",
+      "presentation": "lessons/github-pages.presentation.json"
+    },
+    {
+      "id": "github-wiki",
+      "source": "lessons/github-wiki.k4.yml",
+      "presentation": "lessons/github-wiki.presentation.json"
+    },
+    {
+      "id": "github-rules",
+      "source": "lessons/github-rules.k4.yml",
+      "presentation": "lessons/github-rules.presentation.json"
+    },
+    {
+      "id": "github-ssh",
+      "source": "lessons/github-ssh.k4.yml",
+      "presentation": "lessons/github-ssh.presentation.json"
+    },
+    {
+      "id": "github-education",
+      "source": "lessons/github-education.k4.yml",
+      "presentation": "lessons/github-education.presentation.json"
+    }
+  ]
+}

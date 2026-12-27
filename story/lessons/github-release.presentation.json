@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "github-release",
+  "part": "公開する",
+  "goal": "変更の種類に合う版の番号を付けられる。",
+  "term": "リリース",
+  "definition": "ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。",
+  "sequence": [
+    "配る状態を決める",
+    "版の番号と説明を付ける",
+    "ファイルを添えて公開する"
+  ],
+  "practice": "1.2.3から、変更の種類ごとに次の番号を確かめる。",
+  "question": "不具合を直しただけなら、どの番号を増やす？",
+  "rubric": "三つの番号の意味と、受け取る人に必要な説明を言える。",
+  "project": "practice/release.sb3",
+  "annotations": {
+    "practice-7": {
+      "links": [
+        {
+          "label": "GitHub Docs：リリースを管理する",
+          "url": "https://docs.github.com/ja/repositories/releasing-projects-on-github/managing-releases-in-a-repository"
+        },
+        {
+          "label": "機能ガイド：リリース",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#release"
+        },
+        {
+          "label": "セマンティック バージョニング",
+          "url": "https://semver.org/lang/ja/"
+        }
+      ]
+    }
+  }
+}

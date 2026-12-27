@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "github-ssh",
+  "part": "一緒に使う",
+  "goal": "登録する鍵と、人に渡してはいけない鍵を見分けられる。",
+  "term": "SSH鍵",
+  "definition": "接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。",
+  "sequence": [
+    "鍵の組を作る",
+    "公開鍵だけを登録する",
+    "接続を試す"
+  ],
+  "practice": "登録する公開鍵を変え、手元の秘密鍵と組にする。",
+  "question": "GitHubに登録するのは、どちらの鍵？",
+  "rubric": "二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。",
+  "project": "practice/ssh.sb3",
+  "annotations": {
+    "practice-5": {
+      "links": [
+        {
+          "label": "GitHub Docs：鍵を作る",
+          "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent"
+        },
+        {
+          "label": "GitHub Docs：公開鍵を登録する",
+          "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account"
+        },
+        {
+          "label": "GitHub Docs：接続を試す",
+          "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection"
+        }
+      ]
+    }
+  }
+}

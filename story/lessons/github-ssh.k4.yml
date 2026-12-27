@@ -1,0 +1,145 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+
+kamishibai: "4.0"
+stage: {width: 480, height: 360, mode: short, fit: contain}
+presentation:
+  layout: chat
+  history: true
+  chatTitle: プラとモコ
+  speakers:
+    Pura: {name: プラ, side: left}
+    Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
+variables:
+  title: SSH鍵を使う
+  summary: 秘密鍵と公開鍵の役割を知り、外部のGitからGitHubに接続します。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show: {skin: PuraExplain, x: -85, y: -95, scale: 22}
+    - Moko.show: {skin: MokoThink, x: 85, y: -95, scale: 22}
+    - Heading.show: {skin: Heading, x: 0, y: 146, scale: 100}
+    - Heading.setText: {style: heading, text: {interpolate: {join: [{variable: title}, {join: ["\n1 ", {variable: motivation_title}]}]}}}
+    - Moko.say:
+        styles: [moko]
+        anchor: motivation-1
+        text: "ターミナルのGitで送ろうとしたら、「Permission denied (publickey)」だって。"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: motivation-2
+        text: "GitHubが、だれからの接続か確かめられなかったんだね。鍵を見てみよう。"
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show: {skin: PuraExplain, x: -85, y: -95, scale: 22}
+    - Moko.show: {skin: MokoThink, x: 85, y: -95, scale: 22}
+    - Heading.show: {skin: Heading, x: 0, y: 146, scale: 100}
+    - Heading.setText: {style: heading, text: {interpolate: {join: [{variable: title}, {join: ["\n2 ", {variable: feature_title}]}]}}}
+    - Pura.say:
+        styles: [pura]
+        anchor: feature-1
+        text: "SSH鍵は二つで一組。公開鍵はGitHubに登録し、秘密鍵は自分のコンピューターから出さないよ。"
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        anchor: feature-2
+        text: "どっちのファイルか、どう見分けるの？"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: feature-3
+        text: "よくある名前なら、「id_ed25519.pub」が公開鍵で、「.pub」が付かない「id_ed25519」が秘密鍵。"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: feature-4
+        text: "Plus EditorのGitHub接続を使うなら、SSH鍵はなくても大丈夫。ターミナルなど、外部のGitで使うときに用意しよう。"
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show: {skin: PuraExplain, x: -85, y: -95, scale: 22}
+    - Moko.show: {skin: MokoThink, x: 85, y: -95, scale: 22}
+    - Heading.show: {skin: Heading, x: 0, y: 146, scale: 100}
+    - Heading.setText: {style: heading, text: {interpolate: {join: [{variable: title}, {join: ["\n3 ", {variable: practice_title}]}]}}}
+    - Pura.say:
+        styles: [pura]
+        anchor: practice-1
+        point: {block: puraSend}
+        text: "手元の秘密鍵は「鍵A」。GitHubには「鍵B」が登録されている。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        anchor: practice-2
+        text: "エラーと同じ表示だ。組が違うんだね。"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: practice-3
+        point: {block: edit, input: VALUE}
+        text: "GitHubの公開鍵を「鍵A」に変えよう。"
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        anchor: practice-4
+        text: "接続できた！"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: practice-5
+        text: "本物は「ssh-keygen」で鍵を作り、「.pub」の中身をGitHubのSettingsの「SSH and GPG keys」に登録するよ。最後に「ssh -T git@github.com」で試そう。"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: practice-6
+        text: "初めてつなぐと、相手が本物か聞かれる。GitHubが公開しているフィンガープリントと同じか、確かめてから進もう。"
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show: {skin: PuraExplain, x: -85, y: -95, scale: 22}
+    - Moko.show: {skin: MokoThink, x: 85, y: -95, scale: 22}
+    - Heading.show: {skin: Heading, x: 0, y: 146, scale: 100}
+    - Heading.setText: {style: heading, text: {interpolate: {join: [{variable: title}, {join: ["\n4 ", {variable: more_title}]}]}}}
+    - Moko.say:
+        styles: [moko]
+        anchor: more-1
+        text: "友だちも送れるように、秘密鍵をコピーして渡せばいい？"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: more-2
+        text: "それはだめ。秘密鍵を持つ人は、モコとして接続できてしまう。友だちは自分の鍵を作って、共同編集者になろう。"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: more-3
+        text: "もし秘密鍵を見せたり送ったりしたら、GitHubから対応する公開鍵を削除して、新しい鍵を作ろう。学校のコンピューターでは、使ってよいか先生に確かめてね。"
+        waitFor: advance
+bubbleStyles:
+  pura: {fillColor: "#cfe2ff"}
+  moko: {fillColor: "#d3f1c8"}
+textStyles:
+  heading: {background: "#343c78", color: "#ffffff", size: 115, align: center}
+assets:
+  PuraExplain: {kind: costume, target: Pura, name: PuraExplain}
+  MokoThink: {kind: costume, target: Moko, name: MokoThink}
+  board: {kind: backdrop, name: board}
+  Heading: {kind: costume, target: Heading, name: Heading}
+actors: {Pura: PuraExplain, Moko: MokoThink, Heading: Heading}
+cover: {backdrop: board}
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

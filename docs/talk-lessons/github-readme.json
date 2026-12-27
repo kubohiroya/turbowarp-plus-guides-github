@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "id": "github-readme",
+  "part": "はじめる",
+  "goal": "作品名・遊び方・作者と素材をREADMEに書ける。",
+  "term": "README",
+  "definition": "リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。",
+  "sequence": [
+    "何の作品かを書く",
+    "遊び方を書く",
+    "作者と素材を書く"
+  ],
+  "practice": "足りない2項目を埋めて、足りない数を0にする。",
+  "question": "初めて見る人が、まず知りたいことは何？",
+  "rubric": "READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。",
+  "project": "practice/readme.sb3",
+  "title": "READMEを書く",
+  "summary": "作品を開いた人が最初に読む説明を、Markdownで書きます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "リポジトリは見てもらえたけど、「これ、どうやって遊ぶの？」って聞かれた。"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "ファイルが並んでいるだけだと、何の作品か分からないもんね。入り口に説明を置こう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "README.mdという名前のファイルを置くと、リポジトリを開いたときに中身が表示されるよ。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "「.md」って何？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "Markdownという書き方のしるしだよ。行の先頭に「# 」を付けると見出し、「- 」を付けると箇条書きになる。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "まずは三つ。作品名、遊び方、作者と素材。これで初めての人も困りにくい。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "実習のREADMEには、まだ作品名しかない。2行目を「遊び方」に変えよう。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "3行目は「作者と素材」だね。",
+          "point": {
+            "block": "edit2",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "できたら、「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "足りない数が0になって、「はじめての人にも伝わる」になった！"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "本物のREADMEは、作品のフォルダーに置いてコミットし、GitHubに送るよ。GitHubの画面で直接書いたときは、手元にも取り込んでね。",
+          "links": [
+            {
+              "label": "GitHub Docs：READMEについて",
+              "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+            },
+            {
+              "label": "GitHub Docs：Markdownの基本",
+              "url": "https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "操作を変えたら、READMEはどうするの？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "作品と一緒に直そう。古い説明は、説明がないより困ることもあるからね。"
+        },
+        {
+          "id": "more-3",
+          "actor": "moko",
+          "text": "矢印キーからスペースキーに変えたから、遊び方もすぐ直すよ。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-readme-0.svg",
+      "title": "READMEを書く",
+      "description": "作品名・遊び方・作者と素材をREADMEに書ける。",
+      "captions": [
+        "何の作品かを書く",
+        "遊び方を書く",
+        "作者と素材を書く"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-readme-1.svg",
+      "title": "README",
+      "description": "リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。",
+      "captions": [
+        "README",
+        "リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。",
+        "作品名・遊び方・作者と素材をREADMEに書ける。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-readme-2.svg",
+      "title": "READMEを書くの操作",
+      "description": "足りない2項目を埋めて、足りない数を0にする。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "足りない2項目を埋めて、足りない数を0にする。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-readme-3.svg",
+      "title": "初めて見る人が、まず知りたいことは何？",
+      "description": "READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。",
+      "captions": [
+        "初めて見る人が、まず知りたいことは何？",
+        "リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。",
+        "READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。"
+      ]
+    }
+  ]
+}

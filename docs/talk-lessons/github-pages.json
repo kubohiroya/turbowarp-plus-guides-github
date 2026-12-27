@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "id": "github-pages",
+  "part": "公開する",
+  "goal": "公開元のブランチとフォルダーを正しく選べる。",
+  "term": "GitHub Pages",
+  "definition": "リポジトリのHTMLなどを、Webサイトとして公開する機能。",
+  "sequence": [
+    "index.htmlを用意する",
+    "公開元を選ぶ",
+    "別のブラウザーで開いて確かめる"
+  ],
+  "practice": "公開するフォルダーを、index.htmlの場所に合わせる。",
+  "question": "index.htmlを置いたのに見つからない。どこを調べる？",
+  "rubric": "index.htmlの場所と公開元の関係を説明できる。",
+  "project": "practice/pages.sb3",
+  "title": "Pagesで見せる",
+  "summary": "リポジトリのファイルから、作品を紹介するWebサイトを公開します。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "ファイルをダウンロードしなくても、リンクを開くだけで遊べたらいいのに。"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "作品をHTMLにして、GitHub Pagesで公開すればできるよ。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "GitHub Pagesは、リポジトリのファイルをWebサイトとして見せる機能。入り口には「index.html」を置く。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "どのファイルを見せるか、どう決めるの？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "ブランチと、フォルダーを選ぶよ。フォルダーは、いちばん上の「/」か「/docs」。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "無料のプランで使えるのは、公開リポジトリだけだよ。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "実習では、index.htmlは「/docs」にある。まず、そのまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "「作品のページが見つからない」だって。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "公開するフォルダーを、index.htmlがある「/docs」に合わせよう。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "今度は表示された！"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "本物は、Settingsの「Pages」で「Deploy from a branch」を選び、ブランチとフォルダーを決めて「Save」を押すよ。",
+          "links": [
+            {
+              "label": "GitHub Docs：公開元を設定する",
+              "url": "https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+            },
+            {
+              "label": "GitHub Docs：Pagesのクイックスタート",
+              "url": "https://docs.github.com/ja/pages/quickstart"
+            }
+          ]
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "すぐ開いたら、まだ見られなかった。"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "公開には少し時間がかかる。Actionsの画面で進み具合を見られるから、終わってから開き直そう。"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "pura",
+          "text": "プランによっては非公開のリポジトリからも公開できるけど、サイトはふつうインターネットのだれでも見られるよ。"
+        },
+        {
+          "id": "more-2",
+          "actor": "moko",
+          "text": "リポジトリがPrivateでも、サイトは秘密じゃないんだね。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "そう。公開するフォルダーに、見せたくないファイルが入っていないか確かめよう。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-pages-0.svg",
+      "title": "Pagesで見せる",
+      "description": "公開元のブランチとフォルダーを正しく選べる。",
+      "captions": [
+        "index.htmlを用意する",
+        "公開元を選ぶ",
+        "別のブラウザーで開いて確かめる"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-pages-1.svg",
+      "title": "GitHub Pages",
+      "description": "リポジトリのHTMLなどを、Webサイトとして公開する機能。",
+      "captions": [
+        "GitHub Pages",
+        "リポジトリのHTMLなどを、Webサイトとして公開する機能。",
+        "公開元のブランチとフォルダーを正しく選べる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-pages-2.svg",
+      "title": "Pagesで見せるの操作",
+      "description": "公開するフォルダーを、index.htmlの場所に合わせる。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "公開するフォルダーを、index.htmlの場所に合わせる。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-pages-3.svg",
+      "title": "index.htmlを置いたのに見つからない。どこを調べる？",
+      "description": "index.htmlの場所と公開元の関係を説明できる。",
+      "captions": [
+        "index.htmlを置いたのに見つからない。どこを調べる？",
+        "リポジトリのHTMLなどを、Webサイトとして公開する機能。",
+        "index.htmlの場所と公開元の関係を説明できる。"
+      ]
+    }
+  ]
+}

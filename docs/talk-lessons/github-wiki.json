@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "id": "github-wiki",
+  "part": "公開する",
+  "goal": "README・Wiki・Issueを内容で使い分けられる。",
+  "term": "Wiki",
+  "definition": "リポジトリに付けられる、複数ページの資料をまとめる場所。",
+  "sequence": [
+    "READMEは短い入り口",
+    "Wikiは詳しい資料",
+    "Issueは直したいこと"
+  ],
+  "practice": "3種類の内容の置き場所を比べる。",
+  "question": "READMEが長くなりすぎたら、どうする？",
+  "rubric": "三つの置き場所の違いを、自分の作品の例で説明できる。",
+  "project": "practice/wiki.sb3",
+  "title": "Wikiにまとめる",
+  "summary": "長い説明や資料を、READMEから分けて整理します。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "READMEに全ステージの攻略を書いたら、遊び方が見つからなくなった。"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "入り口の説明と、詳しい資料を分けよう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "Wikiには、長い説明を何ページにも分けて置けるよ。攻略、キャラクターの設定、作り方の記録に向いている。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "Issueに書くのとは違う？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "Issueは、直したいことや、やることを一つずつ話し合って、終わったら閉じる場所。Wikiは読み返す資料だよ。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "無料のプランでWikiを使えるのは、公開リポジトリだけだよ。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "まず「最初の説明」の置き場所を見てみよう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "READMEだね。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "「長い攻略資料」に変えると？",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "Wikiになった。"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "「直したい不具合」も試そう。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "これはIssue！"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "本物は、リポジトリの「Wiki」タブから最初のページを作るよ。タブがなければ、Settingsで有効になっているか確かめて。",
+          "links": [
+            {
+              "label": "GitHub Docs：Wikiについて",
+              "url": "https://docs.github.com/ja/communities/documenting-your-project-with-wikis/about-wikis"
+            },
+            {
+              "label": "GitHub Docs：Wikiを編集する",
+              "url": "https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "Wikiはだれでも書き換えられるの？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "はじめは、リポジトリに書き込める人だけ。公開リポジトリでは、だれでも編集できる設定にも変えられるよ。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "Wikiの履歴は、作品とは別に残る。作品の版と必ずそろえたい説明は、リポジトリの中に置こう。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-wiki-0.svg",
+      "title": "Wikiにまとめる",
+      "description": "README・Wiki・Issueを内容で使い分けられる。",
+      "captions": [
+        "READMEは短い入り口",
+        "Wikiは詳しい資料",
+        "Issueは直したいこと"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-wiki-1.svg",
+      "title": "Wiki",
+      "description": "リポジトリに付けられる、複数ページの資料をまとめる場所。",
+      "captions": [
+        "Wiki",
+        "リポジトリに付けられる、複数ページの資料をまとめる場所。",
+        "README・Wiki・Issueを内容で使い分けられる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-wiki-2.svg",
+      "title": "Wikiにまとめるの操作",
+      "description": "3種類の内容の置き場所を比べる。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "3種類の内容の置き場所を比べる。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-wiki-3.svg",
+      "title": "READMEが長くなりすぎたら、どうする？",
+      "description": "三つの置き場所の違いを、自分の作品の例で説明できる。",
+      "captions": [
+        "READMEが長くなりすぎたら、どうする？",
+        "リポジトリに付けられる、複数ページの資料をまとめる場所。",
+        "三つの置き場所の違いを、自分の作品の例で説明できる。"
+      ]
+    }
+  ]
+}

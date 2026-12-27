@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "id": "github-rules",
+  "part": "一緒に使う",
+  "goal": "承認と検査の条件から、マージできるか判断できる。",
+  "term": "ルールセット",
+  "definition": "ブランチを変更するときに守る条件を、リポジトリに設定する機能。",
+  "sequence": [
+    "仲間を招待する",
+    "承認と検査を条件にする",
+    "そろってからマージする"
+  ],
+  "practice": "承認の数と検査を変え、マージできる条件を見つける。",
+  "question": "検査は成功。承認は0。マージできる？",
+  "rubric": "承認と検査の両方が必要な理由を説明できる。",
+  "project": "practice/rules.sb3",
+  "title": "仲間とルールを決める",
+  "summary": "共同編集者を招待し、mainに入れる前の確認を決めます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "二人で作り始めたら、確認していない変更がmainに入って、ネコが動かなくなった！"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "責めるより、間違いが入りにくい仕組みを作ろう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "一緒に作る人は、共同編集者として招待するよ。相手が招待を受けると、書き込めるようになる。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "ルールセットでは、mainに入れる前に「だれかの承認」や「検査の成功」を必要にできる。"
+        },
+        {
+          "id": "feature-3",
+          "actor": "moko",
+          "text": "口で約束するだけじゃなくて、GitHubが止めてくれるんだ。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "無料のプランでルールセットを使えるのは、公開リポジトリだけ。使えないときは、チームの約束として守ろう。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "今は承認が0、検査は失敗。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "承認が足りなくてマージできない。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "承認の数を「1」に変えよう。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "次は「検査が通っていない」で止まった。"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "検査を「成功」に変えて、もう一度。",
+          "point": {
+            "block": "edit2",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "両方そろって、マージできる！"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "本物は、招待はSettingsの「Collaborators」、ルールは「Rules」の「Rulesets」で決めるよ。",
+          "links": [
+            {
+              "label": "GitHub Docs：共同編集者を招待する",
+              "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository"
+            },
+            {
+              "label": "GitHub Docs：ルールセットについて",
+              "url": "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets"
+            },
+            {
+              "label": "Git教室：Issueからマージまで",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/talk-lessons/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "一人で作っているときも、承認を1にする？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "自分のPRは自分では承認できないから、進めなくなってしまう。一人なら、まず検査だけを条件にするといいよ。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "Issueを作り、ブランチを分け、PRを確認してマージする手順は、Git教室で練習できるよ。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-rules-0.svg",
+      "title": "仲間とルールを決める",
+      "description": "承認と検査の条件から、マージできるか判断できる。",
+      "captions": [
+        "仲間を招待する",
+        "承認と検査を条件にする",
+        "そろってからマージする"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-rules-1.svg",
+      "title": "ルールセット",
+      "description": "ブランチを変更するときに守る条件を、リポジトリに設定する機能。",
+      "captions": [
+        "ルールセット",
+        "ブランチを変更するときに守る条件を、リポジトリに設定する機能。",
+        "承認と検査の条件から、マージできるか判断できる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-rules-2.svg",
+      "title": "仲間とルールを決めるの操作",
+      "description": "承認の数と検査を変え、マージできる条件を見つける。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "承認の数と検査を変え、マージできる条件を見つける。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-rules-3.svg",
+      "title": "検査は成功。承認は0。マージできる？",
+      "description": "承認と検査の両方が必要な理由を説明できる。",
+      "captions": [
+        "検査は成功。承認は0。マージできる？",
+        "ブランチを変更するときに守る条件を、リポジトリに設定する機能。",
+        "承認と検査の両方が必要な理由を説明できる。"
+      ]
+    }
+  ]
+}

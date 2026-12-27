@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "course": "github",
+  "app": {
+    "formatVersion": 1,
+    "repository": "kubohiroya/turbowarp-kamishibai-app",
+    "version": "4.0.125",
+    "tag": "v4.0.125",
+    "commit": "e9e8f4cca059603774ad18e94694f6333cf7bc64",
+    "publishedAt": "2026-12-23T05:17:56Z",
+    "sourceIdentity": "sha256:e5f5323c4eded8bae4c17b0446dff2dacd124f0dbe36509ef933fbe5bce01bef",
+    "artifact": {
+      "filename": "kamishibai-4.0.125.sb3",
+      "sha256": "41216f148cad44a91e1a484471dd8b42ab291ad82409a95f6f75582e6e996553",
+      "size": 1815967,
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.125/kamishibai-4.0.125.sb3"
+    }
+  },
+  "artifacts": [
+    {
+      "filename": "github-repository-4.0.sb3",
+      "bytes": 83938,
+      "sha256": "97bd0bb7c0752a72a123c96f34322128a83f1de385572a5cbec970bc6e2f973c",
+      "source": "story/lessons/github-repository.k4.yml",
+      "sourceSha256": "1ca20e313fa8f9b72d5baa3f9fd5ea2bf9ad7437f342234930b754f2c96b9d1e",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-readme-4.0.sb3",
+      "bytes": 83619,
+      "sha256": "b0ca4ec55cc70208802ea15a5f608e9820e8cddddeade6782d7e5f10c60131c5",
+      "source": "story/lessons/github-readme.k4.yml",
+      "sourceSha256": "801ada86404653ebe989d3e9ca93e6e15de417cd98aef594a948246b73727d29",
+      "sections": 4,
+      "speeches": 14,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-license-4.0.sb3",
+      "bytes": 83837,
+      "sha256": "dd5cb6561fc56a29ae09a0532bb9a12eadc1a820633a38a2935b7a368253b4c1",
+      "source": "story/lessons/github-license.k4.yml",
+      "sourceSha256": "e86ec626296d0653237025c50f5cec3d03875c767f83332c48b4a99427fa78ff",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-template-4.0.sb3",
+      "bytes": 83304,
+      "sha256": "b6177bec298621d153004d43271f7a639eeebb4cefd4d5df16b588b8c1fff141",
+      "source": "story/lessons/github-template.k4.yml",
+      "sourceSha256": "8e484e25db6aa2bf682f9bb40abe4a7eedbbeddecf7d5a6a497e7715a40ab78e",
+      "sections": 4,
+      "speeches": 14,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-release-4.0.sb3",
+      "bytes": 84059,
+      "sha256": "941411b314b410fafb6c2a7013c9a05f5b87ed04347e23bdf3c7ffeccd7a8bb0",
+      "source": "story/lessons/github-release.k4.yml",
+      "sourceSha256": "560a614e753e40868dd5d7f631b7d146d0ccb4dcd10612eab12c045ebadae160",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-pages-4.0.sb3",
+      "bytes": 83542,
+      "sha256": "b29b4076b9065da02419b0b43b7f5ccb801424e9940a0d7ed676fe2bdc4be8bd",
+      "source": "story/lessons/github-pages.k4.yml",
+      "sourceSha256": "fccdb1e8ee623285d1b6986323124f1b82960c79d2d7a1b0b0a38e37245fdc7f",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-wiki-4.0.sb3",
+      "bytes": 83530,
+      "sha256": "2279b3dd05b07a6fd2bd41eafb024b0a20005bcfa2d2edccfa7b6ba8666f26d5",
+      "source": "story/lessons/github-wiki.k4.yml",
+      "sourceSha256": "35cc4c57b0efbbf7684a01acbd409844440dd634ce5468193e50b43ca678fd8c",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-rules-4.0.sb3",
+      "bytes": 83738,
+      "sha256": "09d075148ecfc6995ca15f181d253bec3e496476956692e74f93c3ebc7019b60",
+      "source": "story/lessons/github-rules.k4.yml",
+      "sourceSha256": "6dc4f6b030a76da9be48f82c01465818fe1412058ac3ff645fcd1c3bc60e20cc",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-ssh-4.0.sb3",
+      "bytes": 83677,
+      "sha256": "51c0cacdc102cd936e9b967e718f51008d8f282f141a1a0f44caa093e024d0d5",
+      "source": "story/lessons/github-ssh.k4.yml",
+      "sourceSha256": "ee5569baf571afd1385263cfb625680dda6053e188f70a24cd33793cd2592912",
+      "sections": 4,
+      "speeches": 15,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-education-4.0.sb3",
+      "bytes": 84005,
+      "sha256": "2f943ba0e756dc749df26e4f6223061b29a2b6455f775246bad211232154f6cb",
+      "source": "story/lessons/github-education.k4.yml",
+      "sourceSha256": "0e339d71e66b719771647126cdd0a6e3d59e92a567e3d217928090efaf577c62",
+      "sections": 4,
+      "speeches": 15,
+      "targets": [
+        "Stage",
+        "GitHubの実習",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    }
+  ],
+  "formatVersion": 1,
+  "title": "プラとモコのGitHub活用講座",
+  "runtime": {
+    "version": "4.0.125",
+    "baseSha256": "41216f148cad44a91e1a484471dd8b42ab291ad82409a95f6f75582e6e996553",
+    "runtimeSha256": "49ab89efd48e8fe6dda276b8fd4ffd6d75e716d12ecb5f64d3b4889db2158483",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.125/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "requiredCapability": "direct-story-start-v1"
+  }
+}

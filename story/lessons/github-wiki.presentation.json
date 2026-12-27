@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "github-wiki",
+  "part": "公開する",
+  "goal": "README・Wiki・Issueを内容で使い分けられる。",
+  "term": "Wiki",
+  "definition": "リポジトリに付けられる、複数ページの資料をまとめる場所。",
+  "sequence": [
+    "READMEは短い入り口",
+    "Wikiは詳しい資料",
+    "Issueは直したいこと"
+  ],
+  "practice": "3種類の内容の置き場所を比べる。",
+  "question": "READMEが長くなりすぎたら、どうする？",
+  "rubric": "三つの置き場所の違いを、自分の作品の例で説明できる。",
+  "project": "practice/wiki.sb3",
+  "annotations": {
+    "practice-7": {
+      "links": [
+        {
+          "label": "GitHub Docs：Wikiについて",
+          "url": "https://docs.github.com/ja/communities/documenting-your-project-with-wikis/about-wikis"
+        },
+        {
+          "label": "GitHub Docs：Wikiを編集する",
+          "url": "https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages"
+        }
+      ]
+    }
+  }
+}

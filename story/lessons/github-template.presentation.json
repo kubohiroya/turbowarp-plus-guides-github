@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "github-template",
+  "part": "はじめる",
+  "goal": "テンプレートとフォークを目的に合わせて選べる。",
+  "term": "テンプレートリポジトリ",
+  "definition": "フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。",
+  "sequence": [
+    "ひな形を選ぶ",
+    "自分のリポジトリを作る",
+    "名前やREADMEを書き換える"
+  ],
+  "practice": "フォークとテンプレートで、最初の履歴を比べる。",
+  "question": "新しい作品を始めるなら、どちらを選ぶ？",
+  "rubric": "最初の履歴と目的の違いから、使い分けを説明できる。",
+  "project": "practice/template.sb3",
+  "annotations": {
+    "practice-5": {
+      "links": [
+        {
+          "label": "GitHub Docs：テンプレートから作成",
+          "url": "https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template"
+        },
+        {
+          "label": "GitHub Docs：テンプレートを作る",
+          "url": "https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-template-repository"
+        }
+      ]
+    }
+  }
+}

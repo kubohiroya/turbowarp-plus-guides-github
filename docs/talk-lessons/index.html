@@ -1,0 +1,492 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>プラとモコのGitHub活用講座</title><link rel="stylesheet" href="../guide.css"><turbowarp-plus-header family-only data-guide-family><a href="https://kubohiroya.github.io/turbowarp-plus-packages/" style="display:block;padding:.5rem 1rem;font:600 .92rem/1.6 system-ui,sans-serif">TurboWarp Plus</a></turbowarp-plus-header><script type="module" data-guide-family src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script><main><div role="navigation" aria-label="上位の目次" data-guide-up style="display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;margin:0 0 1rem;font:600 .92rem/2 system-ui,sans-serif"><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a data-catalog href="../index.html">講座トップ</a></div><header><h1>プラとモコのGitHub活用講座</h1><p>リポジトリの作成から公開、共同制作まで、GitHubの機能を小さな実習で確かめます。</p><nav><a href="../learning-path.html">学習パス</a>　<a href="../practice-guide.html">練習環境・短縮コース・確認票</a>　<a href="../glossary.html">用語索引</a></nav></header><p>「単元を開く」でPlus Editorの会話と実習コードが開きます。拡張の提供元を確認し、信頼できる場合だけ実行してください。ステージをクリックして会話を進め、図はクリックで拡大、Escで閉じます。実習では右上の「ステージ」に切り替え、コードの左上にある「実習スタートを送る」をクリックします。「チャット」で会話に戻れます。緑の旗で会話をやり直せます。結果だけを大きく見るには、単元の説明から実習のみの作品を開きます。</p><nav><a href="#p1">はじめる</a>　<a href="#p2">公開する</a>　<a href="#p3">一緒に使う</a></nav><link rel="stylesheet" href="diagram-index.css">
+    <section id="diagram-index" aria-labelledby="di-title">
+        <h2 id="di-title">動く図解目次</h2>
+        <div class="di-tools" hidden>
+            <div role="group" aria-label="図解の切り口" class="di-tabs"><button type="button" data-category="0" aria-pressed="true">仕組み</button><button type="button" data-category="1" aria-pressed="false">用語</button><button type="button" data-category="2" aria-pressed="false">Plus Editorの操作</button><button type="button" data-category="3" aria-pressed="false">FAQ</button></div><div class="di-filter">
+        <label>分野 <select><option value="">すべての分野</option><option>はじめる</option><option>公開する</option><option>一緒に使う</option></select></label>
+        <input type="search" aria-label="単元を検索" placeholder="単元名やキーワードで検索">
+        <span role="status"></span></div>
+        </div>
+        <ul class="di-grid"><li class="di-card" data-topic="はじめる">
+            <div class="di-sub"><span>01</span>はじめる</div>
+            <h3>リポジトリを作る</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">見せたい相手に合う公開範囲を選べる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-repository-4.0.sb3" data-di-project="../work/github-repository-4.0.sb3" target="_blank" rel="noopener" aria-label="単元01　リポジトリを作るを開く">単元01<span class="di-name" hidden>　リポジトリを作る</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-01" aria-label="単元01の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="はじめる">
+            <div class="di-sub"><span>02</span>はじめる</div>
+            <h3>READMEを書く</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">作品名・遊び方・作者と素材をREADMEに書ける。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-readme-4.0.sb3" data-di-project="../work/github-readme-4.0.sb3" target="_blank" rel="noopener" aria-label="単元02　READMEを書くを開く">単元02<span class="di-name" hidden>　READMEを書く</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-02" aria-label="単元02の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="はじめる">
+            <div class="di-sub"><span>03</span>はじめる</div>
+            <h3>ライセンスを選ぶ</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">ライセンスがない場合とある場合の違いを説明できる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-license-4.0.sb3" data-di-project="../work/github-license-4.0.sb3" target="_blank" rel="noopener" aria-label="単元03　ライセンスを選ぶを開く">単元03<span class="di-name" hidden>　ライセンスを選ぶ</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-03" aria-label="単元03の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="はじめる">
+            <div class="di-sub"><span>04</span>はじめる</div>
+            <h3>テンプレートから始める</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">テンプレートとフォークを目的に合わせて選べる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-template-4.0.sb3" data-di-project="../work/github-template-4.0.sb3" target="_blank" rel="noopener" aria-label="単元04　テンプレートから始めるを開く">単元04<span class="di-name" hidden>　テンプレートから始める</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-04" aria-label="単元04の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="公開する">
+            <div class="di-sub"><span>05</span>公開する</div>
+            <h3>リリースで配る</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">変更の種類に合う版の番号を付けられる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-release-4.0.sb3" data-di-project="../work/github-release-4.0.sb3" target="_blank" rel="noopener" aria-label="単元05　リリースで配るを開く">単元05<span class="di-name" hidden>　リリースで配る</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-05" aria-label="単元05の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="公開する">
+            <div class="di-sub"><span>06</span>公開する</div>
+            <h3>Pagesで見せる</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">公開元のブランチとフォルダーを正しく選べる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-pages-4.0.sb3" data-di-project="../work/github-pages-4.0.sb3" target="_blank" rel="noopener" aria-label="単元06　Pagesで見せるを開く">単元06<span class="di-name" hidden>　Pagesで見せる</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-06" aria-label="単元06の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="公開する">
+            <div class="di-sub"><span>07</span>公開する</div>
+            <h3>Wikiにまとめる</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">README・Wiki・Issueを内容で使い分けられる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-wiki-4.0.sb3" data-di-project="../work/github-wiki-4.0.sb3" target="_blank" rel="noopener" aria-label="単元07　Wikiにまとめるを開く">単元07<span class="di-name" hidden>　Wikiにまとめる</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-07" aria-label="単元07の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="一緒に使う">
+            <div class="di-sub"><span>08</span>一緒に使う</div>
+            <h3>仲間とルールを決める</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">承認と検査の条件から、マージできるか判断できる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-rules-4.0.sb3" data-di-project="../work/github-rules-4.0.sb3" target="_blank" rel="noopener" aria-label="単元08　仲間とルールを決めるを開く">単元08<span class="di-name" hidden>　仲間とルールを決める</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-08" aria-label="単元08の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="一緒に使う">
+            <div class="di-sub"><span>09</span>一緒に使う</div>
+            <h3>SSH鍵を使う</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">登録する鍵と、人に渡してはいけない鍵を見分けられる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-ssh-4.0.sb3" data-di-project="../work/github-ssh-4.0.sb3" target="_blank" rel="noopener" aria-label="単元09　SSH鍵を使うを開く">単元09<span class="di-name" hidden>　SSH鍵を使う</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-09" aria-label="単元09の説明を読む">説明を読む</a>
+            </div>
+        </li>
+<li class="di-card" data-topic="一緒に使う">
+            <div class="di-sub"><span>10</span>一緒に使う</div>
+            <h3>学生向けの特典を申し込む</h3>
+            <div class="di-view" hidden></div>
+            <p class="di-desc">申し込みの条件と準備するものを自分で確かめられる。</p>
+            <ol hidden></ol>
+            <div class="di-links">
+                <a class="di-unit" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-education-4.0.sb3" data-di-project="../work/github-education-4.0.sb3" target="_blank" rel="noopener" aria-label="単元10　学生向けの特典を申し込むを開く">単元10<span class="di-name" hidden>　学生向けの特典を申し込む</span>を開く <span aria-hidden="true">↗</span></a>
+                <a class="di-details" href="#chapter-10" aria-label="単元10の説明を読む">説明を読む</a>
+            </div>
+        </li></ul>
+        <script type="application/json">[[{"category":"仕組み","src":"assets/github-repository-0.svg","title":"リポジトリを作る","description":"見せたい相手に合う公開範囲を選べる。","captions":["名前を決める","公開範囲を選ぶ","見せたい人が開けるか確かめる"]},{"category":"用語","src":"assets/github-repository-1.svg","title":"公開範囲","description":"リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。","captions":["公開範囲","リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。","見せたい相手に合う公開範囲を選べる。"]},{"category":"Plus Editorの操作","src":"assets/github-repository-2.svg","title":"リポジトリを作るの操作","description":"公開範囲と招待を変え、だれが見られるかを比べる。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","公開範囲と招待を変え、だれが見られるかを比べる。"]},{"category":"FAQ","src":"assets/github-repository-3.svg","title":"非公開のまま友だちに見せるには、何をすればいい？","description":"PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。","captions":["非公開のまま友だちに見せるには、何をすればいい？","リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。","PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。"]}],[{"category":"仕組み","src":"assets/github-readme-0.svg","title":"READMEを書く","description":"作品名・遊び方・作者と素材をREADMEに書ける。","captions":["何の作品かを書く","遊び方を書く","作者と素材を書く"]},{"category":"用語","src":"assets/github-readme-1.svg","title":"README","description":"リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。","captions":["README","リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。","作品名・遊び方・作者と素材をREADMEに書ける。"]},{"category":"Plus Editorの操作","src":"assets/github-readme-2.svg","title":"READMEを書くの操作","description":"足りない2項目を埋めて、足りない数を0にする。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","足りない2項目を埋めて、足りない数を0にする。"]},{"category":"FAQ","src":"assets/github-readme-3.svg","title":"初めて見る人が、まず知りたいことは何？","description":"READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。","captions":["初めて見る人が、まず知りたいことは何？","リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。","READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。"]}],[{"category":"仕組み","src":"assets/github-license-0.svg","title":"ライセンスを選ぶ","description":"ライセンスがない場合とある場合の違いを説明できる。","captions":["使ってよい範囲を考える","条件に合うライセンスを選ぶ","LICENSEを置く"]},{"category":"用語","src":"assets/github-license-1.svg","title":"ライセンス","description":"作品を使う、直す、配るときの条件を、作者が示したもの。","captions":["ライセンス","作品を使う、直す、配るときの条件を、作者が示したもの。","ライセンスがない場合とある場合の違いを説明できる。"]},{"category":"Plus Editorの操作","src":"assets/github-license-2.svg","title":"ライセンスを選ぶの操作","description":"ライセンスを3通りに変え、改造して配る条件を比べる。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","ライセンスを3通りに変え、改造して配る条件を比べる。"]},{"category":"FAQ","src":"assets/github-license-3.svg","title":"公開してあれば、自由に改造して配っていい？","description":"公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。","captions":["公開してあれば、自由に改造して配っていい？","作品を使う、直す、配るときの条件を、作者が示したもの。","公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。"]}],[{"category":"仕組み","src":"assets/github-template-0.svg","title":"テンプレートから始める","description":"テンプレートとフォークを目的に合わせて選べる。","captions":["ひな形を選ぶ","自分のリポジトリを作る","名前やREADMEを書き換える"]},{"category":"用語","src":"assets/github-template-1.svg","title":"テンプレートリポジトリ","description":"フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。","captions":["テンプレートリポジトリ","フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。","テンプレートとフォークを目的に合わせて選べる。"]},{"category":"Plus Editorの操作","src":"assets/github-template-2.svg","title":"テンプレートから始めるの操作","description":"フォークとテンプレートで、最初の履歴を比べる。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","フォークとテンプレートで、最初の履歴を比べる。"]},{"category":"FAQ","src":"assets/github-template-3.svg","title":"新しい作品を始めるなら、どちらを選ぶ？","description":"最初の履歴と目的の違いから、使い分けを説明できる。","captions":["新しい作品を始めるなら、どちらを選ぶ？","フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。","最初の履歴と目的の違いから、使い分けを説明できる。"]}],[{"category":"仕組み","src":"assets/github-release-0.svg","title":"リリースで配る","description":"変更の種類に合う版の番号を付けられる。","captions":["配る状態を決める","版の番号と説明を付ける","ファイルを添えて公開する"]},{"category":"用語","src":"assets/github-release-1.svg","title":"リリース","description":"ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。","captions":["リリース","ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。","変更の種類に合う版の番号を付けられる。"]},{"category":"Plus Editorの操作","src":"assets/github-release-2.svg","title":"リリースで配るの操作","description":"1.2.3から、変更の種類ごとに次の番号を確かめる。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","1.2.3から、変更の種類ごとに次の番号を確かめる。"]},{"category":"FAQ","src":"assets/github-release-3.svg","title":"不具合を直しただけなら、どの番号を増やす？","description":"三つの番号の意味と、受け取る人に必要な説明を言える。","captions":["不具合を直しただけなら、どの番号を増やす？","ある時点の作品に版の番号と説明を付け、配るファイルをまとめたもの。","三つの番号の意味と、受け取る人に必要な説明を言える。"]}],[{"category":"仕組み","src":"assets/github-pages-0.svg","title":"Pagesで見せる","description":"公開元のブランチとフォルダーを正しく選べる。","captions":["index.htmlを用意する","公開元を選ぶ","別のブラウザーで開いて確かめる"]},{"category":"用語","src":"assets/github-pages-1.svg","title":"GitHub Pages","description":"リポジトリのHTMLなどを、Webサイトとして公開する機能。","captions":["GitHub Pages","リポジトリのHTMLなどを、Webサイトとして公開する機能。","公開元のブランチとフォルダーを正しく選べる。"]},{"category":"Plus Editorの操作","src":"assets/github-pages-2.svg","title":"Pagesで見せるの操作","description":"公開するフォルダーを、index.htmlの場所に合わせる。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","公開するフォルダーを、index.htmlの場所に合わせる。"]},{"category":"FAQ","src":"assets/github-pages-3.svg","title":"index.htmlを置いたのに見つからない。どこを調べる？","description":"index.htmlの場所と公開元の関係を説明できる。","captions":["index.htmlを置いたのに見つからない。どこを調べる？","リポジトリのHTMLなどを、Webサイトとして公開する機能。","index.htmlの場所と公開元の関係を説明できる。"]}],[{"category":"仕組み","src":"assets/github-wiki-0.svg","title":"Wikiにまとめる","description":"README・Wiki・Issueを内容で使い分けられる。","captions":["READMEは短い入り口","Wikiは詳しい資料","Issueは直したいこと"]},{"category":"用語","src":"assets/github-wiki-1.svg","title":"Wiki","description":"リポジトリに付けられる、複数ページの資料をまとめる場所。","captions":["Wiki","リポジトリに付けられる、複数ページの資料をまとめる場所。","README・Wiki・Issueを内容で使い分けられる。"]},{"category":"Plus Editorの操作","src":"assets/github-wiki-2.svg","title":"Wikiにまとめるの操作","description":"3種類の内容の置き場所を比べる。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","3種類の内容の置き場所を比べる。"]},{"category":"FAQ","src":"assets/github-wiki-3.svg","title":"READMEが長くなりすぎたら、どうする？","description":"三つの置き場所の違いを、自分の作品の例で説明できる。","captions":["READMEが長くなりすぎたら、どうする？","リポジトリに付けられる、複数ページの資料をまとめる場所。","三つの置き場所の違いを、自分の作品の例で説明できる。"]}],[{"category":"仕組み","src":"assets/github-rules-0.svg","title":"仲間とルールを決める","description":"承認と検査の条件から、マージできるか判断できる。","captions":["仲間を招待する","承認と検査を条件にする","そろってからマージする"]},{"category":"用語","src":"assets/github-rules-1.svg","title":"ルールセット","description":"ブランチを変更するときに守る条件を、リポジトリに設定する機能。","captions":["ルールセット","ブランチを変更するときに守る条件を、リポジトリに設定する機能。","承認と検査の条件から、マージできるか判断できる。"]},{"category":"Plus Editorの操作","src":"assets/github-rules-2.svg","title":"仲間とルールを決めるの操作","description":"承認の数と検査を変え、マージできる条件を見つける。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","承認の数と検査を変え、マージできる条件を見つける。"]},{"category":"FAQ","src":"assets/github-rules-3.svg","title":"検査は成功。承認は0。マージできる？","description":"承認と検査の両方が必要な理由を説明できる。","captions":["検査は成功。承認は0。マージできる？","ブランチを変更するときに守る条件を、リポジトリに設定する機能。","承認と検査の両方が必要な理由を説明できる。"]}],[{"category":"仕組み","src":"assets/github-ssh-0.svg","title":"SSH鍵を使う","description":"登録する鍵と、人に渡してはいけない鍵を見分けられる。","captions":["鍵の組を作る","公開鍵だけを登録する","接続を試す"]},{"category":"用語","src":"assets/github-ssh-1.svg","title":"SSH鍵","description":"接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。","captions":["SSH鍵","接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。","登録する鍵と、人に渡してはいけない鍵を見分けられる。"]},{"category":"Plus Editorの操作","src":"assets/github-ssh-2.svg","title":"SSH鍵を使うの操作","description":"登録する公開鍵を変え、手元の秘密鍵と組にする。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","登録する公開鍵を変え、手元の秘密鍵と組にする。"]},{"category":"FAQ","src":"assets/github-ssh-3.svg","title":"GitHubに登録するのは、どちらの鍵？","description":"二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。","captions":["GitHubに登録するのは、どちらの鍵？","接続する人を確かめるための鍵の組。公開鍵を登録し、秘密鍵は手元に置く。","二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。"]}],[{"category":"仕組み","src":"assets/github-education-0.svg","title":"学生向けの特典を申し込む","description":"申し込みの条件と準備するものを自分で確かめられる。","captions":["条件を確かめる","在学を示すものを用意する","申し込んで結果を待つ"]},{"category":"用語","src":"assets/github-education-1.svg","title":"GitHub Education","description":"学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。","captions":["GitHub Education","学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。","申し込みの条件と準備するものを自分で確かめられる。"]},{"category":"Plus Editorの操作","src":"assets/github-education-2.svg","title":"学生向けの特典を申し込むの操作","description":"証明を用意した場合と、まだの場合を比べる。","captions":["会話を開いて、ステージをクリック","「実習スタートを送る」をクリック","証明を用意した場合と、まだの場合を比べる。"]},{"category":"FAQ","src":"assets/github-education-3.svg","title":"13歳以上で在学中。ほかに何が必要？","description":"条件、必要な書類、家の人や先生に相談することを挙げられる。","captions":["13歳以上で在学中。ほかに何が必要？","学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。","条件、必要な書類、家の人や先生に相談することを挙げられる。"]}]]</script>
+    </section>
+    <script defer src="diagram-index.js"></script><section id="p1"><h2>はじめる</h2><article id="chapter-01"><h2>01　リポジトリを作る</h2>
+        <a data-project="../work/github-repository-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-repository-4.0.sb3" target="_blank" rel="noopener">リポジトリを作るを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>公開範囲と招待を変え、だれが見られるかを比べる。</dd><dt>終了条件</dt><dd>PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。</dd><dt>確認の問い</dt><dd>非公開のまま友だちに見せるには、何をすればいい？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-repository&quot;,&quot;revision&quot;:&quot;fd708990c252cd91df57025ba468256a6a6fc1842e01c4d593a569c18f7cec3f&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;repository-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;repository-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-repository-check" data-version="1"><summary>基礎 ・ 1分　Privateのリポジトリのリンクを、招待していない友だちに送りました。どうなる？</summary><form data-question="{&quot;id&quot;:&quot;repository-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-repository&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;Privateのリポジトリのリンクを、招待していない友だちに送りました。どうなる？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;見るだけならできる&quot;,&quot;feedback&quot;:&quot;Privateでは、見るだけでも許可が必要だよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;404と表示される&quot;,&quot;feedback&quot;:&quot;見る権限がない人には、あるかどうかも知らせないんだ。&quot;}],&quot;answer&quot;:[&quot;b&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;Privateは、許可した人だけが見られる設定です。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>見るだけならできる</li><li>404と表示される</li></ol><details><summary>解説</summary>Privateは、許可した人だけが見られる設定です。</details></noscript></form></details><details id="activity-repository-task" data-version="1"><summary>標準 ・ 8分　自分の作品を置くリポジトリの名前と公開範囲を決めよう。</summary><p>記録すること　名前、公開範囲、見せたい相手、そう決めた理由。</p><p>確認の観点　中身が分かる名前で、見せたい相手と公開範囲が合っているか。</p></details></section><script type="module">
+function judge(q, value) {
+    if (q.type === 'task') return {status:'review', message:q.rubric};
+    const invalid = {status:'invalid', message:'回答の形式を確認してください。'};
+    let ok, feedback;
+    if (q.type === 'number') {
+        if (typeof value !== 'string' || !/^[+-]?(?:\d+\.?\d*|\.\d+)$/.test(value.trim()) ||
+            !Number.isFinite(Number(value))) return invalid;
+        const x = Number(value);
+        const roundoff = Math.min(q.tolerance, Number.EPSILON * Math.max(Math.abs(x), Math.abs(q.answer)));
+        ok = Math.abs(x-q.answer) <= q.tolerance + roundoff;
+    } else {
+        if (!Array.isArray(value) || !value.length || new Set(value).size !== value.length ||
+            value.some(id => !q.options.some(o => o.id === id))) return invalid;
+        if (q.type === 'order') {
+            if (value.length !== q.options.length) return invalid;
+            ok = q.before.every(([a,b]) => value.indexOf(a) < value.indexOf(b));
+        } else {
+            if (q.type === 'single' && value.length !== 1) return invalid;
+            ok = value.length === q.answer.length && value.every(id => q.answer.includes(id));
+            feedback = value.filter(id => !q.answer.includes(id)).map(id => q.options.find(o=>o.id===id).feedback).join(' ');
+        }
+    }
+    return {status:ok?'correct':'retry', message:ok?q.explanation:(feedback || q.retry)};
+}
+function attempt(q) {
+    let turn = 1, result = null, hints = 0;
+    return {
+        submit(value, token) {
+            if (token !== turn || result) return null;
+            const r = judge(q,value);
+            if (r.status !== 'invalid') result = r;
+            return {...r, turn, hints};
+        },
+        hint() { return q.hints?.[hints] ? q.hints[hints++] : null; },
+        reset() { result = null; return ++turn; }
+    };
+}
+function mount(form,q,record,previousHints) {
+    const state=attempt(q);
+    let turn=1;
+    const field=form.querySelector('fieldset');
+    function add(tag,label,parent=form) {
+        const node=document.createElement(tag);
+        node.textContent=label;
+        parent.append(node);
+        return node;
+    }
+    const entries=[];
+    if(q.type==='number') {
+        const label=add('label','答え（'+q.unit+'） ',field);
+        const input=add('input','',label);
+        input.inputMode='decimal';
+        entries.push(input);
+    } else {
+        for(const option of q.options) {
+            const label=add('label','',field);
+            label.style.display='block';
+            const input=add(q.type==='order'?'select':'input','',label);
+            if(q.type==='order') {
+                add('option','順番',input).value='';
+                q.options.forEach((_,i)=>add('option',String(i+1),input));
+            } else {
+                input.type=q.type==='single'?'radio':'checkbox';
+                input.name='answer';
+                input.value=option.id;
+            }
+            entries.push(input);
+            label.append(' '+option.label);
+        }
+    }
+    const submit=add('button','答えを確かめる');
+    const hint=add('button','ヒント');
+    const reset=add('button','もう一度');
+    hint.type=reset.type='button';
+    hint.hidden=!q.hints;
+    const tips=add('div','');
+    const output=add('p','');
+    output.setAttribute('role','status');
+    function reveal() {
+        const tip=state.hint();
+        if(tip) add('p',tip,tips);
+        hint.disabled=tips.children.length===q.hints.length;
+    }
+    for(let i=0;i<previousHints;i++) reveal();
+    hint.onclick=()=>{
+        reveal();
+        record('hint',tips.children.length);
+    };
+    reset.onclick=()=>{
+        turn=state.reset();
+        form.reset();
+        field.disabled=submit.disabled=false;
+        output.textContent='もう一度考えてみよう。';
+        entries[0].focus();
+    };
+    form.onsubmit=event=>{
+        event.preventDefault();
+        let value;
+        if(q.type==='number') value=entries[0].value.normalize('NFKC');
+        else if(q.type==='order') {
+            const ranks=entries.map(x=>Number(x.value));
+            value=ranks.includes(0)||new Set(ranks).size!==ranks.length?[]:
+                ranks.map((_,i)=>q.options[ranks.indexOf(i+1)].id);
+        } else value=entries.filter(x=>x.checked).map(x=>x.value);
+        const result=state.submit(value,turn);
+        if(!result) return;
+        output.textContent=({correct:'正解です。',retry:'もう一度考えてみよう。',invalid:''})[result.status]+result.message;
+        if(result.status!=='invalid') {
+            field.disabled=submit.disabled=true;
+            record(result.status,result.hints);
+        }
+    };
+}
+function mergeRecords(scope, current, incoming) {
+    const failure = () => { throw Error('記録の形式・課題の版・重複を確認してください。'); };
+    const exact = (obj, keys) => obj && typeof obj==='object' && !Array.isArray(obj) &&
+        Object.keys(obj).length===keys.length && keys.every(k=>Object.hasOwn(obj,k));
+    const rows = new Map();
+    for (const packet of [current,incoming]) {
+        if (!exact(packet,['schema','course','lesson','revision','events']) ||
+            packet.schema!==1 || packet.course!==scope.course || packet.lesson!==scope.lesson ||
+            packet.revision!==scope.revision || !Array.isArray(packet.events)) failure();
+        const seen = new Set();
+        for (const row of packet.events) {
+            const keys=['id','activity','version','at','kind','hints'];
+            if (!exact(row,keys)) failure();
+            const q=scope.items.find(x=>x.id===row.activity);
+            const allowed=q?.type==='task'?['view','practice']:['view','hint','correct','retry'];
+            if (!q || row.version!==q.version || !allowed.includes(row.kind) ||
+                typeof row.id!=='string' || !/^[0-9a-f]{32}$/.test(row.id) || seen.has(row.id) ||
+                !Number.isSafeInteger(row.at) || row.at<0 || row.at>8640000000000000 ||
+                !Number.isInteger(row.hints) || row.hints<0 || row.hints>q.hints ||
+                (row.kind==='hint' && row.hints===0)) failure();
+            const prev=rows.get(row.id);
+            if (prev && keys.some(k=>prev[k]!==row[k])) failure();
+            seen.add(row.id);
+            rows.set(row.id,row);
+        }
+    }
+    return {...current,events:[...rows.values()]};
+}
+function recordStore() {
+    return new Promise((resolve,reject)=>{
+        const request=indexedDB.open('pura-moko-exercises',1);
+        request.onupgradeneeded=()=>request.result.createObjectStore('records');
+        request.onerror=request.onblocked=()=>reject(Error('端末に保存できません。'));
+        request.onsuccess=()=>{
+            const db=request.result;
+            db.onversionchange=()=>db.close();
+            resolve((key,update)=>new Promise((done,fail)=>{
+                const tx=db.transaction('records',update?'readwrite':'readonly');
+                const store=tx.objectStore('records');
+                const get=store.get(key);
+                let value;
+                get.onsuccess=()=>{
+                    try {
+                        value=get.result;
+                        if(update) {
+                            value=update(value);
+                            if(value===undefined) store.delete(key);
+                            else store.put(value,key);
+                        }
+                    } catch(e) { tx.abort(); fail(e); }
+                };
+                tx.oncomplete=()=>done(value);
+                tx.onabort=()=>fail(tx.error||Error('保存を中止しました。'));
+            }));
+        };
+    });
+}
+function recordPanel(section) {
+    const scope=JSON.parse(section.dataset.records);
+    const {course,lesson,revision}=scope;
+    const empty=()=>({schema:1,course,lesson,revision,events:[]});
+    let data=empty(), slot='', store, pending=Promise.resolve();
+    const controls=document.createElement('details');
+    section.querySelector('h3').after(controls);
+    const add=(tag,label)=>{
+        const el=document.createElement(tag);
+        el.textContent=label;
+        controls.append(el);
+        return el;
+    };
+    const summary=add('summary','この単元の学習記録');
+    add('p','初期状態ではページを閉じると消えます。共有端末では使い終わったら一時利用に戻してください。保存欄は他の利用者も開けます。');
+    const select=add('select','');
+    select.setAttribute('aria-label','この単元の保存先');
+    select.add(new Option('一時利用',''));
+    for(const n of ['A','B','C','D']) select.add(new Option('この端末に保存 '+n,n));
+    const erase=add('button','この欄を消す');
+    const save=add('button','この単元を書き出す');
+    const load=add('button','記録を読み込む');
+    for(const node of [select,erase,save,load]) {
+        node.style.margin='0.25rem';
+        node.style.maxWidth='100%';
+        if(node!==select) node.type='button';
+    }
+    const file=add('input','');
+    file.type='file';
+    file.accept='.json';
+    file.hidden=true;
+    const message=add('p','');
+    message.setAttribute('role','status');
+    add('small','書き出しはこの単元だけです。解答や氏名は含みません。記録は編集でき、成績の証明には使えません。');
+    const key=()=>[course,lesson,revision,slot];
+    const cards=[...section.querySelectorAll('details[data-version]')];
+    const originals=cards.map(c=>c.cloneNode(true));
+    const info=[];
+    function show() {
+        let solved=0;
+        for(const [i,q] of scope.items.entries()) {
+            const events=data.events.filter(e=>e.activity===q.id);
+            const results=events.filter(e=>['retry','correct'].includes(e.kind));
+            const ok=results.some(e=>e.kind==='correct');
+            if(ok) solved++;
+            const hints=events.reduce((max,e)=>Math.max(max,e.hints),0);
+            info[i].textContent=!events.length?'未着手':q.type==='task'?
+                (events.some(e=>e.kind==='practice')?'実習済み（自己申告）':'閲覧済み'):
+                (ok?'正答あり':results.length?'再挑戦':'閲覧済み')+' ・ 回答 '+results.length+' 回 ・ ヒント '+hints+' 件';
+        }
+        const total=scope.items.filter(q=>q.type!=='task').length;
+        const score=total?'正答 '+solved+' / '+total+' 問　':'';
+        summary.textContent='この単元の学習記録　'+score+(slot?'保存欄 '+slot:'一時利用');
+    }
+    function log(q,kind,hints=0) {
+        const id=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+        const event={id,activity:q.id,version:q.version,at:Date.now(),kind,hints};
+        data.events.push(event);
+        show();
+        if(!slot) return;
+        const place=key();
+        pending=pending.then(async()=>{
+            if(!slot) return;
+            try { await store(place,old=>mergeRecords(scope,old||empty(),{...empty(),events:[event]})); }
+            catch { fallback(); }
+        });
+    }
+    function fallback() {
+        slot=select.value='';
+        message.textContent='端末に保存できないため、一時利用中です。必要なら書き出してください。';
+        show();
+    }
+    function mountCards() {
+        for(const [i,q] of scope.items.entries()) {
+            const card=originals[i].cloneNode(true);
+            cards[i].replaceWith(card);
+            cards[i]=card;
+            const status=document.createElement('small');
+            card.querySelector('summary').after(status);
+            info[i]=status;
+            card.ontoggle=()=>{if(card.open && card.isConnected) log(q,'view');};
+            const form=card.querySelector('form');
+            if(form) {
+                const count=data.events.reduce((n,e)=>e.activity===q.id?Math.max(n,e.hints):n,0);
+                mount(form,JSON.parse(form.dataset.question),(kind,n)=>log(q,kind,n),count);
+            } else {
+                const mark=document.createElement('button');
+                mark.type='button';
+                mark.textContent='実習したことを記録';
+                mark.onclick=()=>log(q,'practice');
+                card.append(mark);
+            }
+        }
+        show();
+    }
+    // Disable the question controls while switching slots or confirming an import.
+    const lock=action=>async()=>{
+        section.inert=true;
+        try { await pending; await action(); }
+        catch(e) { message.textContent='操作できませんでした。記録は変更していません。'; }
+        finally { section.inert=false; }
+    };
+    select.onchange=lock(async()=>{
+        const next=select.value;
+        if(!slot && data.events.length && !confirm('一時記録を破棄し、保存欄を開きますか？ 残す場合はキャンセルして書き出してください。')) {
+            select.value=slot;
+            return;
+        }
+        try {
+            if(next) store ||= await recordStore();
+            const saved=next?await store([course,lesson,revision,next]):null;
+            data=mergeRecords(scope,empty(),saved||empty());
+            slot=next;
+            message.textContent=slot?'この単元の記録を開きました。':'一時利用に戻りました。';
+            mountCards();
+        } catch { fallback(); }
+    });
+    erase.onclick=lock(async()=>{
+        if(!confirm('この単元の選択中の記録を削除しますか？')) return;
+        if(slot) await store(key(),()=>undefined);
+        data=empty();
+        mountCards();
+        message.textContent='削除しました。';
+    });
+    save.onclick=()=>{
+        const a=document.createElement('a');
+        a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
+        a.download='practice-'+lesson+'.json';
+        a.click();
+        setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+    };
+    load.onclick=()=>file.click();
+    file.onchange=lock(async()=>{
+        const input=file.files[0];
+        file.value='';
+        if(!input) return;
+        if(input.size>2000000) throw Error('size');
+        const packet=JSON.parse(await input.text());
+        const merged=mergeRecords(scope,data,packet);
+        const diff=merged.events.length-data.events.length;
+        if(!diff) { message.textContent='新しい記録はありません。'; return; }
+        if(!confirm(lesson+' の記録 '+packet.events.length+' 件中、新しい '+diff+' 件を追加しますか？')) return;
+        data=slot?await store(key(),old=>mergeRecords(scope,old||empty(),packet)):merged;
+        mountCards();
+        message.textContent='記録を取り込みました。';
+    });
+    mountCards();
+}
+for(const section of document.querySelectorAll('.activities[data-records]')) recordPanel(section);
+</script><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　ネコが歩く作品を友だちに見せたいのに、リンクを開いたら「404」だって。消えちゃった？</li><li><strong>プラ</strong>　リポジトリは残っているかもしれないよ。友だちに見る権限がないときも404になるんだ。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　リポジトリは、作品のファイルと履歴をまとめて置く場所だよ。作るときに名前と公開範囲を決める。</li><li><strong>モコ</strong>　名前は「ネコの散歩」でいい？</li><li><strong>プラ</strong>　リポジトリ名に使えるのは、半角の英数字とピリオド、ハイフン、アンダーバー。「neko-walk」みたいに、中身が分かる短い名前にしよう。</li><li><strong>プラ</strong>　Publicはだれでも見られる。Privateは、自分と招待した人だけが見られるよ。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　最初は「Private」で、招待は「していない」。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　友だちには404と表示される。さっきと同じだ！</li><li><strong>プラ</strong>　次は、招待を「した」に変えて、もう一度実行しよう。</li><li><strong>モコ</strong>　招待した人だけ見られるようになった。</li><li><strong>プラ</strong>　今度は公開範囲を「Public」にして比べてみて。</li><li><strong>モコ</strong>　招待とは関係なく、だれでも見られるね。</li><li><strong>プラ</strong>　本物は、GitHubの右上の「＋」から「New repository」で作るよ。すでに手元に作品があるなら、READMEなどは追加せず、空のまま作ると送りやすい。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　迷ったら、とりあえずPublic？</li><li><strong>プラ</strong>　迷ったらPrivateから始めよう。後でPublicにできる。逆に、一度公開したものは、Privateに戻しても、だれかが持っているコピーまでは消せないんだ。</li><li><strong>プラ</strong>　名前や住所、パスワード、友だちの写真が入っていないかも、公開する前に確かめてね。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-repository-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-repository.k4.yml">台本</a> ・ <a download href="../practice/repository.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-02">次の単元 →</a></nav></article><article id="chapter-02"><h2>02　READMEを書く</h2>
+        <a data-project="../work/github-readme-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-readme-4.0.sb3" target="_blank" rel="noopener">READMEを書くを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>足りない2項目を埋めて、足りない数を0にする。</dd><dt>終了条件</dt><dd>READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。</dd><dt>確認の問い</dt><dd>初めて見る人が、まず知りたいことは何？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-readme&quot;,&quot;revision&quot;:&quot;545f63ad6dbc62479fb8e5aacf60c19b8a6eb77bd54a2705c69880f683101d60&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;readme-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;readme-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-readme-check" data-version="1"><summary>基礎 ・ 1分　Markdownで見出しを書くには、行の先頭に何を付ける？</summary><form data-question="{&quot;id&quot;:&quot;readme-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-readme&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;Markdownで見出しを書くには、行の先頭に何を付ける？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;#と空白&quot;,&quot;feedback&quot;:&quot;「# 遊び方」のように書くよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;-と空白&quot;,&quot;feedback&quot;:&quot;それは箇条書きになるよ。&quot;}],&quot;answer&quot;:[&quot;a&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;#の数を増やすと、小さい見出しになります。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>#と空白</li><li>-と空白</li></ol><details><summary>解説</summary>#の数を増やすと、小さい見出しになります。</details></noscript></form></details><details id="activity-readme-task" data-version="1"><summary>標準 ・ 8分　自分の作品のREADMEを、見出しと箇条書きを使って書こう。</summary><p>記録すること　作品名、遊び方、作者と素材を書いた文章。</p><p>確認の観点　作品を知らない人が、それだけを読んで遊び始められるか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　リポジトリは見てもらえたけど、「これ、どうやって遊ぶの？」って聞かれた。</li><li><strong>プラ</strong>　ファイルが並んでいるだけだと、何の作品か分からないもんね。入り口に説明を置こう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　README.mdという名前のファイルを置くと、リポジトリを開いたときに中身が表示されるよ。</li><li><strong>モコ</strong>　「.md」って何？</li><li><strong>プラ</strong>　Markdownという書き方のしるしだよ。行の先頭に「# 」を付けると見出し、「- 」を付けると箇条書きになる。</li><li><strong>プラ</strong>　まずは三つ。作品名、遊び方、作者と素材。これで初めての人も困りにくい。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　実習のREADMEには、まだ作品名しかない。2行目を「遊び方」に変えよう。</li><li><strong>モコ</strong>　3行目は「作者と素材」だね。</li><li><strong>プラ</strong>　できたら、「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　足りない数が0になって、「はじめての人にも伝わる」になった！</li><li><strong>プラ</strong>　本物のREADMEは、作品のフォルダーに置いてコミットし、GitHubに送るよ。GitHubの画面で直接書いたときは、手元にも取り込んでね。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　操作を変えたら、READMEはどうするの？</li><li><strong>プラ</strong>　作品と一緒に直そう。古い説明は、説明がないより困ることもあるからね。</li><li><strong>モコ</strong>　矢印キーからスペースキーに変えたから、遊び方もすぐ直すよ。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-readme-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-readme.k4.yml">台本</a> ・ <a download href="../practice/readme.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-01">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-03">次の単元 →</a></nav></article><article id="chapter-03"><h2>03　ライセンスを選ぶ</h2>
+        <a data-project="../work/github-license-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-license-4.0.sb3" target="_blank" rel="noopener">ライセンスを選ぶを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>ライセンスを3通りに変え、改造して配る条件を比べる。</dd><dt>終了条件</dt><dd>公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。</dd><dt>確認の問い</dt><dd>公開してあれば、自由に改造して配っていい？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-license&quot;,&quot;revision&quot;:&quot;f1f6d54f512e362e532f0ca8980a4ad3bc77ddd5af71e4a5e07322d48155b277&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;license-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;license-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-license-check" data-version="1"><summary>基礎 ・ 1分　LICENSEのない公開リポジトリのゲームを、改造して配りたい。どうする？</summary><form data-question="{&quot;id&quot;:&quot;license-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-license&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;LICENSEのない公開リポジトリのゲームを、改造して配りたい。どうする？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;公開されているので、そのまま配る&quot;,&quot;feedback&quot;:&quot;見られることは、配る許可とは別だよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;作者に許可をもらう&quot;,&quot;feedback&quot;:&quot;条件が分からないときは、作者に確かめよう。&quot;}],&quot;answer&quot;:[&quot;b&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;ライセンスがない場合、改造や配布の権利は作者に残っています。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>公開されているので、そのまま配る</li><li>作者に許可をもらう</li></ol><details><summary>解説</summary>ライセンスがない場合、改造や配布の権利は作者に残っています。</details></noscript></form></details><details id="activity-license-task" data-version="1"><summary>標準 ・ 8分　自分の作品のコードと素材について、使ってよい条件を考えよう。</summary><p>記録すること　素材ごとの作者、使ってよい条件、選んだライセンスと理由。</p><p>確認の観点　自分が作ったものと借りたものを分け、それぞれの条件を確かめたか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　公開されているゲームを見つけたよ。ネコを犬に替えて配ってもいいよね？</li><li><strong>プラ</strong>　見られることと、改造して配っていいことは別なんだ。ライセンスを探してみよう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　ライセンスは「こう使っていいよ」という作者からの条件だよ。ふつうは「LICENSE」というファイルに書いてある。</li><li><strong>モコ</strong>　なかったら？</li><li><strong>プラ</strong>　GitHubで見たりフォークしたりはできる。でも、改造したものを配るなら、作者に許可をもらおう。</li><li><strong>プラ</strong>　プログラムではMITやMPL-2.0がよく使われる。絵や音には、クリエイティブ・コモンズを使うことが多いよ。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　まず「なし」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　配る前に、作者の許可が必要なんだね。</li><li><strong>プラ</strong>　ライセンスを「MIT」に変えて、もう一度。</li><li><strong>モコ</strong>　著作権表示と許諾文を残せば、改造して配れる。</li><li><strong>プラ</strong>　「MPL-2.0」も試してみて。</li><li><strong>モコ</strong>　配るときは、変更したファイルのソースも同じ条件で公開するのか。</li><li><strong>プラ</strong>　本物は、選んだライセンスの全文をLICENSEというファイルに入れて置くよ。実習は条件の一部だけだから、選ぶ前に原文や解説を読んでね。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　友だちが描いた絵も、わたしがMITにしていい？</li><li><strong>プラ</strong>　決められるのは、その絵の作者だよ。友だちに聞いて、READMEに作者と条件を書こう。借りた素材も同じ。</li><li><strong>プラ</strong>　迷ったら、公開する前に先生や家の人に相談しよう。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-license-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-license.k4.yml">台本</a> ・ <a download href="../practice/license.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-02">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-04">次の単元 →</a></nav></article><article id="chapter-04"><h2>04　テンプレートから始める</h2>
+        <a data-project="../work/github-template-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-template-4.0.sb3" target="_blank" rel="noopener">テンプレートから始めるを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>フォークとテンプレートで、最初の履歴を比べる。</dd><dt>終了条件</dt><dd>最初の履歴と目的の違いから、使い分けを説明できる。</dd><dt>確認の問い</dt><dd>新しい作品を始めるなら、どちらを選ぶ？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-template&quot;,&quot;revision&quot;:&quot;7532d0f9304d81e395298e4fc5fd774be42811abed1a912d3d341edde947bee0&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;template-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;template-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-template-check" data-version="1"><summary>基礎 ・ 1分　友だちの作品のまちがいを直し、変更を提案したい。どちらが向いている？</summary><form data-question="{&quot;id&quot;:&quot;template-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-template&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;友だちの作品のまちがいを直し、変更を提案したい。どちらが向いている？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;フォーク&quot;,&quot;feedback&quot;:&quot;元の履歴とつながっているので、提案しやすいよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;テンプレート&quot;,&quot;feedback&quot;:&quot;履歴がつながっていないので、提案には向かないよ。&quot;}],&quot;answer&quot;:[&quot;a&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;テンプレートは新しい作品を始めるときに使います。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>フォーク</li><li>テンプレート</li></ol><details><summary>解説</summary>テンプレートは新しい作品を始めるときに使います。</details></noscript></form></details><details id="activity-template-task" data-version="1"><summary>標準 ・ 8分　次の作品でも使いたいフォルダーとファイルを選び、自分のひな形を設計しよう。</summary><p>記録すること　入れるファイル、作品ごとに書き換える場所、入れないもの。</p><p>確認の観点　どの作品でも使うものだけを選び、書き換える場所が分かるか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　作品を作るたびに、フォルダーとREADMEとLICENSEを用意するのが大変。</li><li><strong>プラ</strong>　毎回同じ準備をするなら、ひな形にしておこう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　テンプレートリポジトリからは、同じフォルダーとファイルを持つ新しいリポジトリを作れるよ。</li><li><strong>モコ</strong>　フォークとは違うの？</li><li><strong>プラ</strong>　フォークは元の履歴ごと引き継ぐ。元の作品に変更を提案したいときに便利。テンプレートは、新しい作品を始めるためのものだよ。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　まず「フォーク」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　元の履歴をすべて引き継いでいる。</li><li><strong>プラ</strong>　作り方を「テンプレート」に変えて、比べてみて。</li><li><strong>モコ</strong>　コミット1個から始まった。まっさらな作品みたい！</li><li><strong>プラ</strong>　本物は、テンプレートのページで「Use this template」から「Create a new repository」を選ぶよ。</li><li><strong>プラ</strong>　自分のリポジトリをひな形にするなら、Settingsで「Template repository」にチェックを付ける。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　できたら、すぐ作り始めていい？</li><li><strong>プラ</strong>　先に、作品名、README、LICENSEの作者名を自分の作品に合わせよう。ひな形のままだと、別の作品の説明が残ってしまう。</li><li><strong>プラ</strong>　ひな形を後で直しても、もう作ったリポジトリには自動では届かないことも覚えておいてね。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-template-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-template.k4.yml">台本</a> ・ <a download href="../practice/template.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-03">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-05">次の単元 →</a></nav></article></section><section id="p2"><h2>公開する</h2><article id="chapter-05"><h2>05　リリースで配る</h2>
+        <a data-project="../work/github-release-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-release-4.0.sb3" target="_blank" rel="noopener">リリースで配るを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>1.2.3から、変更の種類ごとに次の番号を確かめる。</dd><dt>終了条件</dt><dd>三つの番号の意味と、受け取る人に必要な説明を言える。</dd><dt>確認の問い</dt><dd>不具合を直しただけなら、どの番号を増やす？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-release&quot;,&quot;revision&quot;:&quot;5dc8098976064d34882da2e2df934bdcca49e7cc21d1ad9752faa063277a8082&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;release-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;release-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-release-check" data-version="1"><summary>基礎 ・ 1分　1.2.3に新しいステージを足しました。これまでの遊び方やデータはそのまま使えます。次は？</summary><form data-question="{&quot;id&quot;:&quot;release-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-release&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;1.2.3に新しいステージを足しました。これまでの遊び方やデータはそのまま使えます。次は？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;1.3.0&quot;,&quot;feedback&quot;:&quot;機能の追加なので真ん中を増やし、右を0に戻すよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;1.2.4&quot;,&quot;feedback&quot;:&quot;それは不具合の修正だけのときの番号だよ。&quot;},{&quot;id&quot;:&quot;c&quot;,&quot;label&quot;:&quot;2.0.0&quot;,&quot;feedback&quot;:&quot;前と互換性がない変更のときに使うよ。&quot;}],&quot;answer&quot;:[&quot;a&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;機能の追加では真ん中の番号を増やします。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>1.3.0</li><li>1.2.4</li><li>2.0.0</li></ol><details><summary>解説</summary>機能の追加では真ん中の番号を増やします。</details></noscript></form></details><details id="activity-release-task" data-version="1"><summary>標準 ・ 8分　自分の作品を配るつもりで、リリースの説明を書こう。</summary><p>記録すること　版の番号、変わったこと、遊び方、添えるファイル名。</p><p>確認の観点　番号と変更が合い、前の版を使っていた人に違いが伝わるか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　「最新版.sb3」と「本当の最新版.sb3」、どっちを渡したっけ？</li><li><strong>プラ</strong>　番号を付けて、配った版を後から見つけられるようにしよう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　リリースは、タグという目印に、説明と配るファイルを付けたものだよ。</li><li><strong>モコ</strong>　番号はどう決めるの？</li><li><strong>プラ</strong>　よくあるのは「1.2.3」のような三つの数字。左から、前と互換性がない変更、機能の追加、不具合の修正で増やすよ。</li><li><strong>プラ</strong>　左の数字を増やしたら、その右は0に戻す。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　今は1.2.3。変更の種類は「修正」だよ。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　v1.2.4になった。</li><li><strong>プラ</strong>　「機能追加」に変えると、どうなるかな？ 先に予想してね。</li><li><strong>モコ</strong>　v1.3.0！ 最後の数字は0に戻るんだ。</li><li><strong>プラ</strong>　最後に「互換性なし」。前のセーブデータが使えなくなるような変更だよ。</li><li><strong>モコ</strong>　v2.0.0だね。</li><li><strong>プラ</strong>　作品がGitHubにつながっていれば、「ファイル」メニューの「リリース…」から準備できるよ。変わったことを書いて、SB3を添えよう。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　リリースした後で間違いを見つけたら、ファイルだけ差し替える？</li><li><strong>プラ</strong>　同じ番号で中身が違うと、また迷ってしまう。直して、新しい番号で出そう。</li><li><strong>プラ</strong>　公開する前に、添えるファイルを開き直して、最初から遊べるかも確かめてね。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-release-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-release.k4.yml">台本</a> ・ <a download href="../practice/release.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-04">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-06">次の単元 →</a></nav></article><article id="chapter-06"><h2>06　Pagesで見せる</h2>
+        <a data-project="../work/github-pages-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-pages-4.0.sb3" target="_blank" rel="noopener">Pagesで見せるを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>公開するフォルダーを、index.htmlの場所に合わせる。</dd><dt>終了条件</dt><dd>index.htmlの場所と公開元の関係を説明できる。</dd><dt>確認の問い</dt><dd>index.htmlを置いたのに見つからない。どこを調べる？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-pages&quot;,&quot;revision&quot;:&quot;c4b6998e8150ed783adefea9e98830eaefd7a4913843b7476a36fae762a413d7&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;pages-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;pages-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-pages-check" data-version="1"><summary>基礎 ・ 1分　index.htmlが/docsにあります。公開元のフォルダーはどれを選ぶ？</summary><form data-question="{&quot;id&quot;:&quot;pages-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-pages&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;index.htmlが/docsにあります。公開元のフォルダーはどれを選ぶ？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;/&quot;,&quot;feedback&quot;:&quot;いちばん上にはindex.htmlがないよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;/docs&quot;,&quot;feedback&quot;:&quot;入り口のファイルがある場所に合わせるよ。&quot;}],&quot;answer&quot;:[&quot;b&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;公開元のフォルダーの中に、入り口のindex.htmlを置きます。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>/</li><li>/docs</li></ol><details><summary>解説</summary>公開元のフォルダーの中に、入り口のindex.htmlを置きます。</details></noscript></form></details><details id="activity-pages-task" data-version="1"><summary>標準 ・ 8分　作品を紹介するページの構成を考えよう。</summary><p>記録すること　ページに載せるもの、index.htmlの場所、公開してよいか確かめたもの。</p><p>確認の観点　入り口の場所と公開元が合い、公開してはいけない情報を除いているか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　ファイルをダウンロードしなくても、リンクを開くだけで遊べたらいいのに。</li><li><strong>プラ</strong>　作品をHTMLにして、GitHub Pagesで公開すればできるよ。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　GitHub Pagesは、リポジトリのファイルをWebサイトとして見せる機能。入り口には「index.html」を置く。</li><li><strong>モコ</strong>　どのファイルを見せるか、どう決めるの？</li><li><strong>プラ</strong>　ブランチと、フォルダーを選ぶよ。フォルダーは、いちばん上の「/」か「/docs」。</li><li><strong>プラ</strong>　無料のプランで使えるのは、公開リポジトリだけだよ。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　実習では、index.htmlは「/docs」にある。まず、そのまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　「作品のページが見つからない」だって。</li><li><strong>プラ</strong>　公開するフォルダーを、index.htmlがある「/docs」に合わせよう。</li><li><strong>モコ</strong>　今度は表示された！</li><li><strong>プラ</strong>　本物は、Settingsの「Pages」で「Deploy from a branch」を選び、ブランチとフォルダーを決めて「Save」を押すよ。</li><li><strong>モコ</strong>　すぐ開いたら、まだ見られなかった。</li><li><strong>プラ</strong>　公開には少し時間がかかる。Actionsの画面で進み具合を見られるから、終わってから開き直そう。</li></ol><h3>補足</h3><ol><li><strong>プラ</strong>　プランによっては非公開のリポジトリからも公開できるけど、サイトはふつうインターネットのだれでも見られるよ。</li><li><strong>モコ</strong>　リポジトリがPrivateでも、サイトは秘密じゃないんだね。</li><li><strong>プラ</strong>　そう。公開するフォルダーに、見せたくないファイルが入っていないか確かめよう。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-pages-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-pages.k4.yml">台本</a> ・ <a download href="../practice/pages.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-05">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-07">次の単元 →</a></nav></article><article id="chapter-07"><h2>07　Wikiにまとめる</h2>
+        <a data-project="../work/github-wiki-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-wiki-4.0.sb3" target="_blank" rel="noopener">Wikiにまとめるを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>3種類の内容の置き場所を比べる。</dd><dt>終了条件</dt><dd>三つの置き場所の違いを、自分の作品の例で説明できる。</dd><dt>確認の問い</dt><dd>READMEが長くなりすぎたら、どうする？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-wiki&quot;,&quot;revision&quot;:&quot;2f6db960c141d8cfe2308fa7a86144589fb080802d1e3c736bd505f78072dade&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;wiki-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;wiki-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-wiki-check" data-version="1"><summary>基礎 ・ 1分　全20ステージの詳しい攻略を、何ページかに分けて残したい。どこがいい？</summary><form data-question="{&quot;id&quot;:&quot;wiki-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-wiki&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;全20ステージの詳しい攻略を、何ページかに分けて残したい。どこがいい？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;README&quot;,&quot;feedback&quot;:&quot;入り口の説明が埋もれてしまうよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;Wiki&quot;,&quot;feedback&quot;:&quot;長い資料をページに分けられるよ。&quot;},{&quot;id&quot;:&quot;c&quot;,&quot;label&quot;:&quot;Issue&quot;,&quot;feedback&quot;:&quot;やることを話し合い、終わったら閉じる場所だよ。&quot;}],&quot;answer&quot;:[&quot;b&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;読み返す長い資料には、Wikiが向いています。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>README</li><li>Wiki</li><li>Issue</li></ol><details><summary>解説</summary>読み返す長い資料には、Wikiが向いています。</details></noscript></form></details><details id="activity-wiki-task" data-version="1"><summary>標準 ・ 8分　自分の作品の説明を、README、Wiki、Issueに分けよう。</summary><p>記録すること　それぞれに書くことと、そう分けた理由。</p><p>確認の観点　初めての人の入り口が短く、資料とやることが混ざっていないか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　READMEに全ステージの攻略を書いたら、遊び方が見つからなくなった。</li><li><strong>プラ</strong>　入り口の説明と、詳しい資料を分けよう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　Wikiには、長い説明を何ページにも分けて置けるよ。攻略、キャラクターの設定、作り方の記録に向いている。</li><li><strong>モコ</strong>　Issueに書くのとは違う？</li><li><strong>プラ</strong>　Issueは、直したいことや、やることを一つずつ話し合って、終わったら閉じる場所。Wikiは読み返す資料だよ。</li><li><strong>プラ</strong>　無料のプランでWikiを使えるのは、公開リポジトリだけだよ。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　まず「最初の説明」の置き場所を見てみよう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　READMEだね。</li><li><strong>プラ</strong>　「長い攻略資料」に変えると？</li><li><strong>モコ</strong>　Wikiになった。</li><li><strong>プラ</strong>　「直したい不具合」も試そう。</li><li><strong>モコ</strong>　これはIssue！</li><li><strong>プラ</strong>　本物は、リポジトリの「Wiki」タブから最初のページを作るよ。タブがなければ、Settingsで有効になっているか確かめて。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　Wikiはだれでも書き換えられるの？</li><li><strong>プラ</strong>　はじめは、リポジトリに書き込める人だけ。公開リポジトリでは、だれでも編集できる設定にも変えられるよ。</li><li><strong>プラ</strong>　Wikiの履歴は、作品とは別に残る。作品の版と必ずそろえたい説明は、リポジトリの中に置こう。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-wiki-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-wiki.k4.yml">台本</a> ・ <a download href="../practice/wiki.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-06">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-08">次の単元 →</a></nav></article></section><section id="p3"><h2>一緒に使う</h2><article id="chapter-08"><h2>08　仲間とルールを決める</h2>
+        <a data-project="../work/github-rules-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-rules-4.0.sb3" target="_blank" rel="noopener">仲間とルールを決めるを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>承認の数と検査を変え、マージできる条件を見つける。</dd><dt>終了条件</dt><dd>承認と検査の両方が必要な理由を説明できる。</dd><dt>確認の問い</dt><dd>検査は成功。承認は0。マージできる？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-rules&quot;,&quot;revision&quot;:&quot;c6c579bdc9c699ea4600bfa628037d35444ed8778e5963077731933e1f19c259&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;rules-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;rules-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-rules-check" data-version="1"><summary>基礎 ・ 1分　承認が1件必要なルールで、一人だけで作っています。自分のPRはどうなる？</summary><form data-question="{&quot;id&quot;:&quot;rules-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-rules&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;承認が1件必要なルールで、一人だけで作っています。自分のPRはどうなる？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;自分で承認してマージできる&quot;,&quot;feedback&quot;:&quot;自分のPRは、自分では承認できないよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;承認が足りず、止まる&quot;,&quot;feedback&quot;:&quot;チームの人数に合うルールを選ぼう。&quot;}],&quot;answer&quot;:[&quot;b&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;必要な承認数は、確認できる人がいるかを考えて決めます。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>自分で承認してマージできる</li><li>承認が足りず、止まる</li></ol><details><summary>解説</summary>必要な承認数は、確認できる人がいるかを考えて決めます。</details></noscript></form></details><details id="activity-rules-task" data-version="1"><summary>標準 ・ 8分　二人で作る作品のルールを考えよう。</summary><p>記録すること　必要な承認の数、自動の検査、急いで直すときの約束。</p><p>確認の観点　人数に合っていて、確認を飛ばす場合の扱いも決めているか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　二人で作り始めたら、確認していない変更がmainに入って、ネコが動かなくなった！</li><li><strong>プラ</strong>　責めるより、間違いが入りにくい仕組みを作ろう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　一緒に作る人は、共同編集者として招待するよ。相手が招待を受けると、書き込めるようになる。</li><li><strong>プラ</strong>　ルールセットでは、mainに入れる前に「だれかの承認」や「検査の成功」を必要にできる。</li><li><strong>モコ</strong>　口で約束するだけじゃなくて、GitHubが止めてくれるんだ。</li><li><strong>プラ</strong>　無料のプランでルールセットを使えるのは、公開リポジトリだけ。使えないときは、チームの約束として守ろう。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　今は承認が0、検査は失敗。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　承認が足りなくてマージできない。</li><li><strong>プラ</strong>　承認の数を「1」に変えよう。</li><li><strong>モコ</strong>　次は「検査が通っていない」で止まった。</li><li><strong>プラ</strong>　検査を「成功」に変えて、もう一度。</li><li><strong>モコ</strong>　両方そろって、マージできる！</li><li><strong>プラ</strong>　本物は、招待はSettingsの「Collaborators」、ルールは「Rules」の「Rulesets」で決めるよ。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　一人で作っているときも、承認を1にする？</li><li><strong>プラ</strong>　自分のPRは自分では承認できないから、進めなくなってしまう。一人なら、まず検査だけを条件にするといいよ。</li><li><strong>プラ</strong>　Issueを作り、ブランチを分け、PRを確認してマージする手順は、Git教室で練習できるよ。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-rules-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-rules.k4.yml">台本</a> ・ <a download href="../practice/rules.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-07">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-09">次の単元 →</a></nav></article><article id="chapter-09"><h2>09　SSH鍵を使う</h2>
+        <a data-project="../work/github-ssh-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-ssh-4.0.sb3" target="_blank" rel="noopener">SSH鍵を使うを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>登録する公開鍵を変え、手元の秘密鍵と組にする。</dd><dt>終了条件</dt><dd>二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。</dd><dt>確認の問い</dt><dd>GitHubに登録するのは、どちらの鍵？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-ssh&quot;,&quot;revision&quot;:&quot;07338ed1ba43cd7e4dfddda5c01d6797306b3345cbb7176bd10145dd6d92a987&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;ssh-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;ssh-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-ssh-check" data-version="1"><summary>基礎 ・ 1分　GitHubに登録するのは、どのファイルの中身？</summary><form data-question="{&quot;id&quot;:&quot;ssh-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-ssh&quot;,&quot;anchor&quot;:&quot;more-3&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;GitHubに登録するのは、どのファイルの中身？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;id_ed25519&quot;,&quot;feedback&quot;:&quot;それは秘密鍵。だれにも見せないでね。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;id_ed25519.pub&quot;,&quot;feedback&quot;:&quot;.pubが付く公開鍵を登録するよ。&quot;}],&quot;answer&quot;:[&quot;b&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;秘密鍵は手元に残し、公開鍵だけを登録します。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>id_ed25519</li><li>id_ed25519.pub</li></ol><details><summary>解説</summary>秘密鍵は手元に残し、公開鍵だけを登録します。</details></noscript></form></details><details id="activity-ssh-task" data-version="1"><summary>標準 ・ 8分　SSH鍵の使い方を、友だちに説明するつもりでまとめよう。鍵の中身は書かないこと。</summary><p>記録すること　二つの鍵の置き場所、してはいけないこと、見せてしまったときの対応。</p><p>確認の観点　公開鍵と秘密鍵を取り違えず、もれたときの手順まで説明しているか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　ターミナルのGitで送ろうとしたら、「Permission denied (publickey)」だって。</li><li><strong>プラ</strong>　GitHubが、だれからの接続か確かめられなかったんだね。鍵を見てみよう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　SSH鍵は二つで一組。公開鍵はGitHubに登録し、秘密鍵は自分のコンピューターから出さないよ。</li><li><strong>モコ</strong>　どっちのファイルか、どう見分けるの？</li><li><strong>プラ</strong>　よくある名前なら、「id_ed25519.pub」が公開鍵で、「.pub」が付かない「id_ed25519」が秘密鍵。</li><li><strong>プラ</strong>　Plus EditorのGitHub接続を使うなら、SSH鍵はなくても大丈夫。ターミナルなど、外部のGitで使うときに用意しよう。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　手元の秘密鍵は「鍵A」。GitHubには「鍵B」が登録されている。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　エラーと同じ表示だ。組が違うんだね。</li><li><strong>プラ</strong>　GitHubの公開鍵を「鍵A」に変えよう。</li><li><strong>モコ</strong>　接続できた！</li><li><strong>プラ</strong>　本物は「ssh-keygen」で鍵を作り、「.pub」の中身をGitHubのSettingsの「SSH and GPG keys」に登録するよ。最後に「ssh -T git@github.com」で試そう。</li><li><strong>プラ</strong>　初めてつなぐと、相手が本物か聞かれる。GitHubが公開しているフィンガープリントと同じか、確かめてから進もう。</li></ol><h3>補足</h3><ol><li><strong>モコ</strong>　友だちも送れるように、秘密鍵をコピーして渡せばいい？</li><li><strong>プラ</strong>　それはだめ。秘密鍵を持つ人は、モコとして接続できてしまう。友だちは自分の鍵を作って、共同編集者になろう。</li><li><strong>プラ</strong>　もし秘密鍵を見せたり送ったりしたら、GitHubから対応する公開鍵を削除して、新しい鍵を作ろう。学校のコンピューターでは、使ってよいか先生に確かめてね。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-ssh-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-ssh.k4.yml">台本</a> ・ <a download href="../practice/ssh.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-08">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="#chapter-10">次の単元 →</a></nav></article><article id="chapter-10"><h2>10　学生向けの特典を申し込む</h2>
+        <a data-project="../work/github-education-4.0.sb3" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-education-4.0.sb3" target="_blank" rel="noopener">学生向けの特典を申し込むを開いて始める ↗</a>
+        <dl><dt>開始条件</dt><dd>自分の作品を保存してから単元専用の作品を開く。</dd><dt>実習</dt><dd>証明を用意した場合と、まだの場合を比べる。</dd><dt>終了条件</dt><dd>条件、必要な書類、家の人や先生に相談することを挙げられる。</dd><dt>確認の問い</dt><dd>13歳以上で在学中。ほかに何が必要？</dd></dl>
+        <section class="activities" data-records="{&quot;course&quot;:&quot;github&quot;,&quot;lesson&quot;:&quot;github-education&quot;,&quot;revision&quot;:&quot;99a699673722020c82aecb94a23f8a72b7fa20b6689b98bd95ef3e6ff306f8c4&quot;,&quot;items&quot;:[{&quot;id&quot;:&quot;education-check&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;single&quot;,&quot;hints&quot;:0},{&quot;id&quot;:&quot;education-task&quot;,&quot;version&quot;:1,&quot;type&quot;:&quot;task&quot;,&quot;hints&quot;:0}]}"><h3>自分で試す</h3><details id="activity-education-check" data-version="1"><summary>基礎 ・ 1分　15歳の高校生。申し込む前に用意するものは？</summary><form data-question="{&quot;id&quot;:&quot;education-check&quot;,&quot;version&quot;:1,&quot;lesson&quot;:&quot;github-education&quot;,&quot;anchor&quot;:&quot;more-4&quot;,&quot;type&quot;:&quot;single&quot;,&quot;difficulty&quot;:&quot;基礎&quot;,&quot;minutes&quot;:1,&quot;prompt&quot;:&quot;15歳の高校生。申し込む前に用意するものは？&quot;,&quot;options&quot;:[{&quot;id&quot;:&quot;a&quot;,&quot;label&quot;:&quot;在学中だと分かる証明&quot;,&quot;feedback&quot;:&quot;学生証や在学証明書などだよ。&quot;},{&quot;id&quot;:&quot;b&quot;,&quot;label&quot;:&quot;友だちのパスワード&quot;,&quot;feedback&quot;:&quot;ほかの人のパスワードは、聞いても使ってもいけないよ。&quot;}],&quot;answer&quot;:[&quot;a&quot;],&quot;retry&quot;:&quot;会話と実習の結果をもう一度見てみよう。&quot;,&quot;explanation&quot;:&quot;在学を示すものと、自分のGitHubアカウントが必要です。&quot;}"><fieldset><legend>一つ選ぼう</legend></fieldset><noscript><ol><li>在学中だと分かる証明</li><li>友だちのパスワード</li></ol><details><summary>解説</summary>在学を示すものと、自分のGitHubアカウントが必要です。</details></noscript></form></details><details id="activity-education-task" data-version="1"><summary>標準 ・ 8分　公式ページを読み、申し込みの準備表を作ろう。個人情報は書かないこと。</summary><p>記録すること　確かめた条件、用意するもの、相談する人、ページを見た日。</p><p>確認の観点　最新の条件を公式ページで確かめ、個人情報を守る方法も書いたか。</p></details></section><details><summary>会話を読む</summary><h3>動機</h3><ol><li><strong>モコ</strong>　学生だと、使えるツールが増えるって聞いたよ。学生なら、だれでもすぐ使える？</li><li><strong>プラ</strong>　申し込みと確認が必要なんだ。まず条件を見てみよう。</li></ol><h3>機能</h3><ol><li><strong>プラ</strong>　条件は、13歳以上で、高校や大学など、学位や卒業資格を取れる課程に在学していること。自分の個人アカウントもいるよ。</li><li><strong>モコ</strong>　学生だって、どうやって示すの？</li><li><strong>プラ</strong>　在学中だと分かる日付入りの学生証、時間割、成績証明書、在学証明書など。学校のメールアドレスが必要になることもあるよ。</li><li><strong>プラ</strong>　中学生など、自分の課程が当てはまるか分からないときは、公式の案内を先生や家の人と確かめよう。</li></ol><h3>使い方</h3><ol><li><strong>プラ</strong>　実習の人は15歳で在学中。でも証明は「まだ」。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。</li><li><strong>モコ</strong>　在学を示す書類を用意する、だって。</li><li><strong>プラ</strong>　証明を「用意した」に変えて、もう一度。</li><li><strong>モコ</strong>　申請の準備ができた！</li><li><strong>プラ</strong>　本物は、GitHubの「Education benefits」の設定で「Start an application」を選ぶよ。必要なことを入力して「Submit application」で送る。</li></ol><h3>補足</h3><ol><li><strong>プラ</strong>　学生証には、名前や顔写真、番号が載っている。申し込む前に家の人や先生に相談し、GitHubの申請画面だけに送ってね。</li><li><strong>モコ</strong>　Issueやチャットに貼っちゃだめだね。通らなかったら？</li><li><strong>プラ</strong>　理由を読んで、書類や学校のメールを直して申し込もう。条件や特典は変わるから、最新の公式ページを見てね。</li><li><strong>モコ</strong>　特典がなくても、この講座で試したことの多くは無料で始められるね。</li></ol></details>
+        <details><summary>この教材を別の方法で使う</summary><a download href="../work/github-education-4.0.sb3">会話付き作品</a> ・ <a href="../work/github-education.k4.yml">台本</a> ・ <a download href="../practice/education.sb3">実習のみ（緑の旗）</a></details>
+        <nav class="unit-flow"><a href="#chapter-09">← 前の単元</a><a href="#diagram-index">図解目次に戻る</a><a href="../index.html">講座トップへ</a></nav></article></section></main></html>

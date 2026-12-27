@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "id": "github-repository",
+  "part": "はじめる",
+  "goal": "見せたい相手に合う公開範囲を選べる。",
+  "term": "公開範囲",
+  "definition": "リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。",
+  "sequence": [
+    "名前を決める",
+    "公開範囲を選ぶ",
+    "見せたい人が開けるか確かめる"
+  ],
+  "practice": "公開範囲と招待を変え、だれが見られるかを比べる。",
+  "question": "非公開のまま友だちに見せるには、何をすればいい？",
+  "rubric": "PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。",
+  "project": "practice/repository.sb3",
+  "title": "リポジトリを作る",
+  "summary": "名前と公開範囲を決めて、作品の置き場所を作ります。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "ネコが歩く作品を友だちに見せたいのに、リンクを開いたら「404」だって。消えちゃった？"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "リポジトリは残っているかもしれないよ。友だちに見る権限がないときも404になるんだ。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "リポジトリは、作品のファイルと履歴をまとめて置く場所だよ。作るときに名前と公開範囲を決める。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "名前は「ネコの散歩」でいい？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "リポジトリ名に使えるのは、半角の英数字とピリオド、ハイフン、アンダーバー。「neko-walk」みたいに、中身が分かる短い名前にしよう。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "Publicはだれでも見られる。Privateは、自分と招待した人だけが見られるよ。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "最初は「Private」で、招待は「していない」。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "友だちには404と表示される。さっきと同じだ！"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "次は、招待を「した」に変えて、もう一度実行しよう。",
+          "point": {
+            "block": "edit2",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "招待した人だけ見られるようになった。"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "今度は公開範囲を「Public」にして比べてみて。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "招待とは関係なく、だれでも見られるね。"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "本物は、GitHubの右上の「＋」から「New repository」で作るよ。すでに手元に作品があるなら、READMEなどは追加せず、空のまま作ると送りやすい。",
+          "links": [
+            {
+              "label": "GitHub Docs：新しいリポジトリの作成",
+              "url": "https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository"
+            },
+            {
+              "label": "GitHub Docs：公開範囲の設定",
+              "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "迷ったら、とりあえずPublic？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "迷ったらPrivateから始めよう。後でPublicにできる。逆に、一度公開したものは、Privateに戻しても、だれかが持っているコピーまでは消せないんだ。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "名前や住所、パスワード、友だちの写真が入っていないかも、公開する前に確かめてね。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-repository-0.svg",
+      "title": "リポジトリを作る",
+      "description": "見せたい相手に合う公開範囲を選べる。",
+      "captions": [
+        "名前を決める",
+        "公開範囲を選ぶ",
+        "見せたい人が開けるか確かめる"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-repository-1.svg",
+      "title": "公開範囲",
+      "description": "リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。",
+      "captions": [
+        "公開範囲",
+        "リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。",
+        "見せたい相手に合う公開範囲を選べる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-repository-2.svg",
+      "title": "リポジトリを作るの操作",
+      "description": "公開範囲と招待を変え、だれが見られるかを比べる。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "公開範囲と招待を変え、だれが見られるかを比べる。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-repository-3.svg",
+      "title": "非公開のまま友だちに見せるには、何をすればいい？",
+      "description": "PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。",
+      "captions": [
+        "非公開のまま友だちに見せるには、何をすればいい？",
+        "リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。",
+        "PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。"
+      ]
+    }
+  ]
+}

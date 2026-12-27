@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "id": "github-license",
+  "part": "はじめる",
+  "goal": "ライセンスがない場合とある場合の違いを説明できる。",
+  "term": "ライセンス",
+  "definition": "作品を使う、直す、配るときの条件を、作者が示したもの。",
+  "sequence": [
+    "使ってよい範囲を考える",
+    "条件に合うライセンスを選ぶ",
+    "LICENSEを置く"
+  ],
+  "practice": "ライセンスを3通りに変え、改造して配る条件を比べる。",
+  "question": "公開してあれば、自由に改造して配っていい？",
+  "rubric": "公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。",
+  "project": "practice/license.sb3",
+  "title": "ライセンスを選ぶ",
+  "summary": "ほかの人が作品をどう使ってよいかを伝えます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "公開されているゲームを見つけたよ。ネコを犬に替えて配ってもいいよね？"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "見られることと、改造して配っていいことは別なんだ。ライセンスを探してみよう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "ライセンスは「こう使っていいよ」という作者からの条件だよ。ふつうは「LICENSE」というファイルに書いてある。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "なかったら？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "GitHubで見たりフォークしたりはできる。でも、改造したものを配るなら、作者に許可をもらおう。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "プログラムではMITやMPL-2.0がよく使われる。絵や音には、クリエイティブ・コモンズを使うことが多いよ。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "まず「なし」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "配る前に、作者の許可が必要なんだね。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "ライセンスを「MIT」に変えて、もう一度。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "著作権表示と許諾文を残せば、改造して配れる。"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "「MPL-2.0」も試してみて。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "配るときは、変更したファイルのソースも同じ条件で公開するのか。"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "本物は、選んだライセンスの全文をLICENSEというファイルに入れて置くよ。実習は条件の一部だけだから、選ぶ前に原文や解説を読んでね。",
+          "links": [
+            {
+              "label": "GitHub Docs：リポジトリのライセンス",
+              "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository"
+            },
+            {
+              "label": "Choose a License（英語）",
+              "url": "https://choosealicense.com/"
+            },
+            {
+              "label": "クリエイティブ・コモンズ",
+              "url": "https://creativecommons.jp/licenses/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "友だちが描いた絵も、わたしがMITにしていい？"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "決められるのは、その絵の作者だよ。友だちに聞いて、READMEに作者と条件を書こう。借りた素材も同じ。"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "迷ったら、公開する前に先生や家の人に相談しよう。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-license-0.svg",
+      "title": "ライセンスを選ぶ",
+      "description": "ライセンスがない場合とある場合の違いを説明できる。",
+      "captions": [
+        "使ってよい範囲を考える",
+        "条件に合うライセンスを選ぶ",
+        "LICENSEを置く"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-license-1.svg",
+      "title": "ライセンス",
+      "description": "作品を使う、直す、配るときの条件を、作者が示したもの。",
+      "captions": [
+        "ライセンス",
+        "作品を使う、直す、配るときの条件を、作者が示したもの。",
+        "ライセンスがない場合とある場合の違いを説明できる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-license-2.svg",
+      "title": "ライセンスを選ぶの操作",
+      "description": "ライセンスを3通りに変え、改造して配る条件を比べる。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "ライセンスを3通りに変え、改造して配る条件を比べる。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-license-3.svg",
+      "title": "公開してあれば、自由に改造して配っていい？",
+      "description": "公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。",
+      "captions": [
+        "公開してあれば、自由に改造して配っていい？",
+        "作品を使う、直す、配るときの条件を、作者が示したもの。",
+        "公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。"
+      ]
+    }
+  ]
+}

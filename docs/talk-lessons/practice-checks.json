@@ -1,0 +1,52 @@
+[
+  {
+    "id": "github-repository",
+    "fixture": "../practice/repository.sb3",
+    "check": "PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。"
+  },
+  {
+    "id": "github-readme",
+    "fixture": "../practice/readme.sb3",
+    "check": "READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。"
+  },
+  {
+    "id": "github-license",
+    "fixture": "../practice/license.sb3",
+    "check": "公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。"
+  },
+  {
+    "id": "github-template",
+    "fixture": "../practice/template.sb3",
+    "check": "最初の履歴と目的の違いから、使い分けを説明できる。"
+  },
+  {
+    "id": "github-release",
+    "fixture": "../practice/release.sb3",
+    "check": "三つの番号の意味と、受け取る人に必要な説明を言える。"
+  },
+  {
+    "id": "github-pages",
+    "fixture": "../practice/pages.sb3",
+    "check": "index.htmlの場所と公開元の関係を説明できる。"
+  },
+  {
+    "id": "github-wiki",
+    "fixture": "../practice/wiki.sb3",
+    "check": "三つの置き場所の違いを、自分の作品の例で説明できる。"
+  },
+  {
+    "id": "github-rules",
+    "fixture": "../practice/rules.sb3",
+    "check": "承認と検査の両方が必要な理由を説明できる。"
+  },
+  {
+    "id": "github-ssh",
+    "fixture": "../practice/ssh.sb3",
+    "check": "二つの鍵の置き場所と、秘密鍵を渡してはいけない理由を説明できる。"
+  },
+  {
+    "id": "github-education",
+    "fixture": "../practice/education.sb3",
+    "check": "条件、必要な書類、家の人や先生に相談することを挙げられる。"
+  }
+]

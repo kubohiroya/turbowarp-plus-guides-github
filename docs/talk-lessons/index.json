@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "course": "github",
+  "title": "プラとモコのGitHub活用講座",
+  "lessons": [
+    {
+      "id": "github-repository",
+      "number": 1,
+      "title": "リポジトリを作る",
+      "topic": "はじめる",
+      "summary": "名前と公開範囲を決めて、作品の置き場所を作ります。",
+      "file": "github-repository.json",
+      "project": "../work/github-repository-4.0.sb3",
+      "script": "../work/github-repository.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-repository-4.0.sb3"
+    },
+    {
+      "id": "github-readme",
+      "number": 2,
+      "title": "READMEを書く",
+      "topic": "はじめる",
+      "summary": "作品を開いた人が最初に読む説明を、Markdownで書きます。",
+      "file": "github-readme.json",
+      "project": "../work/github-readme-4.0.sb3",
+      "script": "../work/github-readme.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-readme-4.0.sb3"
+    },
+    {
+      "id": "github-license",
+      "number": 3,
+      "title": "ライセンスを選ぶ",
+      "topic": "はじめる",
+      "summary": "ほかの人が作品をどう使ってよいかを伝えます。",
+      "file": "github-license.json",
+      "project": "../work/github-license-4.0.sb3",
+      "script": "../work/github-license.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-license-4.0.sb3"
+    },
+    {
+      "id": "github-template",
+      "number": 4,
+      "title": "テンプレートから始める",
+      "topic": "はじめる",
+      "summary": "決まったフォルダーや設定を使って、新しい作品を始めます。",
+      "file": "github-template.json",
+      "project": "../work/github-template-4.0.sb3",
+      "script": "../work/github-template.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-template-4.0.sb3"
+    },
+    {
+      "id": "github-release",
+      "number": 5,
+      "title": "リリースで配る",
+      "topic": "公開する",
+      "summary": "版の番号と説明を付けて、完成した作品を配ります。",
+      "file": "github-release.json",
+      "project": "../work/github-release-4.0.sb3",
+      "script": "../work/github-release.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-release-4.0.sb3"
+    },
+    {
+      "id": "github-pages",
+      "number": 6,
+      "title": "Pagesで見せる",
+      "topic": "公開する",
+      "summary": "リポジトリのファイルから、作品を紹介するWebサイトを公開します。",
+      "file": "github-pages.json",
+      "project": "../work/github-pages-4.0.sb3",
+      "script": "../work/github-pages.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-pages-4.0.sb3"
+    },
+    {
+      "id": "github-wiki",
+      "number": 7,
+      "title": "Wikiにまとめる",
+      "topic": "公開する",
+      "summary": "長い説明や資料を、READMEから分けて整理します。",
+      "file": "github-wiki.json",
+      "project": "../work/github-wiki-4.0.sb3",
+      "script": "../work/github-wiki.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-wiki-4.0.sb3"
+    },
+    {
+      "id": "github-rules",
+      "number": 8,
+      "title": "仲間とルールを決める",
+      "topic": "一緒に使う",
+      "summary": "共同編集者を招待し、mainに入れる前の確認を決めます。",
+      "file": "github-rules.json",
+      "project": "../work/github-rules-4.0.sb3",
+      "script": "../work/github-rules.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-rules-4.0.sb3"
+    },
+    {
+      "id": "github-ssh",
+      "number": 9,
+      "title": "SSH鍵を使う",
+      "topic": "一緒に使う",
+      "summary": "秘密鍵と公開鍵の役割を知り、外部のGitからGitHubに接続します。",
+      "file": "github-ssh.json",
+      "project": "../work/github-ssh-4.0.sb3",
+      "script": "../work/github-ssh.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-ssh-4.0.sb3"
+    },
+    {
+      "id": "github-education",
+      "number": 10,
+      "title": "学生向けの特典を申し込む",
+      "topic": "一緒に使う",
+      "summary": "GitHub Educationの条件と、申し込みに必要なものを確かめます。",
+      "file": "github-education.json",
+      "project": "../work/github-education-4.0.sb3",
+      "script": "../work/github-education.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fwork%2Fgithub-education-4.0.sb3"
+    }
+  ]
+}

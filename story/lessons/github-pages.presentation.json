@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "github-pages",
+  "part": "公開する",
+  "goal": "公開元のブランチとフォルダーを正しく選べる。",
+  "term": "GitHub Pages",
+  "definition": "リポジトリのHTMLなどを、Webサイトとして公開する機能。",
+  "sequence": [
+    "index.htmlを用意する",
+    "公開元を選ぶ",
+    "別のブラウザーで開いて確かめる"
+  ],
+  "practice": "公開するフォルダーを、index.htmlの場所に合わせる。",
+  "question": "index.htmlを置いたのに見つからない。どこを調べる？",
+  "rubric": "index.htmlの場所と公開元の関係を説明できる。",
+  "project": "practice/pages.sb3",
+  "annotations": {
+    "practice-5": {
+      "links": [
+        {
+          "label": "GitHub Docs：公開元を設定する",
+          "url": "https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "label": "GitHub Docs：Pagesのクイックスタート",
+          "url": "https://docs.github.com/ja/pages/quickstart"
+        }
+      ]
+    }
+  }
+}

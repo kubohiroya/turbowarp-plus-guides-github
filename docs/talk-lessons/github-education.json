@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "id": "github-education",
+  "part": "一緒に使う",
+  "goal": "申し込みの条件と準備するものを自分で確かめられる。",
+  "term": "GitHub Education",
+  "definition": "学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。",
+  "sequence": [
+    "条件を確かめる",
+    "在学を示すものを用意する",
+    "申し込んで結果を待つ"
+  ],
+  "practice": "証明を用意した場合と、まだの場合を比べる。",
+  "question": "13歳以上で在学中。ほかに何が必要？",
+  "rubric": "条件、必要な書類、家の人や先生に相談することを挙げられる。",
+  "project": "practice/education.sb3",
+  "title": "学生向けの特典を申し込む",
+  "summary": "GitHub Educationの条件と、申し込みに必要なものを確かめます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "学生だと、使えるツールが増えるって聞いたよ。学生なら、だれでもすぐ使える？"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "申し込みと確認が必要なんだ。まず条件を見てみよう。"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "条件は、13歳以上で、高校や大学など、学位や卒業資格を取れる課程に在学していること。自分の個人アカウントもいるよ。"
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "学生だって、どうやって示すの？"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "在学中だと分かる日付入りの学生証、時間割、成績証明書、在学証明書など。学校のメールアドレスが必要になることもあるよ。"
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "中学生など、自分の課程が当てはまるか分からないときは、公式の案内を先生や家の人と確かめよう。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "実習の人は15歳で在学中。でも証明は「まだ」。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "在学を示す書類を用意する、だって。"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "証明を「用意した」に変えて、もう一度。",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "申請の準備ができた！"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "本物は、GitHubの「Education benefits」の設定で「Start an application」を選ぶよ。必要なことを入力して「Submit application」で送る。",
+          "links": [
+            {
+              "label": "GitHub Docs：学生として申し込む",
+              "url": "https://docs.github.com/ja/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student"
+            },
+            {
+              "label": "GitHub Docs：うまくいかないとき",
+              "url": "https://docs.github.com/ja/education/about-github-education/github-education-for-students/solving-problems-with-your-github-education-access"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "pura",
+          "text": "学生証には、名前や顔写真、番号が載っている。申し込む前に家の人や先生に相談し、GitHubの申請画面だけに送ってね。"
+        },
+        {
+          "id": "more-2",
+          "actor": "moko",
+          "text": "Issueやチャットに貼っちゃだめだね。通らなかったら？"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "理由を読んで、書類や学校のメールを直して申し込もう。条件や特典は変わるから、最新の公式ページを見てね。"
+        },
+        {
+          "id": "more-4",
+          "actor": "moko",
+          "text": "特典がなくても、この講座で試したことの多くは無料で始められるね。"
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "src": "assets/github-education-0.svg",
+      "title": "学生向けの特典を申し込む",
+      "description": "申し込みの条件と準備するものを自分で確かめられる。",
+      "captions": [
+        "条件を確かめる",
+        "在学を示すものを用意する",
+        "申し込んで結果を待つ"
+      ]
+    },
+    {
+      "category": "用語",
+      "src": "assets/github-education-1.svg",
+      "title": "GitHub Education",
+      "description": "学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。",
+      "captions": [
+        "GitHub Education",
+        "学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。",
+        "申し込みの条件と準備するものを自分で確かめられる。"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "src": "assets/github-education-2.svg",
+      "title": "学生向けの特典を申し込むの操作",
+      "description": "証明を用意した場合と、まだの場合を比べる。",
+      "captions": [
+        "会話を開いて、ステージをクリック",
+        "「実習スタートを送る」をクリック",
+        "証明を用意した場合と、まだの場合を比べる。"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-education-3.svg",
+      "title": "13歳以上で在学中。ほかに何が必要？",
+      "description": "条件、必要な書類、家の人や先生に相談することを挙げられる。",
+      "captions": [
+        "13歳以上で在学中。ほかに何が必要？",
+        "学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。",
+        "条件、必要な書類、家の人や先生に相談することを挙げられる。"
+      ]
+    }
+  ]
+}
