@@ -28,6 +28,10 @@
         {
           "label": "クリエイティブ・コモンズ",
           "url": "https://creativecommons.jp/licenses/"
+        },
+        {
+          "label": "Git教室：この単元の参考文献",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
         }
       ]
     }

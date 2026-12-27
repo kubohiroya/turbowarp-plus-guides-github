@@ -106,6 +106,10 @@
             {
               "label": "GitHub Docs：接続を試す",
               "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection"
+            },
+            {
+              "label": "Git教室：この単元の参考文献",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#ssh"
             }
           ]
         },

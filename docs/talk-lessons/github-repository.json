@@ -116,6 +116,10 @@
             {
               "label": "GitHub Docs：公開範囲の設定",
               "url": "https://docs.github.com/ja/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility"
+            },
+            {
+              "label": "Git教室：この単元の参考文献",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
             }
           ]
         }

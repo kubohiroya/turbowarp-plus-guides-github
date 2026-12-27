@@ -16,6 +16,7 @@ Issueからブランチ、プルリクエスト、マージまでの流れは [G
 
 - 会話: `story/lessons/*.k4.yml`、到達目標とリンク: `story/lessons/*.presentation.json`
 - 確認問題と課題: `story/activities.json`
+- 参考文献の案内: `docs/references.html`（手書き。各ページの目次には `story/course.json` の `extras` から載ります）。文献の一覧はGit教室の [参考文献](https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html) にあります。
 - 実習: `scripts/practice.py`（`docs/practice/*.sb3` を生成）。値や結果を変えたら、会話と `test/practice.test.mjs` も直します。
 
 Node.js 24 と Python 3.12 を使います。

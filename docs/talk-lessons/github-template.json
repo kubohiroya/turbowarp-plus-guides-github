@@ -97,6 +97,10 @@
             {
               "label": "GitHub Docs：テンプレートを作る",
               "url": "https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-template-repository"
+            },
+            {
+              "label": "Git教室：この単元の参考文献",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
             }
           ]
         },
