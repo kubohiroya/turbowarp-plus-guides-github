@@ -24,6 +24,10 @@
         {
           "label": "GitHub Docs：うまくいかないとき",
           "url": "https://docs.github.com/ja/education/about-github-education/github-education-for-students/solving-problems-with-your-github-education-access"
+        },
+        {
+          "label": "Git教室：この単元の参考文献",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#education"
         }
       ]
     }

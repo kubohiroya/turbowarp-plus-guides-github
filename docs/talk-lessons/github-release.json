@@ -121,6 +121,10 @@
             {
               "label": "セマンティック バージョニング",
               "url": "https://semver.org/lang/ja/"
+            },
+            {
+              "label": "Git教室：この単元の参考文献",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#publish"
             }
           ]
         }

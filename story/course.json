@@ -54,5 +54,11 @@
       "source": "lessons/github-education.k4.yml",
       "presentation": "lessons/github-education.presentation.json"
     }
+  ],
+  "extras": [
+    {
+      "href": "references.html",
+      "label": "参考文献"
+    }
   ]
 }

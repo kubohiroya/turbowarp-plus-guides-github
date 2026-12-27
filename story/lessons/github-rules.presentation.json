@@ -28,6 +28,10 @@
         {
           "label": "Git教室：Issueからマージまで",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/talk-lessons/"
+        },
+        {
+          "label": "Git教室：この単元の参考文献",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#flow"
         }
       ]
     }

@@ -116,6 +116,10 @@
             {
               "label": "GitHub Docs：Wikiを編集する",
               "url": "https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages"
+            },
+            {
+              "label": "Git教室：この単元の参考文献",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#publish"
             }
           ]
         }
