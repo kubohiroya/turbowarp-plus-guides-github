@@ -1,0 +1,292 @@
+# Set rules with your team
+# Generated from the Japanese source story/lessons/github-rules.k4.yml and story/locales/en/github-rules.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: Set rules with your team
+  summary: Invite people to work with you, and decide what to check before a change goes into main.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: motivation-1
+        text: Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: motivation-2
+        text: Instead of blaming anyone, let's make it harder for mistakes to get in.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: Invite the people you work with as collaborators. When they accept the invitation, they can write to the repository.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: With a ruleset, you can require "someone's approval" or "passing checks" before a change goes into main.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-3
+        text: So it's not just a promise. GitHub stops it for us.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-4
+        text: On the free plan, rulesets only work with public repositories. If you can't use them, keep the rules as a promise in your team.
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-1
+        point:
+          block: puraSend
+        text: Now there are 0 approvals, and the check is "failed". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-2
+        text: I can't merge, because there aren't enough approvals.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-3
+        point:
+          block: edit
+          input: VALUE
+        text: Change approvals to "1".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-4
+        text: Now it stopped because the check hasn't passed.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-5
+        point:
+          block: edit2
+          input: VALUE
+        text: Change the check to "passed", and run it again.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-6
+        text: With both, I can merge!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-7
+        text: For a real repository, invite people under "Collaborators" in Settings, and set the rules under "Rulesets" in "Rules".
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: more-1
+        text: Should I require 1 approval when I work alone, too?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-2
+        text: You can't approve your own PR, so you'd get stuck. If you work alone, start by requiring only the checks.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-3
+        text: "You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it."
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

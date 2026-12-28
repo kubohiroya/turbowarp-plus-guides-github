@@ -1,0 +1,283 @@
+# Use an SSH key
+# Generated from the Japanese source story/lessons/github-ssh.k4.yml and story/locales/en/github-ssh.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: Use an SSH key
+  summary: Learn what the private key and the public key are for, and connect to GitHub from Git outside the editor.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: motivation-1
+        text: I tried to push with Git in the terminal, and it said "Permission denied (publickey)".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: motivation-2
+        text: GitHub couldn't check who was connecting. Let's look at the keys.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: SSH keys come in pairs. You register the public key on GitHub, and the private key never leaves your computer.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: How do I tell which file is which?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: With the usual names, "id_ed25519.pub" is the public key, and "id_ed25519", without ".pub", is the private key.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-4
+        text: If you use the GitHub connection in Plus Editor, you don't need an SSH key. Make one when you use Git somewhere else, such as in the terminal.
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-1
+        point:
+          block: puraSend
+        text: Your private key is "key A". GitHub has "key B" registered. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-2
+        text: It's the same message as my error. The keys aren't a pair.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-3
+        point:
+          block: edit
+          input: VALUE
+        text: Change the public key on GitHub to "key A".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-4
+        text: It connected!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-5
+        text: For real keys, make a pair with "ssh-keygen", and register what's in the ".pub" file under "SSH and GPG keys" in Settings on GitHub. Then test it with "ssh -T git@github.com".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-6
+        text: The first time you connect, you're asked whether the other side is really GitHub. Before you go on, check that the fingerprint matches the one GitHub publishes.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: more-1
+        text: Can I give my friend a copy of my private key, so they can push too?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-2
+        text: No, never. Anyone who has your private key can connect as you. Your friend should make their own key and become a collaborator.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-3
+        text: If you ever showed or sent your private key to someone, delete the matching public key from GitHub and make a new pair. On a school computer, ask your teacher whether you may use SSH keys.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

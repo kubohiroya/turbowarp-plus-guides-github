@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "id": "github-release",
+  "part": "Publishing",
+  "goal": "I can give a version number that fits the kind of change.",
+  "term": "release",
+  "definition": "A version number and a description for a project at one point in time, together with the files to share.",
+  "sequence": [
+    "Decide what is ready to share",
+    "Add a version number and a description",
+    "Attach the files and publish"
+  ],
+  "practice": "Start from 1.2.3, and check the next number for each kind of change.",
+  "question": "Which number goes up if you only fixed a bug?",
+  "rubric": "I can tell what the three numbers mean, and what the people who receive the project need to know.",
+  "project": "practice/release.sb3",
+  "title": "Share it with a release",
+  "summary": "Share a finished project with a version number and a description.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "\"newest.sb3\" and \"really newest.sb3\"... which one did I give them?"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "Use numbers, so you can find the version you shared later."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "A release is a marker called a tag, with a description and the files to share."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "How do I choose the number?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "Many projects use three numbers, like \"1.2.3\". From the left, they go up for a change that breaks what worked before, a new feature, and a bug fix."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "When a number goes up, the numbers to its right go back to 0."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "It's 1.2.3 now, and the kind of change is \"fix\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "It's v1.2.4 now."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "What happens if you change it to \"feature\"? Make a guess first.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "v1.3.0! The last number goes back to 0."
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "Last, try \"breaking\". That's a change that makes old save data useless, for example.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "It's v2.0.0."
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "If your project is connected to GitHub, you can prepare a release from \"Releases…\" in the \"File\" menu. Write what changed, and attach the SB3 file.",
+          "point": "editor.fileMenu",
+          "links": [
+            {
+              "label": "GitHub Docs: Managing releases in a repository",
+              "url": "https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository"
+            },
+            {
+              "label": "Feature guide: Releases",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/index.en.html#release"
+            },
+            {
+              "label": "Semantic Versioning",
+              "url": "https://semver.org/"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#publish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "If I find a mistake after the release, can I just swap the file?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "If the same number can mean different files, people get confused again. Fix it, and release it with a new number."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "Before you publish, also open the attached file again and check that you can play it from the start."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-release-0.svg",
+      "title": "Share it with a release",
+      "description": "I can give a version number that fits the kind of change.",
+      "captions": [
+        "Decide what is ready to share",
+        "Add a version number and a description",
+        "Attach the files and publish"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-release-1.svg",
+      "title": "release",
+      "description": "A version number and a description for a project at one point in time, together with the files to share.",
+      "captions": [
+        "release",
+        "A version number and a description for a project at one point in time, together with the files to share.",
+        "I can give a version number that fits the kind of change."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-release-2.svg",
+      "title": "Share it with a release: what to do",
+      "description": "Start from 1.2.3, and check the next number for each kind of change.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Start from 1.2.3, and check the next number for each kind of change."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-release-3.svg",
+      "title": "Which number goes up if you only fixed a bug?",
+      "description": "I can tell what the three numbers mean, and what the people who receive the project need to know.",
+      "captions": [
+        "Which number goes up if you only fixed a bug?",
+        "A version number and a description for a project at one point in time, together with the files to share.",
+        "I can tell what the three numbers mean, and what the people who receive the project need to know."
+      ]
+    }
+  ]
+}

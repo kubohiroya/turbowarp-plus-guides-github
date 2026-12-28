@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "id": "github-repository",
+  "part": "Getting started",
+  "goal": "I can choose the visibility that suits the people I want to show it to.",
+  "term": "visibility",
+  "definition": "The setting for who can see a repository. Public is for anyone; Private is only for people who have permission.",
+  "sequence": [
+    "Choose a name",
+    "Choose the visibility",
+    "Check that the right people can open it"
+  ],
+  "practice": "Change the visibility and the invitation, and compare who can see the repository.",
+  "question": "How can you show it to a friend and keep it private?",
+  "rubric": "I can explain in my own words how Public and Private differ, and what an invitation does.",
+  "project": "practice/repository.sb3",
+  "title": "Make a repository",
+  "summary": "Choose a name and who can see it, and make a place for your project.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "I want to show a friend my project where a cat walks, but the link says \"404\". Is it gone?"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "The repository may still be there. You also get a 404 when you don't have permission to see it."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "A repository is a place that keeps the files of a project together with their history. When you make one, you choose its name and who can see it."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "Can I call it \"My cat's walk\"?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "A repository name can only have letters, digits, periods, hyphens and underscores, so no spaces. Choose a short name that tells what's inside, like \"cat-walk\"."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "Anyone can see a Public one. Only you and the people you invited can see a Private one."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "At first it's \"Private\" and invited is \"no\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "My friend sees 404. That's just what happened!"
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "Next, change invited to \"yes\" and run it again.",
+          "point": {
+            "block": "edit2",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "Now only the people I invited can see it."
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "This time, change the visibility to \"Public\" and compare.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "Anyone can see it, invited or not."
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "To make a real one, choose \"New repository\" from the \"+\" at the top right of GitHub. If you already have a project on your computer, leave the repository empty, without a README, and it will be easier to send your project.",
+          "links": [
+            {
+              "label": "GitHub Docs: Creating a new repository",
+              "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository"
+            },
+            {
+              "label": "GitHub Docs: Setting repository visibility",
+              "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "If I'm not sure, should I just choose Public?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "If you're not sure, start with Private. You can make it Public later. But once something has been public, going back to Private can't delete the copies that people already have."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "Before you make it public, also check that there are no names, addresses, passwords or photos of friends in it."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-repository-0.svg",
+      "title": "Make a repository",
+      "description": "I can choose the visibility that suits the people I want to show it to.",
+      "captions": [
+        "Choose a name",
+        "Choose the visibility",
+        "Check that the right people can open it"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-repository-1.svg",
+      "title": "visibility",
+      "description": "The setting for who can see a repository. Public is for anyone; Private is only for people who have permission.",
+      "captions": [
+        "visibility",
+        "The setting for who can see a repository. Public is for anyone; Private is only for people who have permission.",
+        "I can choose the visibility that suits the people I want to show it to."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-repository-2.svg",
+      "title": "Make a repository: what to do",
+      "description": "Change the visibility and the invitation, and compare who can see the repository.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Change the visibility and the invitation, and compare who can see the repository."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-repository-3.svg",
+      "title": "How can you show it to a friend and keep it private?",
+      "description": "I can explain in my own words how Public and Private differ, and what an invitation does.",
+      "captions": [
+        "How can you show it to a friend and keep it private?",
+        "The setting for who can see a repository. Public is for anyone; Private is only for people who have permission.",
+        "I can explain in my own words how Public and Private differ, and what an invitation does."
+      ]
+    }
+  ]
+}

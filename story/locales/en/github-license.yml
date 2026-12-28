@@ -1,0 +1,110 @@
+strings:
+- ja: はじめる
+  en: Getting started
+- ja: ライセンスを選ぶ
+  en: Choose a license
+- ja: ほかの人が作品をどう使ってよいかを伝えます。
+  en: Tell other people how they may use your project.
+- ja: ライセンスがない場合とある場合の違いを説明できる。
+  en: I can explain the difference between having a license and having none.
+- ja: ライセンス
+  en: license
+- ja: 作品を使う、直す、配るときの条件を、作者が示したもの。
+  en: The conditions, set by the author, for using, changing and sharing a project.
+- ja: 使ってよい範囲を考える
+  en: Think about what you want to allow
+- ja: 条件に合うライセンスを選ぶ
+  en: Choose a license that fits
+- ja: LICENSEを置く
+  en: Add a LICENSE file
+- ja: ライセンスを3通りに変え、改造して配る条件を比べる。
+  en: Try three licenses, and compare the conditions for sharing a changed version.
+- ja: 公開してあれば、自由に改造して配っていい？
+  en: If something is public, may you freely change it and share it?
+- ja: 公開と利用の許可は別だと説明でき、選んだライセンスの条件を一つ言える。
+  en: I can explain that being public and having permission are different things, and name one condition of the license I chose.
+- ja: GitHub Docs：リポジトリのライセンス
+  en: 'GitHub Docs: Licensing a repository'
+- ja: Choose a License（英語）
+  en: Choose a License
+- ja: クリエイティブ・コモンズ
+  en: Creative Commons
+- ja: なし
+  en: none
+- ja: この実習にない名前。原文を読もう
+  en: Not in this practice. Read the license itself
+- ja: 改造して配る前に作者の許可が必要
+  en: Ask the author before you share a changed version
+- ja: 著作権表示と許諾文を残せば改造して配れる
+  en: You may change and share it if you keep the copyright notice and license text
+- ja: 配るときは変更したファイルのソースも同じ条件で公開
+  en: When you share it, publish the source of the files you changed under the same license
+- ja: https://creativecommons.jp/licenses/
+  en: https://creativecommons.org/licenses/
+- ja: LICENSEのない公開リポジトリのゲームを、改造して配りたい。どうする？
+  en: You want to change a game from a public repository without a LICENSE, and share it. What do you do?
+- ja: 公開されているので、そのまま配る
+  en: Share it, because it's public
+- ja: 見られることは、配る許可とは別だよ。
+  en: Being able to see it isn't permission to share it.
+- ja: 作者に許可をもらう
+  en: Ask the author for permission
+- ja: 条件が分からないときは、作者に確かめよう。
+  en: When you don't know the conditions, check with the author.
+- ja: ライセンスがない場合、改造や配布の権利は作者に残っています。
+  en: Without a license, the author keeps the rights to change and share it.
+- ja: 自分の作品のコードと素材について、使ってよい条件を考えよう。
+  en: Think about the conditions for using the code and the materials of your own project.
+- ja: 素材ごとの作者、使ってよい条件、選んだライセンスと理由。
+  en: The author of each material, the conditions for using it, and the license you chose and why.
+- ja: 自分が作ったものと借りたものを分け、それぞれの条件を確かめたか。
+  en: Did you separate what you made from what you borrowed, and check the conditions of each?
+lines:
+  motivation-1:
+    ja: 公開されているゲームを見つけたよ。ネコを犬に替えて配ってもいいよね？
+    en: I found a game that's public. I can swap the cat for a dog and share it, right?
+  motivation-2:
+    ja: 見られることと、改造して配っていいことは別なんだ。ライセンスを探してみよう。
+    en: Being able to see it doesn't mean you may change it and share it. Let's look for a license.
+  feature-1:
+    ja: ライセンスは「こう使っていいよ」という作者からの条件だよ。ふつうは「LICENSE」というファイルに書いてある。
+    en: 'A license is the author''s conditions: "You may use it like this." It''s usually in a file called "LICENSE".'
+  feature-2:
+    ja: なかったら？
+    en: What if there isn't one?
+  feature-3:
+    ja: GitHubで見たりフォークしたりはできる。でも、改造したものを配るなら、作者に許可をもらおう。
+    en: You can still view it on GitHub and fork it. But if you want to share a changed version, ask the author for permission.
+  feature-4:
+    ja: プログラムではMITやMPL-2.0がよく使われる。絵や音には、クリエイティブ・コモンズを使うことが多いよ。
+    en: For programs, MIT and MPL-2.0 are common. For pictures and sounds, people often use Creative Commons.
+  practice-1:
+    ja: まず「なし」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: First, try it as it is, with "none". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-2:
+    ja: 配る前に、作者の許可が必要なんだね。
+    en: So I need the author's permission before I share it.
+  practice-3:
+    ja: ライセンスを「MIT」に変えて、もう一度。
+    en: Change the license to "MIT", and run it again.
+  practice-4:
+    ja: 著作権表示と許諾文を残せば、改造して配れる。
+    en: If I keep the copyright notice and the license text, I can change it and share it.
+  practice-5:
+    ja: 「MPL-2.0」も試してみて。
+    en: Try "MPL-2.0" too.
+  practice-6:
+    ja: 配るときは、変更したファイルのソースも同じ条件で公開するのか。
+    en: When I share it, I also publish the source of the files I changed, under the same license.
+  practice-7:
+    ja: 本物は、選んだライセンスの全文をLICENSEというファイルに入れて置くよ。実習は条件の一部だけだから、選ぶ前に原文や解説を読んでね。
+    en: For a real project, put the full text of the license you chose in a file called LICENSE. This practice shows only some of the conditions, so read the license itself or a guide before you choose.
+  more-1:
+    ja: 友だちが描いた絵も、わたしがMITにしていい？
+    en: Can I put MIT on a picture my friend drew?
+  more-2:
+    ja: 決められるのは、その絵の作者だよ。友だちに聞いて、READMEに作者と条件を書こう。借りた素材も同じ。
+    en: The person who drew it decides that. Ask your friend, and write the author and the conditions in the README. The same goes for any material you borrowed.
+  more-3:
+    ja: 迷ったら、公開する前に先生や家の人に相談しよう。
+    en: If you're not sure, ask a teacher or your family before you make it public.

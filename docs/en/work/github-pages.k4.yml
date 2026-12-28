@@ -1,0 +1,289 @@
+# Show it with Pages
+# Generated from the Japanese source story/lessons/github-pages.k4.yml and story/locales/en/github-pages.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: Show it with Pages
+  summary: Publish a website about your project from the files in your repository.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: motivation-1
+        text: I wish people could play just by opening a link, without downloading a file.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: motivation-2
+        text: They can, if you turn your project into HTML and publish it with GitHub Pages.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: GitHub Pages shows the files of a repository as a website. The entrance is a file called "index.html".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: How does it know which files to show?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: You choose a branch and a folder. The folder is either "/", the top one, or "/docs".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-4
+        text: On the free plan, it only works with public repositories.
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-1
+        point:
+          block: puraSend
+        text: In this practice, index.html is in "/docs". First, try it as it is. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-2
+        text: It says "The project page isn't found".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-3
+        point:
+          block: edit
+          input: VALUE
+        text: Change the folder to publish to "/docs", where index.html is.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-4
+        text: Now it appears!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-5
+        text: For a real site, open "Pages" in Settings, choose "Deploy from a branch", set the branch and the folder, and click "Save".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-6
+        text: I opened it right away, but it wasn't there yet.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-7
+        text: Publishing takes a little while. You can watch the progress on the Actions page, so open the site again when it's done.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-1
+        text: On some plans you can publish from a private repository too, but the site itself can usually be seen by anyone on the internet.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: more-2
+        text: So even if the repository is Private, the site isn't a secret.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-3
+        text: Right. Check that the folder you publish has no files you don't want people to see.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

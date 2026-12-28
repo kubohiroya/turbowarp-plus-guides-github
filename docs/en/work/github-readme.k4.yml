@@ -1,0 +1,280 @@
+# Write a README
+# Generated from the Japanese source story/lessons/github-readme.k4.yml and story/locales/en/github-readme.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: Write a README
+  summary: Use Markdown to write what people read first when they open your project.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: motivation-1
+        text: People looked at my repository, but they asked me, "How do you play this?"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: motivation-2
+        text: With only a list of files, nobody can tell what the project is. Let's put an explanation at the entrance.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: If you add a file called README.md, its contents appear when someone opens the repository.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: What does ".md" mean?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: It means the file is written in Markdown. Start a line with "# " for a heading, or with "- " for a bullet list.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-4
+        text: "Start with three things: the project name, how to play, and the author and materials. Then even newcomers can find their way."
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-1
+        point:
+          block: edit
+          input: VALUE
+        text: The README in this practice only has the project name so far. Change line 2 to "how to play".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-2
+        point:
+          block: edit2
+          input: VALUE
+        text: Line 3 is "author and materials", right?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-3
+        point:
+          block: puraSend
+        text: That's it. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-4
+        text: The number missing is 0, and it says "Clear to newcomers"!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-5
+        text: For a real README, put the file in your project folder, commit it, and send it to GitHub. If you wrote it directly on the GitHub page, bring it back to your computer too.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: more-1
+        text: If I change the controls, what about the README?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-2
+        text: Update it together with the project. An old explanation can cause more trouble than none.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: more-3
+        text: I changed the arrow keys to the space key, so I'll fix "how to play" right away.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

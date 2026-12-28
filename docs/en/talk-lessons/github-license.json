@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "github-license",
+  "part": "Getting started",
+  "goal": "I can explain the difference between having a license and having none.",
+  "term": "license",
+  "definition": "The conditions, set by the author, for using, changing and sharing a project.",
+  "sequence": [
+    "Think about what you want to allow",
+    "Choose a license that fits",
+    "Add a LICENSE file"
+  ],
+  "practice": "Try three licenses, and compare the conditions for sharing a changed version.",
+  "question": "If something is public, may you freely change it and share it?",
+  "rubric": "I can explain that being public and having permission are different things, and name one condition of the license I chose.",
+  "project": "practice/license.sb3",
+  "title": "Choose a license",
+  "summary": "Tell other people how they may use your project.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "I found a game that's public. I can swap the cat for a dog and share it, right?"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "Being able to see it doesn't mean you may change it and share it. Let's look for a license."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "A license is the author's conditions: \"You may use it like this.\" It's usually in a file called \"LICENSE\"."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "What if there isn't one?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "You can still view it on GitHub and fork it. But if you want to share a changed version, ask the author for permission."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "For programs, MIT and MPL-2.0 are common. For pictures and sounds, people often use Creative Commons."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "First, try it as it is, with \"none\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "So I need the author's permission before I share it."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "Change the license to \"MIT\", and run it again.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "If I keep the copyright notice and the license text, I can change it and share it."
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "Try \"MPL-2.0\" too.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "When I share it, I also publish the source of the files I changed, under the same license."
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "For a real project, put the full text of the license you chose in a file called LICENSE. This practice shows only some of the conditions, so read the license itself or a guide before you choose.",
+          "links": [
+            {
+              "label": "GitHub Docs: Licensing a repository",
+              "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository"
+            },
+            {
+              "label": "Choose a License",
+              "url": "https://choosealicense.com/"
+            },
+            {
+              "label": "Creative Commons",
+              "url": "https://creativecommons.org/licenses/"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "Can I put MIT on a picture my friend drew?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "The person who drew it decides that. Ask your friend, and write the author and the conditions in the README. The same goes for any material you borrowed."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "If you're not sure, ask a teacher or your family before you make it public."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-license-0.svg",
+      "title": "Choose a license",
+      "description": "I can explain the difference between having a license and having none.",
+      "captions": [
+        "Think about what you want to allow",
+        "Choose a license that fits",
+        "Add a LICENSE file"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-license-1.svg",
+      "title": "license",
+      "description": "The conditions, set by the author, for using, changing and sharing a project.",
+      "captions": [
+        "license",
+        "The conditions, set by the author, for using, changing and sharing a project.",
+        "I can explain the difference between having a license and having none."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-license-2.svg",
+      "title": "Choose a license: what to do",
+      "description": "Try three licenses, and compare the conditions for sharing a changed version.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Try three licenses, and compare the conditions for sharing a changed version."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-license-3.svg",
+      "title": "If something is public, may you freely change it and share it?",
+      "description": "I can explain that being public and having permission are different things, and name one condition of the license I chose.",
+      "captions": [
+        "If something is public, may you freely change it and share it?",
+        "The conditions, set by the author, for using, changing and sharing a project.",
+        "I can explain that being public and having permission are different things, and name one condition of the license I chose."
+      ]
+    }
+  ]
+}

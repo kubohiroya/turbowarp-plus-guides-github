@@ -1,0 +1,102 @@
+strings:
+- ja: 公開する
+  en: Publishing
+- ja: Wikiにまとめる
+  en: Collect it in a wiki
+- ja: 長い説明や資料を、READMEから分けて整理します。
+  en: Move long explanations and notes out of the README and put them in order.
+- ja: README・Wiki・Issueを内容で使い分けられる。
+  en: I can choose between the README, the wiki and an issue to suit what I write.
+- ja: リポジトリに付けられる、複数ページの資料をまとめる場所。
+  en: A place in a repository to collect notes on several pages.
+- ja: READMEは短い入り口
+  en: 'README: a short entrance'
+- ja: Wikiは詳しい資料
+  en: 'Wiki: detailed notes'
+- ja: Issueは直したいこと
+  en: 'Issue: something to fix'
+- ja: 3種類の内容の置き場所を比べる。
+  en: Compare where three kinds of writing belong.
+- ja: READMEが長くなりすぎたら、どうする？
+  en: What do you do when the README gets too long?
+- ja: 三つの置き場所の違いを、自分の作品の例で説明できる。
+  en: I can explain how the three places differ, with examples from my own project.
+- ja: GitHub Docs：Wikiについて
+  en: 'GitHub Docs: About wikis'
+- ja: GitHub Docs：Wikiを編集する
+  en: 'GitHub Docs: Adding or editing wiki pages'
+- ja: 書きたいこと
+  en: what to write
+- ja: READMEかWikiかIssueか、理由を付けて選ぼう
+  en: README, Wiki or Issue? Choose one and say why
+- ja: 最初の説明
+  en: first explanation
+- ja: 長い攻略資料
+  en: long walkthrough
+- ja: 直したい不具合
+  en: bug to fix
+- ja: 全20ステージの詳しい攻略を、何ページかに分けて残したい。どこがいい？
+  en: You want to keep a detailed walkthrough of all 20 stages, split over several pages. Where does it belong?
+- ja: 入り口の説明が埋もれてしまうよ。
+  en: It would bury the explanation at the entrance.
+- ja: 長い資料をページに分けられるよ。
+  en: You can split long notes into pages.
+- ja: やることを話し合い、終わったら閉じる場所だよ。
+  en: That's for talking about something to do, and you close it when it's done.
+- ja: 読み返す長い資料には、Wikiが向いています。
+  en: A wiki suits long notes that people come back to read.
+- ja: 自分の作品の説明を、README、Wiki、Issueに分けよう。
+  en: Sort the explanations of your own project into README, wiki and issues.
+- ja: それぞれに書くことと、そう分けた理由。
+  en: What goes in each place, and why you sorted it that way.
+- ja: 初めての人の入り口が短く、資料とやることが混ざっていないか。
+  en: Is the entrance for newcomers short, and are the notes kept apart from things to do?
+lines:
+  motivation-1:
+    ja: READMEに全ステージの攻略を書いたら、遊び方が見つからなくなった。
+    en: I wrote how to beat every stage in the README, and now nobody can find how to play.
+  motivation-2:
+    ja: 入り口の説明と、詳しい資料を分けよう。
+    en: Let's separate the explanation at the entrance from the detailed notes.
+  feature-1:
+    ja: Wikiには、長い説明を何ページにも分けて置けるよ。攻略、キャラクターの設定、作り方の記録に向いている。
+    en: In a wiki, you can split long explanations over many pages. It's good for walkthroughs, notes about characters, and records of how you made things.
+  feature-2:
+    ja: Issueに書くのとは違う？
+    en: Is that different from writing an issue?
+  feature-3:
+    ja: Issueは、直したいことや、やることを一つずつ話し合って、終わったら閉じる場所。Wikiは読み返す資料だよ。
+    en: An issue is for talking about one thing to fix or do, and you close it when it's done. A wiki holds notes that people come back to read.
+  feature-4:
+    ja: 無料のプランでWikiを使えるのは、公開リポジトリだけだよ。
+    en: On the free plan, you can only use a wiki with public repositories.
+  practice-1:
+    ja: まず「最初の説明」の置き場所を見てみよう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: First, see where a "first explanation" belongs. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-2:
+    ja: READMEだね。
+    en: It's the README.
+  practice-3:
+    ja: 「長い攻略資料」に変えると？
+    en: What if you change it to "long walkthrough"?
+  practice-4:
+    ja: Wikiになった。
+    en: Now it's the wiki.
+  practice-5:
+    ja: 「直したい不具合」も試そう。
+    en: Try "bug to fix" too.
+  practice-6:
+    ja: これはIssue！
+    en: This one is an issue!
+  practice-7:
+    ja: 本物は、リポジトリの「Wiki」タブから最初のページを作るよ。タブがなければ、Settingsで有効になっているか確かめて。
+    en: For a real wiki, make the first page from the "Wiki" tab of the repository. If there's no tab, check in Settings that it's turned on.
+  more-1:
+    ja: Wikiはだれでも書き換えられるの？
+    en: Can anyone change a wiki?
+  more-2:
+    ja: はじめは、リポジトリに書き込める人だけ。公開リポジトリでは、だれでも編集できる設定にも変えられるよ。
+    en: At first, only people who can write to the repository. For a public repository, you can also change the setting so that anyone can edit it.
+  more-3:
+    ja: Wikiの履歴は、作品とは別に残る。作品の版と必ずそろえたい説明は、リポジトリの中に置こう。
+    en: The history of a wiki is kept apart from the project. If an explanation must always match a version of the project, keep it inside the repository.

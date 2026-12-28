@@ -1,0 +1,106 @@
+strings:
+- ja: はじめる
+  en: Getting started
+- ja: テンプレートから始める
+  en: Start from a template
+- ja: 決まったフォルダーや設定を使って、新しい作品を始めます。
+  en: Start a new project with folders and settings that are already prepared.
+- ja: テンプレートとフォークを目的に合わせて選べる。
+  en: I can choose between a template and a fork to suit my purpose.
+- ja: テンプレートリポジトリ
+  en: template repository
+- ja: フォルダーやファイルの構成を写して、新しいリポジトリを作れるひな形。
+  en: A model repository. You can make a new repository with a copy of its folders and files.
+- ja: ひな形を選ぶ
+  en: Choose a template
+- ja: 自分のリポジトリを作る
+  en: Make your own repository
+- ja: 名前やREADMEを書き換える
+  en: Change the name and the README
+- ja: フォークとテンプレートで、最初の履歴を比べる。
+  en: Compare the first history of a fork and of a template.
+- ja: 新しい作品を始めるなら、どちらを選ぶ？
+  en: Which one do you choose to start a new project?
+- ja: 最初の履歴と目的の違いから、使い分けを説明できる。
+  en: I can explain when to use each from their first history and their purpose.
+- ja: GitHub Docs：テンプレートから作成
+  en: 'GitHub Docs: Creating a repository from a template'
+- ja: GitHub Docs：テンプレートを作る
+  en: 'GitHub Docs: Creating a template repository'
+- ja: 作り方
+  en: way to start
+- ja: フォーク
+  en: fork
+- ja: テンプレート
+  en: template
+- ja: 最初の履歴
+  en: first history
+- ja: 不明
+  en: unknown
+- ja: 「フォーク」か「テンプレート」を入れよう
+  en: Enter "fork" or "template"
+- ja: 元の履歴をすべて引き継ぐ
+  en: keeps all of the original history
+- ja: 元の作品へ変更を提案しやすい
+  en: Good for suggesting changes to the original
+- ja: コミット1個から始まる
+  en: starts with one commit
+- ja: 新しい作品を始めやすい
+  en: Good for starting a new project
+- ja: 友だちの作品のまちがいを直し、変更を提案したい。どちらが向いている？
+  en: You want to fix a mistake in a friend's project and suggest the change. Which one suits that?
+- ja: 元の履歴とつながっているので、提案しやすいよ。
+  en: It's connected to the original history, so it's easy to suggest a change.
+- ja: 履歴がつながっていないので、提案には向かないよ。
+  en: Its history isn't connected, so it doesn't suit suggestions.
+- ja: テンプレートは新しい作品を始めるときに使います。
+  en: Use a template when you start a new project.
+- ja: 次の作品でも使いたいフォルダーとファイルを選び、自分のひな形を設計しよう。
+  en: Choose the folders and files you want in your next project too, and design your own template.
+- ja: 入れるファイル、作品ごとに書き換える場所、入れないもの。
+  en: The files to put in, the places to change for each project, and what to leave out.
+- ja: どの作品でも使うものだけを選び、書き換える場所が分かるか。
+  en: Did you choose only things that every project uses, and is it clear what to change?
+lines:
+  motivation-1:
+    ja: 作品を作るたびに、フォルダーとREADMEとLICENSEを用意するのが大変。
+    en: Every time I start a project, I have to prepare folders, a README and a LICENSE. It's a lot of work.
+  motivation-2:
+    ja: 毎回同じ準備をするなら、ひな形にしておこう。
+    en: If you prepare the same things each time, make a template.
+  feature-1:
+    ja: テンプレートリポジトリからは、同じフォルダーとファイルを持つ新しいリポジトリを作れるよ。
+    en: From a template repository, you can make a new repository with the same folders and files.
+  feature-2:
+    ja: フォークとは違うの？
+    en: Is that different from a fork?
+  feature-3:
+    ja: フォークは元の履歴ごと引き継ぐ。元の作品に変更を提案したいときに便利。テンプレートは、新しい作品を始めるためのものだよ。
+    en: A fork keeps all of the original history. It's useful when you want to suggest changes to the original project. A template is for starting a new project.
+  practice-1:
+    ja: まず「フォーク」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: First, try it as it is, with "fork". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-2:
+    ja: 元の履歴をすべて引き継いでいる。
+    en: It keeps all of the original history.
+  practice-3:
+    ja: 作り方を「テンプレート」に変えて、比べてみて。
+    en: Change the way to start to "template", and compare.
+  practice-4:
+    ja: コミット1個から始まった。まっさらな作品みたい！
+    en: It started with one commit. It's like a brand-new project!
+  practice-5:
+    ja: 本物は、テンプレートのページで「Use this template」から「Create a new repository」を選ぶよ。
+    en: For a real one, open the page of the template, click "Use this template", and choose "Create a new repository".
+  practice-6:
+    ja: 自分のリポジトリをひな形にするなら、Settingsで「Template repository」にチェックを付ける。
+    en: To make your own repository a template, check "Template repository" in Settings.
+  more-1:
+    ja: できたら、すぐ作り始めていい？
+    en: Once I have it, can I start making things right away?
+  more-2:
+    ja: 先に、作品名、README、LICENSEの作者名を自分の作品に合わせよう。ひな形のままだと、別の作品の説明が残ってしまう。
+    en: First, change the project name, the README and the author's name in LICENSE to match your project. Otherwise the explanation of another project stays in yours.
+  more-3:
+    ja: ひな形を後で直しても、もう作ったリポジトリには自動では届かないことも覚えておいてね。
+    en: 'Remember this too: if you change the template later, the repositories you already made from it don''t change by themselves.'

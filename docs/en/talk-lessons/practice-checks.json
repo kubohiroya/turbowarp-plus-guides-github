@@ -1,0 +1,52 @@
+[
+  {
+    "id": "github-repository",
+    "fixture": "../practice/repository.sb3",
+    "check": "I can explain in my own words how Public and Private differ, and what an invitation does."
+  },
+  {
+    "id": "github-readme",
+    "fixture": "../practice/readme.sb3",
+    "check": "I can name what a README needs, and write headings and bullet lists in Markdown."
+  },
+  {
+    "id": "github-license",
+    "fixture": "../practice/license.sb3",
+    "check": "I can explain that being public and having permission are different things, and name one condition of the license I chose."
+  },
+  {
+    "id": "github-template",
+    "fixture": "../practice/template.sb3",
+    "check": "I can explain when to use each from their first history and their purpose."
+  },
+  {
+    "id": "github-release",
+    "fixture": "../practice/release.sb3",
+    "check": "I can tell what the three numbers mean, and what the people who receive the project need to know."
+  },
+  {
+    "id": "github-pages",
+    "fixture": "../practice/pages.sb3",
+    "check": "I can explain how the place of index.html and the publishing source are related."
+  },
+  {
+    "id": "github-wiki",
+    "fixture": "../practice/wiki.sb3",
+    "check": "I can explain how the three places differ, with examples from my own project."
+  },
+  {
+    "id": "github-rules",
+    "fixture": "../practice/rules.sb3",
+    "check": "I can explain why both the approval and the check are needed."
+  },
+  {
+    "id": "github-ssh",
+    "fixture": "../practice/ssh.sb3",
+    "check": "I can explain where each key belongs, and why I must not give the private key to anyone."
+  },
+  {
+    "id": "github-education",
+    "fixture": "../practice/education.sb3",
+    "check": "I can name the conditions, the documents, and asking my family or a teacher."
+  }
+]

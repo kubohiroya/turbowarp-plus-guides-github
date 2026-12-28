@@ -1,0 +1,28 @@
+# 全単元に共通する英訳。ja は原文と一致しなければならず、違えばビルドが止まります。
+strings:
+- ja: プラとモコ
+  en: Pura and Moko
+- ja: プラ
+  en: Pura
+- ja: モコ
+  en: Moko
+- ja: 動機
+  en: Motivation
+- ja: 機能
+  en: What it does
+- ja: 使い方
+  en: Try it
+- ja: 補足
+  en: More
+- ja: 結果
+  en: result
+- ja: 背景
+  en: backdrop
+- ja: GitHubの実習
+  en: GitHub practice
+- ja: リポジトリ
+  en: repository
+- ja: Git教室：この単元の参考文献
+  en: 'Git course: references for this unit (Japanese)'
+- ja: 会話と実習の結果をもう一度見てみよう。
+  en: Look again at the conversation and at the result of the practice.

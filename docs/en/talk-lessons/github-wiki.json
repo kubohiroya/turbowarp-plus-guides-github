@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "id": "github-wiki",
+  "part": "Publishing",
+  "goal": "I can choose between the README, the wiki and an issue to suit what I write.",
+  "term": "Wiki",
+  "definition": "A place in a repository to collect notes on several pages.",
+  "sequence": [
+    "README: a short entrance",
+    "Wiki: detailed notes",
+    "Issue: something to fix"
+  ],
+  "practice": "Compare where three kinds of writing belong.",
+  "question": "What do you do when the README gets too long?",
+  "rubric": "I can explain how the three places differ, with examples from my own project.",
+  "project": "practice/wiki.sb3",
+  "title": "Collect it in a wiki",
+  "summary": "Move long explanations and notes out of the README and put them in order.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "I wrote how to beat every stage in the README, and now nobody can find how to play."
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "Let's separate the explanation at the entrance from the detailed notes."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "In a wiki, you can split long explanations over many pages. It's good for walkthroughs, notes about characters, and records of how you made things."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "Is that different from writing an issue?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "An issue is for talking about one thing to fix or do, and you close it when it's done. A wiki holds notes that people come back to read."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "On the free plan, you can only use a wiki with public repositories."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "First, see where a \"first explanation\" belongs. Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "It's the README."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "What if you change it to \"long walkthrough\"?",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "Now it's the wiki."
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "Try \"bug to fix\" too.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "This one is an issue!"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "For a real wiki, make the first page from the \"Wiki\" tab of the repository. If there's no tab, check in Settings that it's turned on.",
+          "links": [
+            {
+              "label": "GitHub Docs: About wikis",
+              "url": "https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis"
+            },
+            {
+              "label": "GitHub Docs: Adding or editing wiki pages",
+              "url": "https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#publish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "Can anyone change a wiki?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "At first, only people who can write to the repository. For a public repository, you can also change the setting so that anyone can edit it."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "The history of a wiki is kept apart from the project. If an explanation must always match a version of the project, keep it inside the repository."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-wiki-0.svg",
+      "title": "Collect it in a wiki",
+      "description": "I can choose between the README, the wiki and an issue to suit what I write.",
+      "captions": [
+        "README: a short entrance",
+        "Wiki: detailed notes",
+        "Issue: something to fix"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-wiki-1.svg",
+      "title": "Wiki",
+      "description": "A place in a repository to collect notes on several pages.",
+      "captions": [
+        "Wiki",
+        "A place in a repository to collect notes on several pages.",
+        "I can choose between the README, the wiki and an issue to suit what I write."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-wiki-2.svg",
+      "title": "Collect it in a wiki: what to do",
+      "description": "Compare where three kinds of writing belong.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Compare where three kinds of writing belong."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-wiki-3.svg",
+      "title": "What do you do when the README gets too long?",
+      "description": "I can explain how the three places differ, with examples from my own project.",
+      "captions": [
+        "What do you do when the README gets too long?",
+        "A place in a repository to collect notes on several pages.",
+        "I can explain how the three places differ, with examples from my own project."
+      ]
+    }
+  ]
+}

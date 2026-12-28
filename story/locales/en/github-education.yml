@@ -1,0 +1,111 @@
+strings:
+- ja: 一緒に使う
+  en: Working together
+- ja: 学生向けの特典を申し込む
+  en: Apply for student benefits
+- ja: GitHub Educationの条件と、申し込みに必要なものを確かめます。
+  en: Check the conditions of GitHub Education and what you need to apply.
+- ja: 申し込みの条件と準備するものを自分で確かめられる。
+  en: I can check the conditions and what to prepare by myself.
+- ja: 学生や先生が、審査を受けて開発用のツールなどの特典を使える制度。
+  en: A program that gives students and teachers developer tools and other benefits after a review.
+- ja: 条件を確かめる
+  en: Check the conditions
+- ja: 在学を示すものを用意する
+  en: Prepare proof that you are a student
+- ja: 申し込んで結果を待つ
+  en: Apply and wait for the result
+- ja: 証明を用意した場合と、まだの場合を比べる。
+  en: Compare having the proof ready with not having it yet.
+- ja: 13歳以上で在学中。ほかに何が必要？
+  en: You are 13 or older and a student. What else do you need?
+- ja: 条件、必要な書類、家の人や先生に相談することを挙げられる。
+  en: I can name the conditions, the documents, and asking my family or a teacher.
+- ja: GitHub Docs：学生として申し込む
+  en: 'GitHub Docs: Applying as a student'
+- ja: GitHub Docs：うまくいかないとき
+  en: 'GitHub Docs: Solving problems with your access'
+- ja: 在学
+  en: student
+- ja: している
+  en: 'yes'
+- ja: 年齢
+  en: age
+- ja: 証明
+  en: proof
+- ja: まだ
+  en: not yet
+- ja: 用意した
+  en: ready
+- ja: 13歳になってから申し込む
+  en: Apply when you turn 13
+- ja: 申請の準備ができた
+  en: Ready to apply
+- ja: 在学を示す書類を用意する
+  en: Prepare a document that shows you're a student
+- ja: 学生としては申し込めない
+  en: You can't apply as a student
+- ja: 15歳の高校生。申し込む前に用意するものは？
+  en: A 15-year-old high school student wants to apply. What do they prepare first?
+- ja: 在学中だと分かる証明
+  en: Proof of being a student
+- ja: 学生証や在学証明書などだよ。
+  en: A student ID or an enrollment letter, for example.
+- ja: 友だちのパスワード
+  en: A friend's password
+- ja: ほかの人のパスワードは、聞いても使ってもいけないよ。
+  en: Never ask for or use someone else's password.
+- ja: 在学を示すものと、自分のGitHubアカウントが必要です。
+  en: You need something that shows you are a student, and your own GitHub account.
+- ja: 公式ページを読み、申し込みの準備表を作ろう。個人情報は書かないこと。
+  en: Read the official page, and make a list to prepare for applying. Don't write personal information.
+- ja: 確かめた条件、用意するもの、相談する人、ページを見た日。
+  en: The conditions you checked, what to prepare, who to talk to, and the date you saw the page.
+- ja: 最新の条件を公式ページで確かめ、個人情報を守る方法も書いたか。
+  en: Did you check the latest conditions on the official page, and write how to protect your personal information?
+lines:
+  motivation-1:
+    ja: 学生だと、使えるツールが増えるって聞いたよ。学生なら、だれでもすぐ使える？
+    en: I heard that students get more tools. Can any student use them right away?
+  motivation-2:
+    ja: 申し込みと確認が必要なんだ。まず条件を見てみよう。
+    en: You have to apply, and GitHub checks your application. Let's look at the conditions first.
+  feature-1:
+    ja: 条件は、13歳以上で、高校や大学など、学位や卒業資格を取れる課程に在学していること。自分の個人アカウントもいるよ。
+    en: You need to be at least 13, and enrolled in a course that leads to a degree or diploma, such as at a high school or university. You also need your own personal account.
+  feature-2:
+    ja: 学生だって、どうやって示すの？
+    en: How do I show that I'm a student?
+  feature-3:
+    ja: 在学中だと分かる日付入りの学生証、時間割、成績証明書、在学証明書など。学校のメールアドレスが必要になることもあるよ。
+    en: With a dated student ID, a class schedule, a transcript or an enrollment letter, for example. You may also need a school email address.
+  feature-4:
+    ja: 中学生など、自分の課程が当てはまるか分からないときは、公式の案内を先生や家の人と確かめよう。
+    en: If you're not sure that your course counts, for example in junior high school, check the official page with a teacher or your family.
+  practice-1:
+    ja: 実習の人は15歳で在学中。でも証明は「まだ」。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: The person in this practice is 15 and a student. But the proof is "not yet". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-2:
+    ja: 在学を示す書類を用意する、だって。
+    en: It says to prepare a document that shows you're a student.
+  practice-3:
+    ja: 証明を「用意した」に変えて、もう一度。
+    en: Change the proof to "ready", and run it again.
+  practice-4:
+    ja: 申請の準備ができた！
+    en: It's ready to apply!
+  practice-5:
+    ja: 本物は、GitHubの「Education benefits」の設定で「Start an application」を選ぶよ。必要なことを入力して「Submit application」で送る。
+    en: For a real application, choose "Start an application" in the "Education benefits" settings on GitHub. Fill in what's needed, and send it with "Submit application".
+  more-1:
+    ja: 学生証には、名前や顔写真、番号が載っている。申し込む前に家の人や先生に相談し、GitHubの申請画面だけに送ってね。
+    en: A student ID shows your name, your photo and a number. Talk to your family or a teacher before you apply, and send it only through GitHub's application page.
+  more-2:
+    ja: Issueやチャットに貼っちゃだめだね。通らなかったら？
+    en: So I mustn't put it in an issue or a chat. What if it's not accepted?
+  more-3:
+    ja: 理由を読んで、書類や学校のメールを直して申し込もう。条件や特典は変わるから、最新の公式ページを見てね。
+    en: Read the reason, fix the document or the school email address, and apply again. The conditions and benefits change, so look at the latest official page.
+  more-4:
+    ja: 特典がなくても、この講座で試したことの多くは無料で始められるね。
+    en: Even without the benefits, I can start most of what we tried in this course for free.

@@ -1,0 +1,114 @@
+strings:
+- ja: 一緒に使う
+  en: Working together
+- ja: 仲間とルールを決める
+  en: Set rules with your team
+- ja: 共同編集者を招待し、mainに入れる前の確認を決めます。
+  en: Invite people to work with you, and decide what to check before a change goes into main.
+- ja: 承認と検査の条件から、マージできるか判断できる。
+  en: I can tell from the approvals and the checks whether a change can be merged.
+- ja: ルールセット
+  en: ruleset
+- ja: ブランチを変更するときに守る条件を、リポジトリに設定する機能。
+  en: A feature that sets the conditions for changing a branch of a repository.
+- ja: 仲間を招待する
+  en: Invite your team
+- ja: 承認と検査を条件にする
+  en: Require approvals and checks
+- ja: そろってからマージする
+  en: Merge when you have both
+- ja: 承認の数と検査を変え、マージできる条件を見つける。
+  en: Change the approvals and the check, and find out when you can merge.
+- ja: 検査は成功。承認は0。マージできる？
+  en: The check passed. There are 0 approvals. Can you merge?
+- ja: 承認と検査の両方が必要な理由を説明できる。
+  en: I can explain why both the approval and the check are needed.
+- ja: GitHub Docs：共同編集者を招待する
+  en: 'GitHub Docs: Inviting collaborators'
+- ja: GitHub Docs：ルールセットについて
+  en: 'GitHub Docs: About rulesets'
+- ja: Git教室：Issueからマージまで
+  en: 'Git course: From an issue to a merge (Japanese)'
+- ja: 承認の数
+  en: approvals
+- ja: 必要な承認
+  en: approvals needed
+- ja: 検査
+  en: check
+- ja: 失敗
+  en: failed
+- ja: 成功
+  en: passed
+- ja: マージできない：承認が足りない
+  en: 'Can''t merge: not enough approvals'
+- ja: マージできる
+  en: Ready to merge
+- ja: マージできない：検査が通っていない
+  en: 'Can''t merge: the check hasn''t passed'
+- ja: 承認が1件必要なルールで、一人だけで作っています。自分のPRはどうなる？
+  en: The rule needs 1 approval, and you work alone. What happens to your own PR?
+- ja: 自分で承認してマージできる
+  en: You approve it yourself and merge it
+- ja: 自分のPRは、自分では承認できないよ。
+  en: You can't approve your own PR.
+- ja: 承認が足りず、止まる
+  en: It stops, because there are not enough approvals
+- ja: チームの人数に合うルールを選ぼう。
+  en: Choose rules that suit the number of people in your team.
+- ja: 必要な承認数は、確認できる人がいるかを考えて決めます。
+  en: Decide how many approvals to require by thinking about who can check the changes.
+- ja: 二人で作る作品のルールを考えよう。
+  en: Think of rules for a project that two people make.
+- ja: 必要な承認の数、自動の検査、急いで直すときの約束。
+  en: The number of approvals, the automatic checks, and what you agreed for urgent fixes.
+- ja: 人数に合っていて、確認を飛ばす場合の扱いも決めているか。
+  en: Do the rules suit the number of people, and did you decide what happens when a check is skipped?
+lines:
+  motivation-1:
+    ja: 二人で作り始めたら、確認していない変更がmainに入って、ネコが動かなくなった！
+    en: Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move!
+  motivation-2:
+    ja: 責めるより、間違いが入りにくい仕組みを作ろう。
+    en: Instead of blaming anyone, let's make it harder for mistakes to get in.
+  feature-1:
+    ja: 一緒に作る人は、共同編集者として招待するよ。相手が招待を受けると、書き込めるようになる。
+    en: Invite the people you work with as collaborators. When they accept the invitation, they can write to the repository.
+  feature-2:
+    ja: ルールセットでは、mainに入れる前に「だれかの承認」や「検査の成功」を必要にできる。
+    en: With a ruleset, you can require "someone's approval" or "passing checks" before a change goes into main.
+  feature-3:
+    ja: 口で約束するだけじゃなくて、GitHubが止めてくれるんだ。
+    en: So it's not just a promise. GitHub stops it for us.
+  feature-4:
+    ja: 無料のプランでルールセットを使えるのは、公開リポジトリだけ。使えないときは、チームの約束として守ろう。
+    en: On the free plan, rulesets only work with public repositories. If you can't use them, keep the rules as a promise in your team.
+  practice-1:
+    ja: 今は承認が0、検査は失敗。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: Now there are 0 approvals, and the check is "failed". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-2:
+    ja: 承認が足りなくてマージできない。
+    en: I can't merge, because there aren't enough approvals.
+  practice-3:
+    ja: 承認の数を「1」に変えよう。
+    en: Change approvals to "1".
+  practice-4:
+    ja: 次は「検査が通っていない」で止まった。
+    en: Now it stopped because the check hasn't passed.
+  practice-5:
+    ja: 検査を「成功」に変えて、もう一度。
+    en: Change the check to "passed", and run it again.
+  practice-6:
+    ja: 両方そろって、マージできる！
+    en: With both, I can merge!
+  practice-7:
+    ja: 本物は、招待はSettingsの「Collaborators」、ルールは「Rules」の「Rulesets」で決めるよ。
+    en: For a real repository, invite people under "Collaborators" in Settings, and set the rules under "Rulesets" in "Rules".
+  more-1:
+    ja: 一人で作っているときも、承認を1にする？
+    en: Should I require 1 approval when I work alone, too?
+  more-2:
+    ja: 自分のPRは自分では承認できないから、進めなくなってしまう。一人なら、まず検査だけを条件にするといいよ。
+    en: You can't approve your own PR, so you'd get stuck. If you work alone, start by requiring only the checks.
+  more-3:
+    ja: Issueを作り、ブランチを分け、PRを確認してマージする手順は、Git教室で練習できるよ。
+    en: 'You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it.'

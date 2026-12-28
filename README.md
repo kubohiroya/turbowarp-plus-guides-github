@@ -19,11 +19,22 @@ Issueからブランチ、プルリクエスト、マージまでの流れは [G
 - 参考文献の案内: `docs/references.html`（手書き。各ページの目次には `story/course.json` の `extras` から載ります）。文献の一覧はGit教室の [参考文献](https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html) にあります。
 - 実習: `scripts/practice.py`（`docs/practice/*.sb3` を生成）。値や結果を変えたら、会話と `test/practice.test.mjs` も直します。
 
+## 英語版
+
+`docs/en/` は日本語の正本から生成します。編集するのは訳文だけです。
+
+- `story/locales/en/github-*.yml`: 単元ごとの訳。`strings` は題名、到達目標、確認問題、実習の変数名や値、`lines` は会話です。
+- `story/locales/en/common.yml`: 全単元に共通する言葉、`course.yml`: 講座の題名と概要
+- `story/locales/en/pages/references.html`: 参考文献の案内（手書き）
+
+どの項目にも原文 `ja` と訳文 `en` を書きます。日本語の原文を変えたのに訳を直していないと、ビルドが止まります。`npm run check:locales` は、日本語版とのブロック構造の一致、残った日本語、リンクを検査します。
+
 Node.js 24 と Python 3.12 を使います。
 
 ```sh
 npm ci --ignore-scripts
 npm run build
 npm test
+npm run check:locales
 npm run check:chapter-scroll
 ```
