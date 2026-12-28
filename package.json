@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@kubohiroya/turbowarp-kamishibai-app": "4.0.125",
-    "@kubohiroya/turbowarp-plus-guides-template": "https://codeload.github.com/kubohiroya/turbowarp-plus-guides-template/tar.gz/d57f6c7120c1d80009b039c48f6450c68fb4e491"
+    "@kubohiroya/turbowarp-plus-guides-template": "0.13.0"
   },
   "devDependencies": {
     "playwright": "1.64.1"
