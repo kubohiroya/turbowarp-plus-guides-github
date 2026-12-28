@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "id": "github-readme",
+  "part": "Getting started",
+  "goal": "I can write the project name, how to play, and the author and materials in a README.",
+  "term": "README",
+  "definition": "The text that appears first when someone opens a repository. The file is usually called README.md.",
+  "sequence": [
+    "Say what the project is",
+    "Say how to play",
+    "Name the author and materials"
+  ],
+  "practice": "Fill in the two missing items, and bring the number missing down to 0.",
+  "question": "What does someone who sees it for the first time want to know first?",
+  "rubric": "I can name what a README needs, and write headings and bullet lists in Markdown.",
+  "project": "practice/readme.sb3",
+  "title": "Write a README",
+  "summary": "Use Markdown to write what people read first when they open your project.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "People looked at my repository, but they asked me, \"How do you play this?\""
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "With only a list of files, nobody can tell what the project is. Let's put an explanation at the entrance."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "If you add a file called README.md, its contents appear when someone opens the repository."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "What does \".md\" mean?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "It means the file is written in Markdown. Start a line with \"# \" for a heading, or with \"- \" for a bullet list."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "Start with three things: the project name, how to play, and the author and materials. Then even newcomers can find their way."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "The README in this practice only has the project name so far. Change line 2 to \"how to play\".",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "Line 3 is \"author and materials\", right?",
+          "point": {
+            "block": "edit2",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "That's it. Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "The number missing is 0, and it says \"Clear to newcomers\"!"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "For a real README, put the file in your project folder, commit it, and send it to GitHub. If you wrote it directly on the GitHub page, bring it back to your computer too.",
+          "links": [
+            {
+              "label": "GitHub Docs: About READMEs",
+              "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+            },
+            {
+              "label": "GitHub Docs: Basic writing and formatting syntax",
+              "url": "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "If I change the controls, what about the README?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "Update it together with the project. An old explanation can cause more trouble than none."
+        },
+        {
+          "id": "more-3",
+          "actor": "moko",
+          "text": "I changed the arrow keys to the space key, so I'll fix \"how to play\" right away."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-readme-0.svg",
+      "title": "Write a README",
+      "description": "I can write the project name, how to play, and the author and materials in a README.",
+      "captions": [
+        "Say what the project is",
+        "Say how to play",
+        "Name the author and materials"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-readme-1.svg",
+      "title": "README",
+      "description": "The text that appears first when someone opens a repository. The file is usually called README.md.",
+      "captions": [
+        "README",
+        "The text that appears first when someone opens a repository. The file is usually called README.md.",
+        "I can write the project name, how to play, and the author and materials in a README."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-readme-2.svg",
+      "title": "Write a README: what to do",
+      "description": "Fill in the two missing items, and bring the number missing down to 0.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Fill in the two missing items, and bring the number missing down to 0."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-readme-3.svg",
+      "title": "What does someone who sees it for the first time want to know first?",
+      "description": "I can name what a README needs, and write headings and bullet lists in Markdown.",
+      "captions": [
+        "What does someone who sees it for the first time want to know first?",
+        "The text that appears first when someone opens a repository. The file is usually called README.md.",
+        "I can name what a README needs, and write headings and bullet lists in Markdown."
+      ]
+    }
+  ]
+}

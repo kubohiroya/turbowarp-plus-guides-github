@@ -1,0 +1,10 @@
+# 講座の題名と概要、手書きのページの名前。英語のページは pages/ に置きます。
+title:
+  ja: プラとモコのGitHub活用講座
+  en: GitHub in Practice with Pura and Moko
+summary:
+  ja: リポジトリの作成から公開、共同制作まで、GitHubの機能を小さな実習で確かめます。
+  en: 'From making a repository to publishing and working together: check what GitHub does with small exercises.'
+strings:
+- ja: 参考文献
+  en: References

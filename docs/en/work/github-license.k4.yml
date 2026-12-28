@@ -1,0 +1,292 @@
+# Choose a license
+# Generated from the Japanese source story/lessons/github-license.k4.yml and story/locales/en/github-license.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: Choose a license
+  summary: Tell other people how they may use your project.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: motivation-1
+        text: I found a game that's public. I can swap the cat for a dog and share it, right?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: motivation-2
+        text: Being able to see it doesn't mean you may change it and share it. Let's look for a license.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: "A license is the author's conditions: \"You may use it like this.\" It's usually in a file called \"LICENSE\"."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: What if there isn't one?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: You can still view it on GitHub and fork it. But if you want to share a changed version, ask the author for permission.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-4
+        text: For programs, MIT and MPL-2.0 are common. For pictures and sounds, people often use Creative Commons.
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-1
+        point:
+          block: puraSend
+        text: First, try it as it is, with "none". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-2
+        text: So I need the author's permission before I share it.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-3
+        point:
+          block: edit
+          input: VALUE
+        text: Change the license to "MIT", and run it again.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-4
+        text: If I keep the copyright notice and the license text, I can change it and share it.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-5
+        point:
+          block: edit
+          input: VALUE
+        text: Try "MPL-2.0" too.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-6
+        text: When I share it, I also publish the source of the files I changed, under the same license.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-7
+        text: For a real project, put the full text of the license you chose in a file called LICENSE. This practice shows only some of the conditions, so read the license itself or a guide before you choose.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: more-1
+        text: Can I put MIT on a picture my friend drew?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-2
+        text: The person who drew it decides that. Ask your friend, and write the author and the conditions in the README. The same goes for any material you borrowed.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: more-3
+        text: If you're not sure, ask a teacher or your family before you make it public.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

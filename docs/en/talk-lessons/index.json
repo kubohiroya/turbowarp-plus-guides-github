@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "course": "github",
+  "title": "GitHub in Practice with Pura and Moko",
+  "lessons": [
+    {
+      "id": "github-repository",
+      "number": 1,
+      "title": "Make a repository",
+      "topic": "Getting started",
+      "summary": "Choose a name and who can see it, and make a place for your project.",
+      "file": "github-repository.json",
+      "project": "../work/github-repository-4.0.sb3",
+      "script": "../work/github-repository.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-repository-4.0.sb3"
+    },
+    {
+      "id": "github-readme",
+      "number": 2,
+      "title": "Write a README",
+      "topic": "Getting started",
+      "summary": "Use Markdown to write what people read first when they open your project.",
+      "file": "github-readme.json",
+      "project": "../work/github-readme-4.0.sb3",
+      "script": "../work/github-readme.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-readme-4.0.sb3"
+    },
+    {
+      "id": "github-license",
+      "number": 3,
+      "title": "Choose a license",
+      "topic": "Getting started",
+      "summary": "Tell other people how they may use your project.",
+      "file": "github-license.json",
+      "project": "../work/github-license-4.0.sb3",
+      "script": "../work/github-license.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-license-4.0.sb3"
+    },
+    {
+      "id": "github-template",
+      "number": 4,
+      "title": "Start from a template",
+      "topic": "Getting started",
+      "summary": "Start a new project with folders and settings that are already prepared.",
+      "file": "github-template.json",
+      "project": "../work/github-template-4.0.sb3",
+      "script": "../work/github-template.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-template-4.0.sb3"
+    },
+    {
+      "id": "github-release",
+      "number": 5,
+      "title": "Share it with a release",
+      "topic": "Publishing",
+      "summary": "Share a finished project with a version number and a description.",
+      "file": "github-release.json",
+      "project": "../work/github-release-4.0.sb3",
+      "script": "../work/github-release.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-release-4.0.sb3"
+    },
+    {
+      "id": "github-pages",
+      "number": 6,
+      "title": "Show it with Pages",
+      "topic": "Publishing",
+      "summary": "Publish a website about your project from the files in your repository.",
+      "file": "github-pages.json",
+      "project": "../work/github-pages-4.0.sb3",
+      "script": "../work/github-pages.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-pages-4.0.sb3"
+    },
+    {
+      "id": "github-wiki",
+      "number": 7,
+      "title": "Collect it in a wiki",
+      "topic": "Publishing",
+      "summary": "Move long explanations and notes out of the README and put them in order.",
+      "file": "github-wiki.json",
+      "project": "../work/github-wiki-4.0.sb3",
+      "script": "../work/github-wiki.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-wiki-4.0.sb3"
+    },
+    {
+      "id": "github-rules",
+      "number": 8,
+      "title": "Set rules with your team",
+      "topic": "Working together",
+      "summary": "Invite people to work with you, and decide what to check before a change goes into main.",
+      "file": "github-rules.json",
+      "project": "../work/github-rules-4.0.sb3",
+      "script": "../work/github-rules.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-rules-4.0.sb3"
+    },
+    {
+      "id": "github-ssh",
+      "number": 9,
+      "title": "Use an SSH key",
+      "topic": "Working together",
+      "summary": "Learn what the private key and the public key are for, and connect to GitHub from Git outside the editor.",
+      "file": "github-ssh.json",
+      "project": "../work/github-ssh-4.0.sb3",
+      "script": "../work/github-ssh.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-ssh-4.0.sb3"
+    },
+    {
+      "id": "github-education",
+      "number": 10,
+      "title": "Apply for student benefits",
+      "topic": "Working together",
+      "summary": "Check the conditions of GitHub Education and what you need to apply.",
+      "file": "github-education.json",
+      "project": "../work/github-education-4.0.sb3",
+      "script": "../work/github-education.k4.yml",
+      "launchHref": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=en&amp;autoplay=1&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-github%2Fen%2Fwork%2Fgithub-education-4.0.sb3"
+    }
+  ]
+}

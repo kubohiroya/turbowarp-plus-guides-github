@@ -1,0 +1,98 @@
+strings:
+- ja: 公開する
+  en: Publishing
+- ja: Pagesで見せる
+  en: Show it with Pages
+- ja: リポジトリのファイルから、作品を紹介するWebサイトを公開します。
+  en: Publish a website about your project from the files in your repository.
+- ja: 公開元のブランチとフォルダーを正しく選べる。
+  en: I can choose the right branch and folder to publish from.
+- ja: リポジトリのHTMLなどを、Webサイトとして公開する機能。
+  en: A feature that publishes the HTML and other files of a repository as a website.
+- ja: index.htmlを用意する
+  en: Prepare index.html
+- ja: 公開元を選ぶ
+  en: Choose where to publish from
+- ja: 別のブラウザーで開いて確かめる
+  en: Open it in another browser to check
+- ja: 公開するフォルダーを、index.htmlの場所に合わせる。
+  en: Match the folder to publish to the place of index.html.
+- ja: index.htmlを置いたのに見つからない。どこを調べる？
+  en: You added index.html, but the page isn't found. Where do you look?
+- ja: index.htmlの場所と公開元の関係を説明できる。
+  en: I can explain how the place of index.html and the publishing source are related.
+- ja: GitHub Docs：公開元を設定する
+  en: 'GitHub Docs: Configuring a publishing source'
+- ja: GitHub Docs：Pagesのクイックスタート
+  en: 'GitHub Docs: Quickstart for GitHub Pages'
+- ja: 公開するフォルダー
+  en: folder to publish
+- ja: index.htmlの場所
+  en: place of index.html
+- ja: 作品のページが表示される
+  en: The project page appears
+- ja: 作品のページが見つからない
+  en: The project page isn't found
+- ja: index.htmlが/docsにあります。公開元のフォルダーはどれを選ぶ？
+  en: index.html is in /docs. Which folder do you choose to publish from?
+- ja: いちばん上にはindex.htmlがないよ。
+  en: There's no index.html at the top.
+- ja: 入り口のファイルがある場所に合わせるよ。
+  en: Match it to the place of the entrance file.
+- ja: 公開元のフォルダーの中に、入り口のindex.htmlを置きます。
+  en: Put the entrance file, index.html, in the folder you publish from.
+- ja: 作品を紹介するページの構成を考えよう。
+  en: Plan a page that introduces your project.
+- ja: ページに載せるもの、index.htmlの場所、公開してよいか確かめたもの。
+  en: What goes on the page, where index.html is, and what you checked before making it public.
+- ja: 入り口の場所と公開元が合い、公開してはいけない情報を除いているか。
+  en: Does the place of the entrance match the publishing source, and did you leave out information that must not be public?
+lines:
+  motivation-1:
+    ja: ファイルをダウンロードしなくても、リンクを開くだけで遊べたらいいのに。
+    en: I wish people could play just by opening a link, without downloading a file.
+  motivation-2:
+    ja: 作品をHTMLにして、GitHub Pagesで公開すればできるよ。
+    en: They can, if you turn your project into HTML and publish it with GitHub Pages.
+  feature-1:
+    ja: GitHub Pagesは、リポジトリのファイルをWebサイトとして見せる機能。入り口には「index.html」を置く。
+    en: GitHub Pages shows the files of a repository as a website. The entrance is a file called "index.html".
+  feature-2:
+    ja: どのファイルを見せるか、どう決めるの？
+    en: How does it know which files to show?
+  feature-3:
+    ja: ブランチと、フォルダーを選ぶよ。フォルダーは、いちばん上の「/」か「/docs」。
+    en: You choose a branch and a folder. The folder is either "/", the top one, or "/docs".
+  feature-4:
+    ja: 無料のプランで使えるのは、公開リポジトリだけだよ。
+    en: On the free plan, it only works with public repositories.
+  practice-1:
+    ja: 実習では、index.htmlは「/docs」にある。まず、そのまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: In this practice, index.html is in "/docs". First, try it as it is. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-2:
+    ja: 「作品のページが見つからない」だって。
+    en: It says "The project page isn't found".
+  practice-3:
+    ja: 公開するフォルダーを、index.htmlがある「/docs」に合わせよう。
+    en: Change the folder to publish to "/docs", where index.html is.
+  practice-4:
+    ja: 今度は表示された！
+    en: Now it appears!
+  practice-5:
+    ja: 本物は、Settingsの「Pages」で「Deploy from a branch」を選び、ブランチとフォルダーを決めて「Save」を押すよ。
+    en: For a real site, open "Pages" in Settings, choose "Deploy from a branch", set the branch and the folder, and click "Save".
+  practice-6:
+    ja: すぐ開いたら、まだ見られなかった。
+    en: I opened it right away, but it wasn't there yet.
+  practice-7:
+    ja: 公開には少し時間がかかる。Actionsの画面で進み具合を見られるから、終わってから開き直そう。
+    en: Publishing takes a little while. You can watch the progress on the Actions page, so open the site again when it's done.
+  more-1:
+    ja: プランによっては非公開のリポジトリからも公開できるけど、サイトはふつうインターネットのだれでも見られるよ。
+    en: On some plans you can publish from a private repository too, but the site itself can usually be seen by anyone on the internet.
+  more-2:
+    ja: リポジトリがPrivateでも、サイトは秘密じゃないんだね。
+    en: So even if the repository is Private, the site isn't a secret.
+  more-3:
+    ja: そう。公開するフォルダーに、見せたくないファイルが入っていないか確かめよう。
+    en: Right. Check that the folder you publish has no files you don't want people to see.

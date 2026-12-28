@@ -1,0 +1,108 @@
+strings:
+- ja: はじめる
+  en: Getting started
+- ja: リポジトリを作る
+  en: Make a repository
+- ja: 名前と公開範囲を決めて、作品の置き場所を作ります。
+  en: Choose a name and who can see it, and make a place for your project.
+- ja: 見せたい相手に合う公開範囲を選べる。
+  en: I can choose the visibility that suits the people I want to show it to.
+- ja: 公開範囲
+  en: visibility
+- ja: リポジトリをだれが見られるかの設定。Publicはだれでも、Privateは許可した人だけ。
+  en: The setting for who can see a repository. Public is for anyone; Private is only for people who have permission.
+- ja: 名前を決める
+  en: Choose a name
+- ja: 公開範囲を選ぶ
+  en: Choose the visibility
+- ja: 見せたい人が開けるか確かめる
+  en: Check that the right people can open it
+- ja: 公開範囲と招待を変え、だれが見られるかを比べる。
+  en: Change the visibility and the invitation, and compare who can see the repository.
+- ja: 非公開のまま友だちに見せるには、何をすればいい？
+  en: How can you show it to a friend and keep it private?
+- ja: PublicとPrivateの違いと、招待の役割を自分の言葉で説明できる。
+  en: I can explain in my own words how Public and Private differ, and what an invitation does.
+- ja: GitHub Docs：新しいリポジトリの作成
+  en: 'GitHub Docs: Creating a new repository'
+- ja: GitHub Docs：公開範囲の設定
+  en: 'GitHub Docs: Setting repository visibility'
+- ja: 招待
+  en: invited
+- ja: していない
+  en: 'no'
+- ja: した
+  en: 'yes'
+- ja: だれでも見られる
+  en: Anyone can see it
+- ja: 招待した人だけ見られる
+  en: Only people you invited can see it
+- ja: 友だちには404と表示される
+  en: Your friend sees 404
+- ja: Privateのリポジトリのリンクを、招待していない友だちに送りました。どうなる？
+  en: You sent the link to a Private repository to a friend you have not invited. What happens?
+- ja: 見るだけならできる
+  en: They can look at it, but nothing more
+- ja: Privateでは、見るだけでも許可が必要だよ。
+  en: With Private, you need permission even to look.
+- ja: 404と表示される
+  en: They see 404
+- ja: 見る権限がない人には、あるかどうかも知らせないんだ。
+  en: GitHub doesn't even tell people without permission whether it exists.
+- ja: Privateは、許可した人だけが見られる設定です。
+  en: With Private, only people who have permission can see it.
+- ja: 自分の作品を置くリポジトリの名前と公開範囲を決めよう。
+  en: Choose a name and a visibility for the repository of your own project.
+- ja: 名前、公開範囲、見せたい相手、そう決めた理由。
+  en: The name, the visibility, who you want to show it to, and why you chose them.
+- ja: 中身が分かる名前で、見せたい相手と公開範囲が合っているか。
+  en: Does the name tell what is inside, and does the visibility suit the people you want to show it to?
+lines:
+  motivation-1:
+    ja: ネコが歩く作品を友だちに見せたいのに、リンクを開いたら「404」だって。消えちゃった？
+    en: I want to show a friend my project where a cat walks, but the link says "404". Is it gone?
+  motivation-2:
+    ja: リポジトリは残っているかもしれないよ。友だちに見る権限がないときも404になるんだ。
+    en: The repository may still be there. You also get a 404 when you don't have permission to see it.
+  feature-1:
+    ja: リポジトリは、作品のファイルと履歴をまとめて置く場所だよ。作るときに名前と公開範囲を決める。
+    en: A repository is a place that keeps the files of a project together with their history. When you make one, you choose its name and who can see it.
+  feature-2:
+    ja: 名前は「ネコの散歩」でいい？
+    en: Can I call it "My cat's walk"?
+  feature-3:
+    ja: リポジトリ名に使えるのは、半角の英数字とピリオド、ハイフン、アンダーバー。「neko-walk」みたいに、中身が分かる短い名前にしよう。
+    en: A repository name can only have letters, digits, periods, hyphens and underscores, so no spaces. Choose a short name that tells what's inside, like "cat-walk".
+  feature-4:
+    ja: Publicはだれでも見られる。Privateは、自分と招待した人だけが見られるよ。
+    en: Anyone can see a Public one. Only you and the people you invited can see a Private one.
+  practice-1:
+    ja: 最初は「Private」で、招待は「していない」。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: At first it's "Private" and invited is "no". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-2:
+    ja: 友だちには404と表示される。さっきと同じだ！
+    en: My friend sees 404. That's just what happened!
+  practice-3:
+    ja: 次は、招待を「した」に変えて、もう一度実行しよう。
+    en: Next, change invited to "yes" and run it again.
+  practice-4:
+    ja: 招待した人だけ見られるようになった。
+    en: Now only the people I invited can see it.
+  practice-5:
+    ja: 今度は公開範囲を「Public」にして比べてみて。
+    en: This time, change the visibility to "Public" and compare.
+  practice-6:
+    ja: 招待とは関係なく、だれでも見られるね。
+    en: Anyone can see it, invited or not.
+  practice-7:
+    ja: 本物は、GitHubの右上の「＋」から「New repository」で作るよ。すでに手元に作品があるなら、READMEなどは追加せず、空のまま作ると送りやすい。
+    en: To make a real one, choose "New repository" from the "+" at the top right of GitHub. If you already have a project on your computer, leave the repository empty, without a README, and it will be easier to send your project.
+  more-1:
+    ja: 迷ったら、とりあえずPublic？
+    en: If I'm not sure, should I just choose Public?
+  more-2:
+    ja: 迷ったらPrivateから始めよう。後でPublicにできる。逆に、一度公開したものは、Privateに戻しても、だれかが持っているコピーまでは消せないんだ。
+    en: If you're not sure, start with Private. You can make it Public later. But once something has been public, going back to Private can't delete the copies that people already have.
+  more-3:
+    ja: 名前や住所、パスワード、友だちの写真が入っていないかも、公開する前に確かめてね。
+    en: Before you make it public, also check that there are no names, addresses, passwords or photos of friends in it.

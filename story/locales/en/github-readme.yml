@@ -1,0 +1,108 @@
+strings:
+- ja: はじめる
+  en: Getting started
+- ja: READMEを書く
+  en: Write a README
+- ja: 作品を開いた人が最初に読む説明を、Markdownで書きます。
+  en: Use Markdown to write what people read first when they open your project.
+- ja: 作品名・遊び方・作者と素材をREADMEに書ける。
+  en: I can write the project name, how to play, and the author and materials in a README.
+- ja: リポジトリを開くと最初に表示される説明の文書。ふつうREADME.mdという名前で置く。
+  en: The text that appears first when someone opens a repository. The file is usually called README.md.
+- ja: 何の作品かを書く
+  en: Say what the project is
+- ja: 遊び方を書く
+  en: Say how to play
+- ja: 作者と素材を書く
+  en: Name the author and materials
+- ja: 足りない2項目を埋めて、足りない数を0にする。
+  en: Fill in the two missing items, and bring the number missing down to 0.
+- ja: 初めて見る人が、まず知りたいことは何？
+  en: What does someone who sees it for the first time want to know first?
+- ja: READMEに必要な項目を挙げ、見出しと箇条書きをMarkdownで書ける。
+  en: I can name what a README needs, and write headings and bullet lists in Markdown.
+- ja: GitHub Docs：READMEについて
+  en: 'GitHub Docs: About READMEs'
+- ja: GitHub Docs：Markdownの基本
+  en: 'GitHub Docs: Basic writing and formatting syntax'
+- ja: 1行目
+  en: line 1
+- ja: 2行目
+  en: line 2
+- ja: 3行目
+  en: line 3
+- ja: 作品名
+  en: project name
+- ja: まだ
+  en: not yet
+- ja: 遊び方
+  en: how to play
+- ja: 作者と素材
+  en: author and materials
+- ja: 足りない数
+  en: number missing
+- ja: はじめての人にも伝わる
+  en: Clear to newcomers
+- ja: あと足りない項目：
+  en: 'Items still missing: '
+- ja: Markdownで見出しを書くには、行の先頭に何を付ける？
+  en: What do you put at the start of a line to make a heading in Markdown?
+- ja: '#と空白'
+  en: '# and a space'
+- ja: 「# 遊び方」のように書くよ。
+  en: Write it like "# How to play".
+- ja: -と空白
+  en: '- and a space'
+- ja: それは箇条書きになるよ。
+  en: That makes a bullet list.
+- ja: '#の数を増やすと、小さい見出しになります。'
+  en: 'More # signs make a smaller heading.'
+- ja: 自分の作品のREADMEを、見出しと箇条書きを使って書こう。
+  en: Write the README of your own project with headings and a bullet list.
+- ja: 作品名、遊び方、作者と素材を書いた文章。
+  en: Text with the project name, how to play, and the author and materials.
+- ja: 作品を知らない人が、それだけを読んで遊び始められるか。
+  en: Can someone who has never seen the project start playing after reading only this?
+lines:
+  motivation-1:
+    ja: リポジトリは見てもらえたけど、「これ、どうやって遊ぶの？」って聞かれた。
+    en: People looked at my repository, but they asked me, "How do you play this?"
+  motivation-2:
+    ja: ファイルが並んでいるだけだと、何の作品か分からないもんね。入り口に説明を置こう。
+    en: With only a list of files, nobody can tell what the project is. Let's put an explanation at the entrance.
+  feature-1:
+    ja: README.mdという名前のファイルを置くと、リポジトリを開いたときに中身が表示されるよ。
+    en: If you add a file called README.md, its contents appear when someone opens the repository.
+  feature-2:
+    ja: 「.md」って何？
+    en: What does ".md" mean?
+  feature-3:
+    ja: Markdownという書き方のしるしだよ。行の先頭に「# 」を付けると見出し、「- 」を付けると箇条書きになる。
+    en: It means the file is written in Markdown. Start a line with "# " for a heading, or with "- " for a bullet list.
+  feature-4:
+    ja: まずは三つ。作品名、遊び方、作者と素材。これで初めての人も困りにくい。
+    en: 'Start with three things: the project name, how to play, and the author and materials. Then even newcomers can find their way.'
+  practice-1:
+    ja: 実習のREADMEには、まだ作品名しかない。2行目を「遊び方」に変えよう。
+    en: The README in this practice only has the project name so far. Change line 2 to "how to play".
+  practice-2:
+    ja: 3行目は「作者と素材」だね。
+    en: Line 3 is "author and materials", right?
+  practice-3:
+    ja: できたら、「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
+    en: That's it. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+  practice-4:
+    ja: 足りない数が0になって、「はじめての人にも伝わる」になった！
+    en: The number missing is 0, and it says "Clear to newcomers"!
+  practice-5:
+    ja: 本物のREADMEは、作品のフォルダーに置いてコミットし、GitHubに送るよ。GitHubの画面で直接書いたときは、手元にも取り込んでね。
+    en: For a real README, put the file in your project folder, commit it, and send it to GitHub. If you wrote it directly on the GitHub page, bring it back to your computer too.
+  more-1:
+    ja: 操作を変えたら、READMEはどうするの？
+    en: If I change the controls, what about the README?
+  more-2:
+    ja: 作品と一緒に直そう。古い説明は、説明がないより困ることもあるからね。
+    en: Update it together with the project. An old explanation can cause more trouble than none.
+  more-3:
+    ja: 矢印キーからスペースキーに変えたから、遊び方もすぐ直すよ。
+    en: I changed the arrow keys to the space key, so I'll fix "how to play" right away.

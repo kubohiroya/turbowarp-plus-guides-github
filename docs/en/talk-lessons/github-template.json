@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "id": "github-template",
+  "part": "Getting started",
+  "goal": "I can choose between a template and a fork to suit my purpose.",
+  "term": "template repository",
+  "definition": "A model repository. You can make a new repository with a copy of its folders and files.",
+  "sequence": [
+    "Choose a template",
+    "Make your own repository",
+    "Change the name and the README"
+  ],
+  "practice": "Compare the first history of a fork and of a template.",
+  "question": "Which one do you choose to start a new project?",
+  "rubric": "I can explain when to use each from their first history and their purpose.",
+  "project": "practice/template.sb3",
+  "title": "Start from a template",
+  "summary": "Start a new project with folders and settings that are already prepared.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "Every time I start a project, I have to prepare folders, a README and a LICENSE. It's a lot of work."
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "If you prepare the same things each time, make a template."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "From a template repository, you can make a new repository with the same folders and files."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "Is that different from a fork?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "A fork keeps all of the original history. It's useful when you want to suggest changes to the original project. A template is for starting a new project."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "First, try it as it is, with \"fork\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "It keeps all of the original history."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "Change the way to start to \"template\", and compare.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "It started with one commit. It's like a brand-new project!"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "For a real one, open the page of the template, click \"Use this template\", and choose \"Create a new repository\".",
+          "links": [
+            {
+              "label": "GitHub Docs: Creating a repository from a template",
+              "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template"
+            },
+            {
+              "label": "GitHub Docs: Creating a template repository",
+              "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
+            }
+          ]
+        },
+        {
+          "id": "practice-6",
+          "actor": "pura",
+          "text": "To make your own repository a template, check \"Template repository\" in Settings."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "Once I have it, can I start making things right away?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "First, change the project name, the README and the author's name in LICENSE to match your project. Otherwise the explanation of another project stays in yours."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "Remember this too: if you change the template later, the repositories you already made from it don't change by themselves."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-template-0.svg",
+      "title": "Start from a template",
+      "description": "I can choose between a template and a fork to suit my purpose.",
+      "captions": [
+        "Choose a template",
+        "Make your own repository",
+        "Change the name and the README"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-template-1.svg",
+      "title": "template repository",
+      "description": "A model repository. You can make a new repository with a copy of its folders and files.",
+      "captions": [
+        "template repository",
+        "A model repository. You can make a new repository with a copy of its folders and files.",
+        "I can choose between a template and a fork to suit my purpose."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-template-2.svg",
+      "title": "Start from a template: what to do",
+      "description": "Compare the first history of a fork and of a template.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Compare the first history of a fork and of a template."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-template-3.svg",
+      "title": "Which one do you choose to start a new project?",
+      "description": "I can explain when to use each from their first history and their purpose.",
+      "captions": [
+        "Which one do you choose to start a new project?",
+        "A model repository. You can make a new repository with a copy of its folders and files.",
+        "I can explain when to use each from their first history and their purpose."
+      ]
+    }
+  ]
+}

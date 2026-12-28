@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createRequire} from 'node:module';
 import {test} from 'node:test';
+import YAML from 'yaml';
 const VM = createRequire(import.meta.url)('scratch-vm');
 
 const cases = {
@@ -20,11 +21,25 @@ const cases = {
 };
 
 const lessons = JSON.parse(await readFile('story/course.json', 'utf8')).lessons.map(({id}) => id.replace(/^github-/u, ''));
+// Load everything before the first test: --test-force-exit does not wait for files read between tests.
+// The English edition runs the same cases with the wording of its translation.
+const read = async name => YAML.parse(await readFile(`story/locales/en/${name}.yml`, 'utf8')).strings.map(({ja, en}) => [ja, en]);
+const common = await read('common');
+const wording = new Map(await Promise.all(lessons.map(async id => [id, await read('github-' + id)])));
 test('every lesson has its cases', () => assert.deepEqual(Object.keys(cases), lessons));
-for (const [id, runs] of Object.entries(cases)) test(id, async () => {
+function english(id) {
+    const words = new Map([...common, ...wording.get(id)]);
+    // One result is joined with a number: 「あと足りない項目：2」
+    return text => words.get(text) ?? text.replace(/^(.+：)(\d+)$/u, (_, label, n) => words.get(label) + n);
+}
+
+for (const folder of ['docs', 'docs/en']) for (const [id, original] of Object.entries(cases)) test(`${folder}: ${id}`, async () => {
+    const say = folder === 'docs' ? text => text : english(id);
+    const runs = original.map(([edits, expected]) =>
+        [Object.fromEntries(Object.entries(edits).map(([block, value]) => [block, say(value)])), say(expected)]);
     for (const [edits, expected] of runs) {
         const vm = new VM();
-        await vm.loadProject(await readFile(`docs/practice/${id}.sb3`));
+        await vm.loadProject(await readFile(`${folder}/practice/${id}.sb3`));
         const sprite = vm.runtime.targets.find(target => !target.isStage);
         for (const [block, value] of Object.entries(edits)) {
             const input = sprite.blocks.getBlock(sprite.blocks.getBlock(block).inputs.VALUE.block);
@@ -33,7 +48,7 @@ for (const [id, runs] of Object.entries(cases)) test(id, async () => {
         sprite.blocks.resetCache();
         vm.greenFlag();
         for (let i = 0; i < 20; i++) vm.runtime._step();
-        const result = Object.values(vm.runtime.getTargetForStage().variables).find(({name}) => name === '結果');
+        const result = Object.values(vm.runtime.getTargetForStage().variables).find(({name}) => name === say('結果'));
         assert.equal(String(result.value), expected, JSON.stringify(edits));
         vm.quit?.();
     }

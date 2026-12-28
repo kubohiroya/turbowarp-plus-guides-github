@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "id": "github-pages",
+  "part": "Publishing",
+  "goal": "I can choose the right branch and folder to publish from.",
+  "term": "GitHub Pages",
+  "definition": "A feature that publishes the HTML and other files of a repository as a website.",
+  "sequence": [
+    "Prepare index.html",
+    "Choose where to publish from",
+    "Open it in another browser to check"
+  ],
+  "practice": "Match the folder to publish to the place of index.html.",
+  "question": "You added index.html, but the page isn't found. Where do you look?",
+  "rubric": "I can explain how the place of index.html and the publishing source are related.",
+  "project": "practice/pages.sb3",
+  "title": "Show it with Pages",
+  "summary": "Publish a website about your project from the files in your repository.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "I wish people could play just by opening a link, without downloading a file."
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "They can, if you turn your project into HTML and publish it with GitHub Pages."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "GitHub Pages shows the files of a repository as a website. The entrance is a file called \"index.html\"."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "How does it know which files to show?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "You choose a branch and a folder. The folder is either \"/\", the top one, or \"/docs\"."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "On the free plan, it only works with public repositories."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "In this practice, index.html is in \"/docs\". First, try it as it is. Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "It says \"The project page isn't found\"."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "Change the folder to publish to \"/docs\", where index.html is.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "Now it appears!"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "For a real site, open \"Pages\" in Settings, choose \"Deploy from a branch\", set the branch and the folder, and click \"Save\".",
+          "links": [
+            {
+              "label": "GitHub Docs: Configuring a publishing source",
+              "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+            },
+            {
+              "label": "GitHub Docs: Quickstart for GitHub Pages",
+              "url": "https://docs.github.com/en/pages/quickstart"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#publish"
+            }
+          ]
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "I opened it right away, but it wasn't there yet."
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "Publishing takes a little while. You can watch the progress on the Actions page, so open the site again when it's done."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "pura",
+          "text": "On some plans you can publish from a private repository too, but the site itself can usually be seen by anyone on the internet."
+        },
+        {
+          "id": "more-2",
+          "actor": "moko",
+          "text": "So even if the repository is Private, the site isn't a secret."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "Right. Check that the folder you publish has no files you don't want people to see."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-pages-0.svg",
+      "title": "Show it with Pages",
+      "description": "I can choose the right branch and folder to publish from.",
+      "captions": [
+        "Prepare index.html",
+        "Choose where to publish from",
+        "Open it in another browser to check"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-pages-1.svg",
+      "title": "GitHub Pages",
+      "description": "A feature that publishes the HTML and other files of a repository as a website.",
+      "captions": [
+        "GitHub Pages",
+        "A feature that publishes the HTML and other files of a repository as a website.",
+        "I can choose the right branch and folder to publish from."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-pages-2.svg",
+      "title": "Show it with Pages: what to do",
+      "description": "Match the folder to publish to the place of index.html.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Match the folder to publish to the place of index.html."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-pages-3.svg",
+      "title": "You added index.html, but the page isn't found. Where do you look?",
+      "description": "I can explain how the place of index.html and the publishing source are related.",
+      "captions": [
+        "You added index.html, but the page isn't found. Where do you look?",
+        "A feature that publishes the HTML and other files of a repository as a website.",
+        "I can explain how the place of index.html and the publishing source are related."
+      ]
+    }
+  ]
+}

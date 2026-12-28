@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "id": "github-ssh",
+  "part": "Working together",
+  "goal": "I can tell the key to register from the key I must never give to anyone.",
+  "term": "SSH key",
+  "definition": "A pair of keys that shows who is connecting. You register the public key and keep the private key with you.",
+  "sequence": [
+    "Make a pair of keys",
+    "Register only the public key",
+    "Test the connection"
+  ],
+  "practice": "Change the public key that is registered so that it pairs with your private key.",
+  "question": "Which key do you register on GitHub?",
+  "rubric": "I can explain where each key belongs, and why I must not give the private key to anyone.",
+  "project": "practice/ssh.sb3",
+  "title": "Use an SSH key",
+  "summary": "Learn what the private key and the public key are for, and connect to GitHub from Git outside the editor.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "I tried to push with Git in the terminal, and it said \"Permission denied (publickey)\"."
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "GitHub couldn't check who was connecting. Let's look at the keys."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "SSH keys come in pairs. You register the public key on GitHub, and the private key never leaves your computer."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "How do I tell which file is which?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "With the usual names, \"id_ed25519.pub\" is the public key, and \"id_ed25519\", without \".pub\", is the private key."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "If you use the GitHub connection in Plus Editor, you don't need an SSH key. Make one when you use Git somewhere else, such as in the terminal."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "Your private key is \"key A\". GitHub has \"key B\" registered. Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "It's the same message as my error. The keys aren't a pair."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "Change the public key on GitHub to \"key A\".",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "It connected!"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "For real keys, make a pair with \"ssh-keygen\", and register what's in the \".pub\" file under \"SSH and GPG keys\" in Settings on GitHub. Then test it with \"ssh -T git@github.com\".",
+          "links": [
+            {
+              "label": "GitHub Docs: Generating a new SSH key",
+              "url": "https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent"
+            },
+            {
+              "label": "GitHub Docs: Adding a new SSH key to your account",
+              "url": "https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account"
+            },
+            {
+              "label": "GitHub Docs: Testing your SSH connection",
+              "url": "https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#ssh"
+            }
+          ]
+        },
+        {
+          "id": "practice-6",
+          "actor": "pura",
+          "text": "The first time you connect, you're asked whether the other side is really GitHub. Before you go on, check that the fingerprint matches the one GitHub publishes."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "Can I give my friend a copy of my private key, so they can push too?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "No, never. Anyone who has your private key can connect as you. Your friend should make their own key and become a collaborator."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "If you ever showed or sent your private key to someone, delete the matching public key from GitHub and make a new pair. On a school computer, ask your teacher whether you may use SSH keys."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-ssh-0.svg",
+      "title": "Use an SSH key",
+      "description": "I can tell the key to register from the key I must never give to anyone.",
+      "captions": [
+        "Make a pair of keys",
+        "Register only the public key",
+        "Test the connection"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-ssh-1.svg",
+      "title": "SSH key",
+      "description": "A pair of keys that shows who is connecting. You register the public key and keep the private key with you.",
+      "captions": [
+        "SSH key",
+        "A pair of keys that shows who is connecting. You register the public key and keep the private key with you.",
+        "I can tell the key to register from the key I must never give to anyone."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-ssh-2.svg",
+      "title": "Use an SSH key: what to do",
+      "description": "Change the public key that is registered so that it pairs with your private key.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Change the public key that is registered so that it pairs with your private key."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-ssh-3.svg",
+      "title": "Which key do you register on GitHub?",
+      "description": "I can explain where each key belongs, and why I must not give the private key to anyone.",
+      "captions": [
+        "Which key do you register on GitHub?",
+        "A pair of keys that shows who is connecting. You register the public key and keep the private key with you.",
+        "I can explain where each key belongs, and why I must not give the private key to anyone."
+      ]
+    }
+  ]
+}

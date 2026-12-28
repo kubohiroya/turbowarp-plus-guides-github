@@ -27,12 +27,12 @@
     "story/lessons/github-education.presentation.json": "3205e27dfc82a89bd66b6fa5cd294fbaf7f334e20af9ceabb4fb0acbe3d5f67c"
   },
   "files": {
-    "docs/index.html": "6c0fe85fc58b49f66ee593fc29aeb98571575757baa3299051a7cd0a61e3ca6e",
-    "docs/talk-lessons/index.html": "dc9b6c2ae8da83f557a5b8d770d34fe2a9011d98fbcfc4d7d05deb96916f5de5",
-    "docs/learning-path.html": "f3aa2a64d5d654fb0bd748f7880adec52b848a5971baafda51bfab7df4d48b17",
-    "docs/practice-guide.html": "20b7b74c919ea9d31061bdfaca6298fa5c86c86751b7a9c20b9bf56b82de5859",
-    "docs/glossary.html": "c81f959b137993470a419d1f0cb46b4cc1e915f51f1d8fe8e65a332098bc3eac",
-    "docs/references.html": "933335d1d0d6d42e174ea6a922ebe80d25246372fc3402cc34843d1df27e690d",
+    "docs/index.html": "a1763e9d4546164835784da6a80958244bd274c68dc2d4e53c0b7dcbc1362f64",
+    "docs/talk-lessons/index.html": "b38680dc1b2a847772f62c74623caa2ab33dc214cd926df2c4c1c86ae81a5180",
+    "docs/learning-path.html": "5fd0158ee12aafde70c8352b1ef55815440aff71d9a0fa26ff579e431751ee88",
+    "docs/practice-guide.html": "4cc21eda3b79610130445d2dc1cdebbf6f49e35c37f7c44ea8d811299a2e8239",
+    "docs/glossary.html": "7fa6cf9b4e9e31734c784089900f30d220b462b386505861b2b6d5976a64ed9a",
+    "docs/references.html": "29b8be93badc94843774ef9a6bef0fabe4a49d7aaf653ca4e1d8d534ee4c8e82",
     "docs/talk-lessons/github-repository.json": "1ae6a5fd724d953cdb8e1e4df3602537dfa46495d3d7e61327a88ef2be46eed2",
     "docs/talk-lessons/github-readme.json": "de4f2049da49f26c81aac1a43da22fbd61135fdcb5ff54847be17aded922e7fd",
     "docs/talk-lessons/github-license.json": "9472fd539dbb841323de3349f2d876a5fdc7c7ba6651461804998bb15313412b",

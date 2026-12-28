@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "course": "github",
+  "app": {
+    "version": "4.0.125",
+    "baseSha256": "41216f148cad44a91e1a484471dd8b42ab291ad82409a95f6f75582e6e996553",
+    "runtimeSha256": "49ab89efd48e8fe6dda276b8fd4ffd6d75e716d12ecb5f64d3b4889db2158483",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.125/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "artifacts": [
+    {
+      "filename": "github-repository-4.0.sb3",
+      "bytes": 83182,
+      "sha256": "0f5ffbf8d35ca14528bfbf31fd39c7a6565eb8c1f80bd9279ff96d0dabfea02e",
+      "source": "docs/en/work/github-repository.k4.yml",
+      "sourceSha256": "361b53c66d850b84cdc466ca061abaa0b0f2aaebed6a8088985d56eba9b6cbd3",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-readme-4.0.sb3",
+      "bytes": 82818,
+      "sha256": "aeffec0dba84cd316fae24da48e023f97ab772d87ab96156132899c89fd9621a",
+      "source": "docs/en/work/github-readme.k4.yml",
+      "sourceSha256": "83e65c3df54521fc23a8f37de75399007430fcd19edb2e644612e3603ddcae31",
+      "sections": 4,
+      "speeches": 14,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-license-4.0.sb3",
+      "bytes": 83056,
+      "sha256": "c6dd5927170319eb5d4ed88846dee73f390c320912d1e1d6e027fb15a76fd931",
+      "source": "docs/en/work/github-license.k4.yml",
+      "sourceSha256": "5511956a9582b5316d4c57b577a81e9bb4ba93f793dd6318f0e27d003b661628",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-template-4.0.sb3",
+      "bytes": 82490,
+      "sha256": "900f55d7a7b543eddfc674b5caa92fcfcddbe0f2bfb0d83d32d9b4369b0b195a",
+      "source": "docs/en/work/github-template.k4.yml",
+      "sourceSha256": "fa7c61af935a156234a2c4412d76158da3f1298697b3a85a4e7a7f4599a43cee",
+      "sections": 4,
+      "speeches": 14,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-release-4.0.sb3",
+      "bytes": 83359,
+      "sha256": "7467b92c5d0dbf7faf1e36e81e885bb4c09268e04b3cdc3f904656ad5e137cd7",
+      "source": "docs/en/work/github-release.k4.yml",
+      "sourceSha256": "518f86fe20bcfc56bbaaec57f83e44d7018bfa7b789ced0643727fdeba041c70",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-pages-4.0.sb3",
+      "bytes": 82827,
+      "sha256": "258e5d49b7d0fca2f32cdb22362eec8c42770b24f644dca0b679f7df5dc1f9c7",
+      "source": "docs/en/work/github-pages.k4.yml",
+      "sourceSha256": "c44d2f772e23ddc74a2614bcc544d8624a90f54f233bbd4f85f50dcff0f93f24",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-wiki-4.0.sb3",
+      "bytes": 82871,
+      "sha256": "bf79b68957cd3c8756bc30146b0e803382bb06003932089000c9a17e1a35a7f7",
+      "source": "docs/en/work/github-wiki.k4.yml",
+      "sourceSha256": "da3702d4a9d60682fc8dc36a473bd8701ac3c2890ffec5fdb5dd5c2d1bef2081",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-rules-4.0.sb3",
+      "bytes": 83004,
+      "sha256": "215448ab43dce2241f4a8cabe7a2da3c527291bf067ccd38ed268739a485d041",
+      "source": "docs/en/work/github-rules.k4.yml",
+      "sourceSha256": "bb990ae216f6bd67f81efaea5c1652992500e84094fd07eec4c158245561d64a",
+      "sections": 4,
+      "speeches": 16,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-ssh-4.0.sb3",
+      "bytes": 82920,
+      "sha256": "12ba6b1557d7bd08f57198b28376733aa1b077457430631d099fac6f3d1abbe5",
+      "source": "docs/en/work/github-ssh.k4.yml",
+      "sourceSha256": "ba0758178e42e859e6f811dad1ae02e60df4627a8e701eaed31025c7e8b7d778",
+      "sections": 4,
+      "speeches": 15,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "github-education-4.0.sb3",
+      "bytes": 83107,
+      "sha256": "ced55b5b7f5cd79b0c3106a67ee87b991cc4b53569ac96a93ac5d5079f48af0c",
+      "source": "docs/en/work/github-education.k4.yml",
+      "sourceSha256": "8812978bffc227e0bb6e0cc38b4b9bbcc51cd7e5183a19bddb04fb721e280f2c",
+      "sections": 4,
+      "speeches": 15,
+      "targets": [
+        "Stage",
+        "GitHub practice",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    }
+  ]
+}

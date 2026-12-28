@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "github-rules",
+  "part": "Working together",
+  "goal": "I can tell from the approvals and the checks whether a change can be merged.",
+  "term": "ruleset",
+  "definition": "A feature that sets the conditions for changing a branch of a repository.",
+  "sequence": [
+    "Invite your team",
+    "Require approvals and checks",
+    "Merge when you have both"
+  ],
+  "practice": "Change the approvals and the check, and find out when you can merge.",
+  "question": "The check passed. There are 0 approvals. Can you merge?",
+  "rubric": "I can explain why both the approval and the check are needed.",
+  "project": "practice/rules.sb3",
+  "title": "Set rules with your team",
+  "summary": "Invite people to work with you, and decide what to check before a change goes into main.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move!"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "Instead of blaming anyone, let's make it harder for mistakes to get in."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "Invite the people you work with as collaborators. When they accept the invitation, they can write to the repository."
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "With a ruleset, you can require \"someone's approval\" or \"passing checks\" before a change goes into main."
+        },
+        {
+          "id": "feature-3",
+          "actor": "moko",
+          "text": "So it's not just a promise. GitHub stops it for us."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "On the free plan, rulesets only work with public repositories. If you can't use them, keep the rules as a promise in your team."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "Now there are 0 approvals, and the check is \"failed\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "I can't merge, because there aren't enough approvals."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "Change approvals to \"1\".",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "Now it stopped because the check hasn't passed."
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "Change the check to \"passed\", and run it again.",
+          "point": {
+            "block": "edit2",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-6",
+          "actor": "moko",
+          "text": "With both, I can merge!"
+        },
+        {
+          "id": "practice-7",
+          "actor": "pura",
+          "text": "For a real repository, invite people under \"Collaborators\" in Settings, and set the rules under \"Rulesets\" in \"Rules\".",
+          "links": [
+            {
+              "label": "GitHub Docs: Inviting collaborators",
+              "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository"
+            },
+            {
+              "label": "GitHub Docs: About rulesets",
+              "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets"
+            },
+            {
+              "label": "Git course: From an issue to a merge (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/talk-lessons/"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#flow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "moko",
+          "text": "Should I require 1 approval when I work alone, too?"
+        },
+        {
+          "id": "more-2",
+          "actor": "pura",
+          "text": "You can't approve your own PR, so you'd get stuck. If you work alone, start by requiring only the checks."
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-rules-0.svg",
+      "title": "Set rules with your team",
+      "description": "I can tell from the approvals and the checks whether a change can be merged.",
+      "captions": [
+        "Invite your team",
+        "Require approvals and checks",
+        "Merge when you have both"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-rules-1.svg",
+      "title": "ruleset",
+      "description": "A feature that sets the conditions for changing a branch of a repository.",
+      "captions": [
+        "ruleset",
+        "A feature that sets the conditions for changing a branch of a repository.",
+        "I can tell from the approvals and the checks whether a change can be merged."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-rules-2.svg",
+      "title": "Set rules with your team: what to do",
+      "description": "Change the approvals and the check, and find out when you can merge.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Change the approvals and the check, and find out when you can merge."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-rules-3.svg",
+      "title": "The check passed. There are 0 approvals. Can you merge?",
+      "description": "I can explain why both the approval and the check are needed.",
+      "captions": [
+        "The check passed. There are 0 approvals. Can you merge?",
+        "A feature that sets the conditions for changing a branch of a repository.",
+        "I can explain why both the approval and the check are needed."
+      ]
+    }
+  ]
+}

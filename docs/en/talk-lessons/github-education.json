@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "id": "github-education",
+  "part": "Working together",
+  "goal": "I can check the conditions and what to prepare by myself.",
+  "term": "GitHub Education",
+  "definition": "A program that gives students and teachers developer tools and other benefits after a review.",
+  "sequence": [
+    "Check the conditions",
+    "Prepare proof that you are a student",
+    "Apply and wait for the result"
+  ],
+  "practice": "Compare having the proof ready with not having it yet.",
+  "question": "You are 13 or older and a student. What else do you need?",
+  "rubric": "I can name the conditions, the documents, and asking my family or a teacher.",
+  "project": "practice/education.sb3",
+  "title": "Apply for student benefits",
+  "summary": "Check the conditions of GitHub Education and what you need to apply.",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "Motivation",
+      "steps": [
+        {
+          "id": "motivation-1",
+          "actor": "moko",
+          "text": "I heard that students get more tools. Can any student use them right away?"
+        },
+        {
+          "id": "motivation-2",
+          "actor": "pura",
+          "text": "You have to apply, and GitHub checks your application. Let's look at the conditions first."
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "What it does",
+      "steps": [
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "You need to be at least 13, and enrolled in a course that leads to a degree or diploma, such as at a high school or university. You also need your own personal account."
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "How do I show that I'm a student?"
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "With a dated student ID, a class schedule, a transcript or an enrollment letter, for example. You may also need a school email address."
+        },
+        {
+          "id": "feature-4",
+          "actor": "pura",
+          "text": "If you're not sure that your course counts, for example in junior high school, check the official page with a teacher or your family."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Try it",
+      "steps": [
+        {
+          "id": "practice-1",
+          "actor": "pura",
+          "text": "The person in this practice is 15 and a student. But the proof is \"not yet\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "point": {
+            "block": "puraSend"
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "moko",
+          "text": "It says to prepare a document that shows you're a student."
+        },
+        {
+          "id": "practice-3",
+          "actor": "pura",
+          "text": "Change the proof to \"ready\", and run it again.",
+          "point": {
+            "block": "edit",
+            "input": "VALUE"
+          }
+        },
+        {
+          "id": "practice-4",
+          "actor": "moko",
+          "text": "It's ready to apply!"
+        },
+        {
+          "id": "practice-5",
+          "actor": "pura",
+          "text": "For a real application, choose \"Start an application\" in the \"Education benefits\" settings on GitHub. Fill in what's needed, and send it with \"Submit application\".",
+          "links": [
+            {
+              "label": "GitHub Docs: Applying as a student",
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student"
+            },
+            {
+              "label": "GitHub Docs: Solving problems with your access",
+              "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/solving-problems-with-your-github-education-access"
+            },
+            {
+              "label": "Git course: references for this unit (Japanese)",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#education"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More",
+      "steps": [
+        {
+          "id": "more-1",
+          "actor": "pura",
+          "text": "A student ID shows your name, your photo and a number. Talk to your family or a teacher before you apply, and send it only through GitHub's application page."
+        },
+        {
+          "id": "more-2",
+          "actor": "moko",
+          "text": "So I mustn't put it in an issue or a chat. What if it's not accepted?"
+        },
+        {
+          "id": "more-3",
+          "actor": "pura",
+          "text": "Read the reason, fix the document or the school email address, and apply again. The conditions and benefits change, so look at the latest official page."
+        },
+        {
+          "id": "more-4",
+          "actor": "moko",
+          "text": "Even without the benefits, I can start most of what we tried in this course for free."
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "How it works",
+      "src": "assets/github-education-0.svg",
+      "title": "Apply for student benefits",
+      "description": "I can check the conditions and what to prepare by myself.",
+      "captions": [
+        "Check the conditions",
+        "Prepare proof that you are a student",
+        "Apply and wait for the result"
+      ]
+    },
+    {
+      "category": "Terms",
+      "src": "assets/github-education-1.svg",
+      "title": "GitHub Education",
+      "description": "A program that gives students and teachers developer tools and other benefits after a review.",
+      "captions": [
+        "GitHub Education",
+        "A program that gives students and teachers developer tools and other benefits after a review.",
+        "I can check the conditions and what to prepare by myself."
+      ]
+    },
+    {
+      "category": "Using Plus Editor",
+      "src": "assets/github-education-2.svg",
+      "title": "Apply for student benefits: what to do",
+      "description": "Compare having the proof ready with not having it yet.",
+      "captions": [
+        "Open the conversation and click the stage",
+        "Click \"broadcast Start practice\"",
+        "Compare having the proof ready with not having it yet."
+      ]
+    },
+    {
+      "category": "FAQ",
+      "src": "assets/github-education-3.svg",
+      "title": "You are 13 or older and a student. What else do you need?",
+      "description": "I can name the conditions, the documents, and asking my family or a teacher.",
+      "captions": [
+        "You are 13 or older and a student. What else do you need?",
+        "A program that gives students and teachers developer tools and other benefits after a review.",
+        "I can name the conditions, the documents, and asking my family or a teacher."
+      ]
+    }
+  ]
+}

@@ -4,12 +4,13 @@
   "scripts": {
     "build": "python3 scripts/practice.py && pura-guides prepare && pura-guides build",
     "check:variable-panel": "pura-guides check:variable-panel --hint 上の「変数」 --expect-visible 10",
+    "check:locales": "pura-guides check:locales",
     "check:chapter-scroll": "pura-guides check:chapter-scroll --require-multiple",
     "test": "npm run check:variable-panel && node --test --test-force-exit test/practice.test.mjs"
   },
   "dependencies": {
     "@kubohiroya/turbowarp-kamishibai-app": "4.0.125",
-    "@kubohiroya/turbowarp-plus-guides-template": "0.10.0"
+    "@kubohiroya/turbowarp-plus-guides-template": "0.13.0"
   },
   "devDependencies": {
     "playwright": "1.64.1"
