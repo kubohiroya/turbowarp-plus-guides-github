@@ -118,8 +118,8 @@
               "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility"
             },
             {
-              "label": "Git course: references for this unit (Japanese)",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository"
+              "label": "Git course: references for this unit",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/en/references.html#repository"
             }
           ]
         }

@@ -28,7 +28,9 @@ strings:
 - ja: GitHub Docs：ルールセットについて
   en: 'GitHub Docs: About rulesets'
 - ja: Git教室：Issueからマージまで
-  en: 'Git course: From an issue to a merge (Japanese)'
+  en: 'Git course: From an issue to a merge'
+- ja: https://kubohiroya.github.io/turbowarp-plus-guides-git/talk-lessons/
+  en: https://kubohiroya.github.io/turbowarp-plus-guides-git/en/talk-lessons/
 - ja: 承認の数
   en: approvals
 - ja: 必要な承認

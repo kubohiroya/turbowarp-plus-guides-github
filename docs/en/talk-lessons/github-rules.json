@@ -118,12 +118,12 @@
               "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets"
             },
             {
-              "label": "Git course: From an issue to a merge (Japanese)",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/talk-lessons/"
+              "label": "Git course: From an issue to a merge",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/en/talk-lessons/"
             },
             {
-              "label": "Git course: references for this unit (Japanese)",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#flow"
+              "label": "Git course: references for this unit",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-git/en/references.html#flow"
             }
           ]
         }
