@@ -23,6 +23,17 @@ strings:
 - ja: リポジトリ
   en: repository
 - ja: Git教室：この単元の参考文献
-  en: 'Git course: references for this unit (Japanese)'
+  en: 'Git course: references for this unit'
 - ja: 会話と実習の結果をもう一度見てみよう。
   en: Look again at the conversation and at the result of the practice.
+# Git教室は英語版のページへ案内します。
+- ja: https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository
+  en: https://kubohiroya.github.io/turbowarp-plus-guides-git/en/references.html#repository
+- ja: https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#flow
+  en: https://kubohiroya.github.io/turbowarp-plus-guides-git/en/references.html#flow
+- ja: https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#publish
+  en: https://kubohiroya.github.io/turbowarp-plus-guides-git/en/references.html#publish
+- ja: https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#ssh
+  en: https://kubohiroya.github.io/turbowarp-plus-guides-git/en/references.html#ssh
+- ja: https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#education
+  en: https://kubohiroya.github.io/turbowarp-plus-guides-git/en/references.html#education
