@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: '"newest.sb3" and "really newest.sb3"... which one did I give them?'
+        text: "\"newest.sb3\" and \"really newest.sb3\"... which one did I give them? And I'm the one who named them."
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: Use numbers, so you can find the version you shared later.
+        text: It happens a lot. Let us use numbers, so that you can find the version you shared later.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,19 +110,19 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: How do I choose the number?
+        text: Numbers, huh. Not just 1, 2, 3? How do I choose them?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: Many projects use three numbers, like "1.2.3". From the left, they go up for a change that breaks what worked before, a new feature, and a bug fix.
+        text: Many projects use three numbers, like "1.2.3". From the left, they go up for a change that breaks what worked before, a new feature, and a bug fix. These rules even have a name, and... no, let us go on.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-4
-        text: When a number goes up, the numbers to its right go back to 0.
+        text: By the way, when a number goes up, the numbers to its right go back to 0.
         waitFor: advance
     - goto: practice
   practice:
@@ -159,13 +159,13 @@ scenes:
         anchor: practice-1
         point:
           block: puraSend
-        text: It's 1.2.3 now, and the kind of change is "fix". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: It is 1.2.3 now, and the kind of change is "fix". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-2
-        text: It's v1.2.4 now.
+        text: It's v1.2.4 now. Only the one on the far right went up.
         waitFor: advance
     - Pura.say:
         styles:
@@ -174,13 +174,13 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: What happens if you change it to "feature"? Make a guess first.
+        text: What happens if you change it to "feature"? Please make a guess first, and then try it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: v1.3.0! The last number goes back to 0.
+        text: v1.3.0! The last number goes back to 0. Open a new bag of cookies, and you start from the first one again.
         waitFor: advance
     - Pura.say:
         styles:
@@ -189,20 +189,20 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Last, try "breaking". That's a change that makes old save data useless, for example.
+        text: Last, please try "breaking". That is a change that makes old save data useless, for example.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-6
-        text: It's v2.0.0.
+        text: It's v2.0.0. The two on the right both went to 0 at once!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-7
         point: editor.fileMenu
-        text: If your project is connected to GitHub, you can prepare a release from "Releases…" in the "File" menu. Write what changed, and attach the SB3 file.
+        text: If your project is connected to GitHub, you can prepare a release from "Releases…" in the "File" menu. Please write what changed, and attach the SB3 file.
         waitFor: advance
     - goto: more
   more:
@@ -237,19 +237,19 @@ scenes:
         styles:
           - moko
         anchor: more-1
-        text: If I find a mistake after the release, can I just swap the file?
+        text: What if I find a mistake after the release? Wouldn't it be easier to quietly swap the file?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-2
-        text: If the same number can mean different files, people get confused again. Fix it, and release it with a new number.
+        text: If the same number can mean different files, people get confused again. Please fix it, and release it with a new number.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-3
-        text: Before you publish, also open the attached file again and check that you can play it from the start.
+        text: Before you publish, please also open the attached file again and check that you can play it from the start.
         waitFor: advance
 bubbleStyles:
   pura:

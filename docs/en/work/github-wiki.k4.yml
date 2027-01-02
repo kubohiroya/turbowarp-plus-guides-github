@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: I wrote how to beat every stage in the README, and now nobody can find how to play.
+        text: I wrote how to beat every stage in the README, and now nobody can find how to play. And I worked so hard on it...
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: Let's separate the explanation at the entrance from the detailed notes.
+        text: It must be quite a piece of work. Let us separate the explanation at the entrance from the detailed notes.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,25 +104,25 @@ scenes:
         styles:
           - pura
         anchor: feature-1
-        text: In a wiki, you can split long explanations over many pages. It's good for walkthroughs, notes about characters, and records of how you made things.
+        text: In a wiki, you can split long explanations over many pages. It is good for walkthroughs, notes about characters, and records of how you made things.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-2
-        text: Is that different from writing an issue?
+        text: So many places to write. Is that different from writing an issue?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: An issue is for talking about one thing to fix or do, and you close it when it's done. A wiki holds notes that people come back to read.
+        text: An issue is for talking about one thing to fix or do, and you close it when it is done. A wiki holds notes that people come back to read.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-4
-        text: On the free plan, you can only use a wiki with public repositories.
+        text: Please note that on the free plan, you can only use a wiki with public repositories.
         waitFor: advance
     - goto: practice
   practice:
@@ -159,13 +159,13 @@ scenes:
         anchor: practice-1
         point:
           block: puraSend
-        text: First, see where a "first explanation" belongs. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: First, let us see where a "first explanation" belongs. Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-2
-        text: It's the README.
+        text: It's the README. So that's the menu board at the entrance of a restaurant.
         waitFor: advance
     - Pura.say:
         styles:
@@ -174,13 +174,13 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: What if you change it to "long walkthrough"?
+        text: What if you change it to "long walkthrough"? Please try it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: Now it's the wiki.
+        text: Now it's the wiki. My masterpiece is moving over there.
         waitFor: advance
     - Pura.say:
         styles:
@@ -189,19 +189,19 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Try "bug to fix" too.
+        text: While you are at it, please try "bug to fix", too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-6
-        text: This one is an issue!
+        text: This one is an issue! It's the kind you close once it's fixed.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-7
-        text: For a real wiki, make the first page from the "Wiki" tab of the repository. If there's no tab, check in Settings that it's turned on.
+        text: For a real wiki, please make the first page from the "Wiki" tab of the repository. If there is no tab, check in Settings that it is turned on.
         waitFor: advance
     - goto: more
   more:
@@ -236,19 +236,19 @@ scenes:
         styles:
           - moko
         anchor: more-1
-        text: Can anyone change a wiki?
+        text: Hey, can anyone change a wiki? I don't want people writing lies in my walkthrough.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-2
-        text: At first, only people who can write to the repository. For a public repository, you can also change the setting so that anyone can edit it.
+        text: At first, only people who can write to the repository can. For a public repository, you can also change the setting so that anyone can edit it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-3
-        text: The history of a wiki is kept apart from the project. If an explanation must always match a version of the project, keep it inside the repository.
+        text: The history of a wiki is kept apart from the project. In fact, a wiki is a Git repository itself, and... ahem. If an explanation must always match a version of the project, please keep it inside the repository.
         waitFor: advance
 bubbleStyles:
   pura:

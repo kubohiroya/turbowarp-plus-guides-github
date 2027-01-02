@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "作品を作るたびに、フォルダーとREADMEとLICENSEを用意するのが大変。"
+        text: "作品を作るたびに、フォルダーとREADMEとLICENSEを用意するの、めんどくさい！ 作る前に疲れちゃうよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "毎回同じ準備をするなら、ひな形にしておこう。"
+        text: "毎回同じ準備をするなら、ひな形にしておきましょう。次からは、ぐっと楽になりますよ。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,17 +46,17 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "テンプレートリポジトリからは、同じフォルダーとファイルを持つ新しいリポジトリを作れるよ。"
+        text: "テンプレートリポジトリからは、同じフォルダーとファイルを持つ新しいリポジトリを作れます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: "フォークとは違うの？"
+        text: "たい焼きの型だ！ でもそれ、フォークとは違うの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: "フォークは元の履歴ごと引き継ぐ。元の作品に変更を提案したいときに便利。テンプレートは、新しい作品を始めるためのものだよ。"
+        text: "フォークは元の履歴ごと引き継ぐので、元の作品に変更を提案したいときに便利です。テンプレートは、新しい作品を始めるためのものですよ。"
         waitFor: advance
     - goto: practice
   practice:
@@ -69,33 +69,33 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: puraSend}
-        text: "まず「フォーク」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "まず「フォーク」のまま試しましょう。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
-        text: "元の履歴をすべて引き継いでいる。"
+        text: "元の履歴をすべて引き継いでる。昔の変更まで、ぜんぶ付いてきた！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: edit, input: VALUE}
-        text: "作り方を「テンプレート」に変えて、比べてみて。"
+        text: "コミットのIDまで元と同じなんですよ。IDは中身から計算するので……あ、次は作り方を「テンプレート」に変えて、くらべてみてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "コミット1個から始まった。まっさらな作品みたい！"
+        text: "コミット1個から始まった。まっさらな作品みたい！ なのに、準備はもう終わってる。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
-        text: "本物は、テンプレートのページで「Use this template」から「Create a new repository」を選ぶよ。"
+        text: "本物は、テンプレートのページで「Use this template」から「Create a new repository」を選んでください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-6
-        text: "自分のリポジトリをひな形にするなら、Settingsで「Template repository」にチェックを付ける。"
+        text: "自分のリポジトリをひな形にするなら、Settingsで「Template repository」にチェックを付けましょう。"
         waitFor: advance
     - goto: more
   more:
@@ -107,17 +107,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: more-1
-        text: "できたら、すぐ作り始めていい？"
+        text: "よし、できた！ もうすぐ作り始めていい？ 早くあんこを入れたい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-2
-        text: "先に、作品名、README、LICENSEの作者名を自分の作品に合わせよう。ひな形のままだと、別の作品の説明が残ってしまう。"
+        text: "先に、作品名、README、LICENSEの作者名を自分の作品に合わせましょう。念のため、ひな形のままだと、別の作品の説明が残ってしまいますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-3
-        text: "ひな形を後で直しても、もう作ったリポジトリには自動では届かないことも覚えておいてね。"
+        text: "ひな形を後で直しても、もう作ったリポジトリには自動では届きません。こちらも覚えておいてくださいね。"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}

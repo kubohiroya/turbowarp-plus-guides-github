@@ -24,12 +24,12 @@
         {
           "id": "motivation-1",
           "actor": "moko",
-          "text": "I found a game that's public. I can swap the cat for a dog and share it, right?"
+          "text": "I found a game that's public. Making one from scratch is a pain, so I can swap the cat for a dog and share it, right?"
         },
         {
           "id": "motivation-2",
           "actor": "pura",
-          "text": "Being able to see it doesn't mean you may change it and share it. Let's look for a license."
+          "text": "Just a moment, please. Being able to see it does not mean you may change it and share it. Let us look for a license."
         }
       ]
     },
@@ -40,22 +40,22 @@
         {
           "id": "feature-1",
           "actor": "pura",
-          "text": "A license is the author's conditions: \"You may use it like this.\" It's usually in a file called \"LICENSE\"."
+          "text": "A license is the author's conditions: \"You may use it like this.\" It is usually in a file called \"LICENSE\"."
         },
         {
           "id": "feature-2",
           "actor": "moko",
-          "text": "What if there isn't one?"
+          "text": "Hmm. And what if there isn't one? Can I do whatever I like?"
         },
         {
           "id": "feature-3",
           "actor": "pura",
-          "text": "You can still view it on GitHub and fork it. But if you want to share a changed version, ask the author for permission."
+          "text": "No. You can still view it on GitHub and fork it. But if you want to share a changed version, please ask the author for permission."
         },
         {
           "id": "feature-4",
           "actor": "pura",
-          "text": "For programs, MIT and MPL-2.0 are common. For pictures and sounds, people often use Creative Commons."
+          "text": "For programs, MIT and MPL-2.0 are common. By the way, for pictures and sounds, people often use Creative Commons."
         }
       ]
     },
@@ -66,7 +66,7 @@
         {
           "id": "practice-1",
           "actor": "pura",
-          "text": "First, try it as it is, with \"none\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "text": "First, let us try it as it is, with \"none\". Please click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
           "point": {
             "block": "puraSend"
           }
@@ -74,12 +74,12 @@
         {
           "id": "practice-2",
           "actor": "moko",
-          "text": "So I need the author's permission before I share it."
+          "text": "It says I need the author's permission before I share it. Like a pudding in the fridge. I can see it, but it's somebody's."
         },
         {
           "id": "practice-3",
           "actor": "pura",
-          "text": "Change the license to \"MIT\", and run it again.",
+          "text": "Now please change the license to \"MIT\", and run it again.",
           "point": {
             "block": "edit",
             "input": "VALUE"
@@ -88,12 +88,12 @@
         {
           "id": "practice-4",
           "actor": "moko",
-          "text": "If I keep the copyright notice and the license text, I can change it and share it."
+          "text": "Oh, now I can share it! If I keep the copyright notice and the license text, I can change it, too."
         },
         {
           "id": "practice-5",
           "actor": "pura",
-          "text": "Try \"MPL-2.0\" too.",
+          "text": "Please try \"MPL-2.0\", too. Its conditions apply file by file, which is a clever design, and... yes, let us run it first.",
           "point": {
             "block": "edit",
             "input": "VALUE"
@@ -102,12 +102,12 @@
         {
           "id": "practice-6",
           "actor": "moko",
-          "text": "When I share it, I also publish the source of the files I changed, under the same license."
+          "text": "When I share it, I also publish the source of the files I changed, under the same license. That's one more thing to do than with MIT."
         },
         {
           "id": "practice-7",
           "actor": "pura",
-          "text": "For a real project, put the full text of the license you chose in a file called LICENSE. This practice shows only some of the conditions, so read the license itself or a guide before you choose.",
+          "text": "For a real project, please put the full text of the license you chose in a file called LICENSE. This practice shows only some of the conditions, so please read the license itself or a guide before you choose.",
           "links": [
             {
               "label": "GitHub Docs: Licensing a repository",
@@ -136,17 +136,17 @@
         {
           "id": "more-1",
           "actor": "moko",
-          "text": "Can I put MIT on a picture my friend drew?"
+          "text": "So can I put MIT on a picture my friend drew, too?"
         },
         {
           "id": "more-2",
           "actor": "pura",
-          "text": "The person who drew it decides that. Ask your friend, and write the author and the conditions in the README. The same goes for any material you borrowed."
+          "text": "The person who drew it decides that. Please ask your friend, and write the author and the conditions in the README. The same goes for any material you borrowed."
         },
         {
           "id": "more-3",
           "actor": "pura",
-          "text": "If you're not sure, ask a teacher or your family before you make it public."
+          "text": "If you are not sure, please ask a teacher or your family before you make it public."
         }
       ]
     }

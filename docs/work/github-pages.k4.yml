@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "ファイルをダウンロードしなくても、リンクを開くだけで遊べたらいいのに。"
+        text: "ダウンロードして、開いて……って、めんどくさいよね。リンクを開くだけで遊べたらいいのに。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "作品をHTMLにして、GitHub Pagesで公開すればできるよ。"
+        text: "できますよ！ 作品をHTMLにして、GitHub Pagesで公開すればよいのです。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,22 +46,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "GitHub Pagesは、リポジトリのファイルをWebサイトとして見せる機能。入り口には「index.html」を置く。"
+        text: "GitHub Pagesは、リポジトリのファイルをWebサイトとして見せる機能です。入り口には「index.html」を置いてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: "どのファイルを見せるか、どう決めるの？"
+        text: "ファイルがいっぱいあるけど、どれを見せるかって、どう決めるの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: "ブランチと、フォルダーを選ぶよ。フォルダーは、いちばん上の「/」か「/docs」。"
+        text: "ブランチと、フォルダーを選びます。フォルダーは、いちばん上の「/」か「/docs」のどちらかです。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-4
-        text: "無料のプランで使えるのは、公開リポジトリだけだよ。"
+        text: "大事な注意です。無料のプランで使えるのは、公開リポジトリだけですよ。"
         waitFor: advance
     - goto: practice
   practice:
@@ -74,38 +74,38 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: puraSend}
-        text: "実習では、index.htmlは「/docs」にある。まず、そのまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "実習では、index.htmlは「/docs」にあります。まず、そのまま試しましょう。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
-        text: "「作品のページが見つからない」だって。"
+        text: "えー、「作品のページが見つからない」だって。定食屋の地図をもらったのに、別の通りに来ちゃった感じ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: edit, input: VALUE}
-        text: "公開するフォルダーを、index.htmlがある「/docs」に合わせよう。"
+        text: "では、正しい通りへ行きましょう。公開するフォルダーを、index.htmlがある「/docs」に合わせてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "今度は表示された！"
+        text: "今度は表示された！ フォルダーが合ってなかっただけなんだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
-        text: "本物は、Settingsの「Pages」で「Deploy from a branch」を選び、ブランチとフォルダーを決めて「Save」を押すよ。"
+        text: "本物は、Settingsの「Pages」で「Deploy from a branch」を選び、ブランチとフォルダーを決めて「Save」を押してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-6
-        text: "すぐ開いたら、まだ見られなかった。"
+        text: "「Save」を押して、すぐ開いたのに、まだ見られなかったよ。なんで？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-7
-        text: "公開には少し時間がかかる。Actionsの画面で進み具合を見られるから、終わってから開き直そう。"
+        text: "公開には少し時間がかかるんです。裏では、ファイルをまとめて配信用の場所へ……いえ、Actionsの画面で進み具合を見て、終わってから開き直しましょう。"
         waitFor: advance
     - goto: more
   more:
@@ -117,17 +117,17 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: more-1
-        text: "プランによっては非公開のリポジトリからも公開できるけど、サイトはふつうインターネットのだれでも見られるよ。"
+        text: "プランによっては非公開のリポジトリからも公開できます。でも、サイトはふつうインターネットのだれでも見られますので、ご注意ください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: more-2
-        text: "リポジトリがPrivateでも、サイトは秘密じゃないんだね。"
+        text: "リポジトリがPrivateでも、サイトは秘密じゃないんだ。そこは勘違いしないようにする。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-3
-        text: "そう。公開するフォルダーに、見せたくないファイルが入っていないか確かめよう。"
+        text: "はい。公開するフォルダーに、見せたくないファイルが入っていないか、必ず確かめてください。"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}

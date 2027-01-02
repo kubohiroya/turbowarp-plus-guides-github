@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "学生だと、使えるツールが増えるって聞いたよ。学生なら、だれでもすぐ使える？"
+        text: "学生だと、使えるツールが増えるって聞いたよ。学食の大盛り無料みたいなやつ？ 学生なら、だれでもすぐ使える？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "申し込みと確認が必要なんだ。まず条件を見てみよう。"
+        text: "うれしい特典ですが、申し込みと確認が必要なんです。まず条件を見てみましょう。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,22 +46,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "条件は、13歳以上で、高校や大学など、学位や卒業資格を取れる課程に在学していること。自分の個人アカウントもいるよ。"
+        text: "条件は、13歳以上で、高校や大学など、学位や卒業資格を取れる課程に在学していることです。自分の個人アカウントも必要ですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: "学生だって、どうやって示すの？"
+        text: "学生だって、どうやって示すの？ 「ほんとに学生です！」って言うだけじゃダメ？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: "在学中だと分かる日付入りの学生証、時間割、成績証明書、在学証明書など。学校のメールアドレスが必要になることもあるよ。"
+        text: "書類で示します。在学中だと分かる日付入りの学生証、時間割、成績証明書、在学証明書などです。学校のメールアドレスが必要になることもあります。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-4
-        text: "中学生など、自分の課程が当てはまるか分からないときは、公式の案内を先生や家の人と確かめよう。"
+        text: "中学生など、自分の課程が当てはまるか分からないときは、公式の案内を先生や家の人と確かめてください。"
         waitFor: advance
     - goto: practice
   practice:
@@ -74,28 +74,28 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: puraSend}
-        text: "実習の人は15歳で在学中。でも証明は「まだ」。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "実習の人は15歳で在学中です。でも証明は「まだ」です。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
-        text: "在学を示す書類を用意する、だって。"
+        text: "在学を示す書類を用意する、だって。やっぱり口だけじゃダメかあ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: edit, input: VALUE}
-        text: "証明を「用意した」に変えて、もう一度。"
+        text: "では、証明を「用意した」に変えて、もう一度クリックしてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "申請の準備ができた！"
+        text: "申請の準備ができた！ 書類がそろっただけで、こんなに違うんだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
-        text: "本物は、GitHubの「Education benefits」の設定で「Start an application」を選ぶよ。必要なことを入力して「Submit application」で送る。"
+        text: "本物は、GitHubの「Education benefits」の設定で「Start an application」を選びます。必要なことを入力して「Submit application」で送ってください。"
         waitFor: advance
     - goto: more
   more:
@@ -107,22 +107,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: more-1
-        text: "学生証には、名前や顔写真、番号が載っている。申し込む前に家の人や先生に相談し、GitHubの申請画面だけに送ってね。"
+        text: "学生証には、名前や顔写真、番号が載っています。申し込む前に家の人や先生に相談し、GitHubの申請画面だけに送ってください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: more-2
-        text: "Issueやチャットに貼っちゃだめだね。通らなかったら？"
+        text: "Issueやチャットには絶対に貼らない。で、もし通らなかったら、どうすればいいの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-3
-        text: "理由を読んで、書類や学校のメールを直して申し込もう。条件や特典は変わるから、最新の公式ページを見てね。"
+        text: "理由を読んで、書類や学校のメールを直してから申し込みましょう。念のため、条件や特典は変わるので、最新の公式ページを見てくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: more-4
-        text: "特典がなくても、この講座で試したことの多くは無料で始められるね。"
+        text: "でもさ、特典がなくても、この講座で試したことの多くは無料で始められるんだよね。じゃあ、待ってないで始めちゃおう！"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}

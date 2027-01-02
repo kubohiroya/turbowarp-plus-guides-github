@@ -24,12 +24,12 @@
         {
           "id": "motivation-1",
           "actor": "moko",
-          "text": "Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move!"
+          "text": "Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move! It's like finding a mystery spice in the pot."
         },
         {
           "id": "motivation-2",
           "actor": "pura",
-          "text": "Instead of blaming anyone, let's make it harder for mistakes to get in."
+          "text": "That must have been a surprise. Instead of blaming anyone, let us make it harder for mistakes to get in."
         }
       ]
     },
@@ -40,22 +40,22 @@
         {
           "id": "feature-1",
           "actor": "pura",
-          "text": "Invite the people you work with as collaborators. When they accept the invitation, they can write to the repository."
+          "text": "Please invite the people you work with as collaborators. When they accept the invitation, they can write to the repository."
         },
         {
           "id": "feature-2",
           "actor": "pura",
-          "text": "With a ruleset, you can require \"someone's approval\" or \"passing checks\" before a change goes into main."
+          "text": "With a ruleset, you can also require \"someone's approval\" or \"passing checks\" before a change goes into main."
         },
         {
           "id": "feature-3",
           "actor": "moko",
-          "text": "So it's not just a promise. GitHub stops it for us."
+          "text": "Oh, so GitHub stops it for us. If it's just a promise, I'd forget it."
         },
         {
           "id": "feature-4",
           "actor": "pura",
-          "text": "On the free plan, rulesets only work with public repositories. If you can't use them, keep the rules as a promise in your team."
+          "text": "It is a great help. However, on the free plan, rulesets only work with public repositories. If you cannot use them, please keep the rules as a promise in your team."
         }
       ]
     },
@@ -66,7 +66,7 @@
         {
           "id": "practice-1",
           "actor": "pura",
-          "text": "Now there are 0 approvals, and the check is \"failed\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "text": "Now there are 0 approvals, and the check is \"failed\". Please click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
           "point": {
             "block": "puraSend"
           }
@@ -74,12 +74,12 @@
         {
           "id": "practice-2",
           "actor": "moko",
-          "text": "I can't merge, because there aren't enough approvals."
+          "text": "It says I can't merge, because there aren't enough approvals. It's like a gatekeeper."
         },
         {
           "id": "practice-3",
           "actor": "pura",
-          "text": "Change approvals to \"1\".",
+          "text": "Now please change approvals to \"1\".",
           "point": {
             "block": "edit",
             "input": "VALUE"
@@ -88,12 +88,12 @@
         {
           "id": "practice-4",
           "actor": "moko",
-          "text": "Now it stopped because the check hasn't passed."
+          "text": "Aww, now it stopped because the check hasn't passed. Are there two gatekeepers?"
         },
         {
           "id": "practice-5",
           "actor": "pura",
-          "text": "Change the check to \"passed\", and run it again.",
+          "text": "Yes, so please satisfy the second one, too. Change the check to \"passed\", and run it again.",
           "point": {
             "block": "edit2",
             "input": "VALUE"
@@ -102,12 +102,12 @@
         {
           "id": "practice-6",
           "actor": "moko",
-          "text": "With both, I can merge!"
+          "text": "With both, I can merge! Now strange changes have a hard time getting in."
         },
         {
           "id": "practice-7",
           "actor": "pura",
-          "text": "For a real repository, invite people under \"Collaborators\" in Settings, and set the rules under \"Rulesets\" in \"Rules\".",
+          "text": "For a real repository, invite people under \"Collaborators\" in Settings, and set the rules under \"Rulesets\" in \"Rules\". You can even run the checks automatically with Actions, which is such fun that... oh, let us move on.",
           "links": [
             {
               "label": "GitHub Docs: Inviting collaborators",
@@ -141,12 +141,12 @@
         {
           "id": "more-2",
           "actor": "pura",
-          "text": "You can't approve your own PR, so you'd get stuck. If you work alone, start by requiring only the checks."
+          "text": "You cannot approve your own PR, so you would get stuck. If you work alone, please start by requiring only the checks."
         },
         {
           "id": "more-3",
           "actor": "pura",
-          "text": "You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it."
+          "text": "You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it. Please try it if you like."
         }
       ]
     }

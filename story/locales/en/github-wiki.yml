@@ -53,50 +53,50 @@ strings:
   en: Is the entrance for newcomers short, and are the notes kept apart from things to do?
 lines:
   motivation-1:
-    ja: READMEに全ステージの攻略を書いたら、遊び方が見つからなくなった。
-    en: I wrote how to beat every stage in the README, and now nobody can find how to play.
+    ja: READMEに全ステージの攻略を書いたら、遊び方が見つからなくなった。がんばって書いたのに……。
+    en: I wrote how to beat every stage in the README, and now nobody can find how to play. And I worked so hard on it...
   motivation-2:
-    ja: 入り口の説明と、詳しい資料を分けよう。
-    en: Let's separate the explanation at the entrance from the detailed notes.
+    ja: 力作だったのですね。では、入り口の説明と、詳しい資料を分けましょう。
+    en: It must be quite a piece of work. Let us separate the explanation at the entrance from the detailed notes.
   feature-1:
-    ja: Wikiには、長い説明を何ページにも分けて置けるよ。攻略、キャラクターの設定、作り方の記録に向いている。
-    en: In a wiki, you can split long explanations over many pages. It's good for walkthroughs, notes about characters, and records of how you made things.
+    ja: Wikiには、長い説明を何ページにも分けて置けます。攻略、キャラクターの設定、作り方の記録に向いていますよ。
+    en: In a wiki, you can split long explanations over many pages. It is good for walkthroughs, notes about characters, and records of how you made things.
   feature-2:
-    ja: Issueに書くのとは違う？
-    en: Is that different from writing an issue?
+    ja: 書くとこ、いっぱいあるなあ。Issueに書くのとは違うの？
+    en: So many places to write. Is that different from writing an issue?
   feature-3:
-    ja: Issueは、直したいことや、やることを一つずつ話し合って、終わったら閉じる場所。Wikiは読み返す資料だよ。
-    en: An issue is for talking about one thing to fix or do, and you close it when it's done. A wiki holds notes that people come back to read.
+    ja: Issueは、直したいことや、やることを一つずつ話し合って、終わったら閉じる場所です。Wikiは、読み返すための資料ですよ。
+    en: An issue is for talking about one thing to fix or do, and you close it when it is done. A wiki holds notes that people come back to read.
   feature-4:
-    ja: 無料のプランでWikiを使えるのは、公開リポジトリだけだよ。
-    en: On the free plan, you can only use a wiki with public repositories.
+    ja: 念のため、無料のプランでWikiを使えるのは、公開リポジトリだけです。
+    en: Please note that on the free plan, you can only use a wiki with public repositories.
   practice-1:
-    ja: まず「最初の説明」の置き場所を見てみよう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
-    en: First, see where a "first explanation" belongs. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+    ja: まず「最初の説明」の置き場所を見てみましょう。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。
+    en: First, let us see where a "first explanation" belongs. Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
   practice-2:
-    ja: READMEだね。
-    en: It's the README.
+    ja: READMEだね。お店の入り口にあるメニューの看板ってことか。
+    en: It's the README. So that's the menu board at the entrance of a restaurant.
   practice-3:
-    ja: 「長い攻略資料」に変えると？
-    en: What if you change it to "long walkthrough"?
+    ja: 「長い攻略資料」に変えると、どうなるでしょうか？ 試してみてください。
+    en: What if you change it to "long walkthrough"? Please try it.
   practice-4:
-    ja: Wikiになった。
-    en: Now it's the wiki.
+    ja: Wikiになった。ぼくの力作は、こっちに引っ越しだ。
+    en: Now it's the wiki. My masterpiece is moving over there.
   practice-5:
-    ja: 「直したい不具合」も試そう。
-    en: Try "bug to fix" too.
+    ja: ついでに、「直したい不具合」も試してみましょう。
+    en: While you are at it, please try "bug to fix", too.
   practice-6:
-    ja: これはIssue！
-    en: This one is an issue!
+    ja: これはIssue！ 直したら閉じちゃうやつだもんね。
+    en: This one is an issue! It's the kind you close once it's fixed.
   practice-7:
-    ja: 本物は、リポジトリの「Wiki」タブから最初のページを作るよ。タブがなければ、Settingsで有効になっているか確かめて。
-    en: For a real wiki, make the first page from the "Wiki" tab of the repository. If there's no tab, check in Settings that it's turned on.
+    ja: 本物は、リポジトリの「Wiki」タブから最初のページを作ります。タブがなければ、Settingsで有効になっているか確かめてください。
+    en: For a real wiki, please make the first page from the "Wiki" tab of the repository. If there is no tab, check in Settings that it is turned on.
   more-1:
-    ja: Wikiはだれでも書き換えられるの？
-    en: Can anyone change a wiki?
+    ja: ねえ、Wikiってだれでも書き換えられるの？ 攻略にうそを書かれたら困るんだけど。
+    en: Hey, can anyone change a wiki? I don't want people writing lies in my walkthrough.
   more-2:
-    ja: はじめは、リポジトリに書き込める人だけ。公開リポジトリでは、だれでも編集できる設定にも変えられるよ。
-    en: At first, only people who can write to the repository. For a public repository, you can also change the setting so that anyone can edit it.
+    ja: はじめは、リポジトリに書き込める人だけです。公開リポジトリでは、だれでも編集できる設定にも変えられます。
+    en: At first, only people who can write to the repository can. For a public repository, you can also change the setting so that anyone can edit it.
   more-3:
-    ja: Wikiの履歴は、作品とは別に残る。作品の版と必ずそろえたい説明は、リポジトリの中に置こう。
-    en: The history of a wiki is kept apart from the project. If an explanation must always match a version of the project, keep it inside the repository.
+    ja: Wikiの履歴は、作品とは別に残ります。実はWikiもGitのリポジトリで……こほん。作品の版と必ずそろえたい説明は、リポジトリの中に置きましょう。
+    en: The history of a wiki is kept apart from the project. In fact, a wiki is a Git repository itself, and... ahem. If an explanation must always match a version of the project, please keep it inside the repository.

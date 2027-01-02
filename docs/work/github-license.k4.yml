@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "公開されているゲームを見つけたよ。ネコを犬に替えて配ってもいいよね？"
+        text: "公開されてるゲームを見つけたよ。一から作るのはめんどくさいから、ネコを犬に替えて配ってもいいよね？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "見られることと、改造して配っていいことは別なんだ。ライセンスを探してみよう。"
+        text: "ちょっとお待ちください。見られることと、改造して配っていいことは、別なんです。ライセンスを探してみましょう。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,22 +46,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "ライセンスは「こう使っていいよ」という作者からの条件だよ。ふつうは「LICENSE」というファイルに書いてある。"
+        text: "ライセンスは「こう使っていいよ」という、作者からの条件です。ふつうは「LICENSE」というファイルに書いてあります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: "なかったら？"
+        text: "ふーん。じゃあ、そのファイルがなかったら？ 好きにしていいってこと？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: "GitHubで見たりフォークしたりはできる。でも、改造したものを配るなら、作者に許可をもらおう。"
+        text: "いいえ。GitHubで見たりフォークしたりはできますが、改造したものを配るなら、作者に許可をもらいましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-4
-        text: "プログラムではMITやMPL-2.0がよく使われる。絵や音には、クリエイティブ・コモンズを使うことが多いよ。"
+        text: "プログラムではMITやMPL-2.0がよく使われます。ちなみに絵や音には、クリエイティブ・コモンズを使うことが多いですよ。"
         waitFor: advance
     - goto: practice
   practice:
@@ -74,39 +74,39 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: puraSend}
-        text: "まず「なし」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "まず「なし」のまま試しましょう。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
-        text: "配る前に、作者の許可が必要なんだね。"
+        text: "配る前に、作者の許可が必要、って出た。冷蔵庫のプリンと同じで、見えててもだれかのものなんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: edit, input: VALUE}
-        text: "ライセンスを「MIT」に変えて、もう一度。"
+        text: "では、ライセンスを「MIT」に変えて、もう一度クリックしてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "著作権表示と許諾文を残せば、改造して配れる。"
+        text: "おっ、今度は配れる！ 著作権表示と許諾文を残せば、改造していいんだって。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
         point: {block: edit, input: VALUE}
-        text: "「MPL-2.0」も試してみて。"
+        text: "「MPL-2.0」も試してみてください。条件がファイルごとにかかる、よく考えられた作りで……はい、まずは動かしましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-6
-        text: "配るときは、変更したファイルのソースも同じ条件で公開するのか。"
+        text: "配るときは、変更したファイルのソースも同じ条件で公開するのか。MITより、やることが一つ多いね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-7
-        text: "本物は、選んだライセンスの全文をLICENSEというファイルに入れて置くよ。実習は条件の一部だけだから、選ぶ前に原文や解説を読んでね。"
+        text: "本物は、選んだライセンスの全文をLICENSEというファイルに入れて置きます。実習は条件の一部だけですので、選ぶ前に原文や解説を読んでください。"
         waitFor: advance
     - goto: more
   more:
@@ -118,17 +118,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: more-1
-        text: "友だちが描いた絵も、わたしがMITにしていい？"
+        text: "じゃあ、友だちが描いた絵も、ぼくがMITにしていい？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-2
-        text: "決められるのは、その絵の作者だよ。友だちに聞いて、READMEに作者と条件を書こう。借りた素材も同じ。"
+        text: "決められるのは、その絵の作者です。友だちに聞いて、READMEに作者と条件を書きましょう。借りた素材も同じですよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-3
-        text: "迷ったら、公開する前に先生や家の人に相談しよう。"
+        text: "迷ったら、公開する前に、先生や家の人に相談してくださいね。"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}

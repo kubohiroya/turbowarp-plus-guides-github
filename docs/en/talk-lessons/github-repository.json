@@ -24,12 +24,12 @@
         {
           "id": "motivation-1",
           "actor": "moko",
-          "text": "I want to show a friend my project where a cat walks, but the link says \"404\". Is it gone?"
+          "text": "I want to show a friend my project where a cat walks, but the link says \"404\". Did the cat walk off somewhere?"
         },
         {
           "id": "motivation-2",
           "actor": "pura",
-          "text": "The repository may still be there. You also get a 404 when you don't have permission to see it."
+          "text": "The cat and the repository may still be there. You also get a 404 when you do not have permission to see it. That way it does not even tell you whether it exists, which is really quite... oh, excuse me."
         }
       ]
     },
@@ -45,12 +45,12 @@
         {
           "id": "feature-2",
           "actor": "moko",
-          "text": "Can I call it \"My cat's walk\"?"
+          "text": "Can I call it \"My cat's walk\"? It's easy to understand."
         },
         {
           "id": "feature-3",
           "actor": "pura",
-          "text": "A repository name can only have letters, digits, periods, hyphens and underscores, so no spaces. Choose a short name that tells what's inside, like \"cat-walk\"."
+          "text": "It is a lovely name, but you can only use letters, digits, periods, hyphens and underscores, so no spaces. Please choose a short name that tells what is inside, like \"cat-walk\"."
         },
         {
           "id": "feature-4",
@@ -66,7 +66,7 @@
         {
           "id": "practice-1",
           "actor": "pura",
-          "text": "At first it's \"Private\" and invited is \"no\". Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "text": "At first it is \"Private\" and invited is \"no\". Please click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
           "point": {
             "block": "puraSend"
           }
@@ -74,12 +74,12 @@
         {
           "id": "practice-2",
           "actor": "moko",
-          "text": "My friend sees 404. That's just what happened!"
+          "text": "My friend sees 404. Hey, that's just what happened! So that's the culprit."
         },
         {
           "id": "practice-3",
           "actor": "pura",
-          "text": "Next, change invited to \"yes\" and run it again.",
+          "text": "Next, please change invited to \"yes\" and run it again.",
           "point": {
             "block": "edit2",
             "input": "VALUE"
@@ -88,12 +88,12 @@
         {
           "id": "practice-4",
           "actor": "moko",
-          "text": "Now only the people I invited can see it."
+          "text": "Now only the people I invited can see it. Like a birthday party invitation. The kind with cake."
         },
         {
           "id": "practice-5",
           "actor": "pura",
-          "text": "This time, change the visibility to \"Public\" and compare.",
+          "text": "This time, please change the visibility to \"Public\" and compare.",
           "point": {
             "block": "edit",
             "input": "VALUE"
@@ -102,12 +102,12 @@
         {
           "id": "practice-6",
           "actor": "moko",
-          "text": "Anyone can see it, invited or not."
+          "text": "Invited or not, anyone can see it."
         },
         {
           "id": "practice-7",
           "actor": "pura",
-          "text": "To make a real one, choose \"New repository\" from the \"+\" at the top right of GitHub. If you already have a project on your computer, leave the repository empty, without a README, and it will be easier to send your project.",
+          "text": "To make a real one, please choose \"New repository\" from the \"+\" at the top right of GitHub. If you already have a project on your computer, leave the repository empty, without a README, and it will be easier to send your project.",
           "links": [
             {
               "label": "GitHub Docs: Creating a new repository",
@@ -132,17 +132,17 @@
         {
           "id": "more-1",
           "actor": "moko",
-          "text": "If I'm not sure, should I just choose Public?"
+          "text": "If I'm not sure which, should I just go with Public? Then I don't have to invite anyone."
         },
         {
           "id": "more-2",
           "actor": "pura",
-          "text": "If you're not sure, start with Private. You can make it Public later. But once something has been public, going back to Private can't delete the copies that people already have."
+          "text": "If you are not sure, please start with Private. You can make it Public later. But once something has been public, going back to Private cannot delete the copies that people already have."
         },
         {
           "id": "more-3",
           "actor": "pura",
-          "text": "Before you make it public, also check that there are no names, addresses, passwords or photos of friends in it."
+          "text": "Before you make it public, please also make sure that there are no names, addresses, passwords or photos of friends in it."
         }
       ]
     }

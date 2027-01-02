@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "ターミナルのGitで送ろうとしたら、「Permission denied (publickey)」だって。"
+        text: "ターミナルのGitで送ろうとしたら、「Permission denied (publickey)」だって。門前払いされたよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "GitHubが、だれからの接続か確かめられなかったんだね。鍵を見てみよう。"
+        text: "GitHubが、だれからの接続か確かめられなかったようですね。鍵を見てみましょう。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,22 +46,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "SSH鍵は二つで一組。公開鍵はGitHubに登録し、秘密鍵は自分のコンピューターから出さないよ。"
+        text: "SSH鍵は二つで一組です。公開鍵はGitHubに登録し、秘密鍵は自分のコンピューターから出さないでください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: "どっちのファイルか、どう見分けるの？"
+        text: "似たようなファイルが二つあるよ。どっちがどっちか、どう見分けるの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: "よくある名前なら、「id_ed25519.pub」が公開鍵で、「.pub」が付かない「id_ed25519」が秘密鍵。"
+        text: "よくある名前なら、「id_ed25519.pub」が公開鍵で、「.pub」が付かない「id_ed25519」が秘密鍵です。ed25519は楕円曲線を使う署名方式で……すみません、つい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-4
-        text: "Plus EditorのGitHub接続を使うなら、SSH鍵はなくても大丈夫。ターミナルなど、外部のGitで使うときに用意しよう。"
+        text: "Plus EditorのGitHub接続を使うなら、SSH鍵はなくても大丈夫です。ターミナルなど、外部のGitで使うときに用意しましょう。"
         waitFor: advance
     - goto: practice
   practice:
@@ -74,33 +74,33 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: puraSend}
-        text: "手元の秘密鍵は「鍵A」。GitHubには「鍵B」が登録されている。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "手元の秘密鍵は「鍵A」、GitHubに登録されているのは「鍵B」です。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
-        text: "エラーと同じ表示だ。組が違うんだね。"
+        text: "うわ、ぼくのエラーと同じ表示だ。そっか、AとBじゃ組が違うんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: edit, input: VALUE}
-        text: "GitHubの公開鍵を「鍵A」に変えよう。"
+        text: "よく気づきましたね。では、GitHubの公開鍵を「鍵A」に変えてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "接続できた！"
+        text: "接続できた！ ちゃんと組になってる鍵じゃないと、開かないんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
-        text: "本物は「ssh-keygen」で鍵を作り、「.pub」の中身をGitHubのSettingsの「SSH and GPG keys」に登録するよ。最後に「ssh -T git@github.com」で試そう。"
+        text: "本物は「ssh-keygen」で鍵を作り、「.pub」の中身をGitHubのSettingsの「SSH and GPG keys」に登録します。最後に「ssh -T git@github.com」で試しましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-6
-        text: "初めてつなぐと、相手が本物か聞かれる。GitHubが公開しているフィンガープリントと同じか、確かめてから進もう。"
+        text: "初めてつなぐと、相手が本物か聞かれます。GitHubが公開しているフィンガープリントと同じか、必ず確かめてから進んでください。"
         waitFor: advance
     - goto: more
   more:
@@ -112,17 +112,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: more-1
-        text: "友だちも送れるように、秘密鍵をコピーして渡せばいい？"
+        text: "友だちも送れるように、秘密鍵をコピーして渡せばいい？ 作るの、めんどくさそうだし。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-2
-        text: "それはだめ。秘密鍵を持つ人は、モコとして接続できてしまう。友だちは自分の鍵を作って、共同編集者になろう。"
+        text: "それはいけません。秘密鍵を持つ人は、モコとして接続できてしまいます。友だちには、自分の鍵を作って、共同編集者になってもらいましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-3
-        text: "もし秘密鍵を見せたり送ったりしたら、GitHubから対応する公開鍵を削除して、新しい鍵を作ろう。学校のコンピューターでは、使ってよいか先生に確かめてね。"
+        text: "もし秘密鍵を見せたり送ったりしたら、GitHubから対応する公開鍵を削除して、新しい鍵を作ってください。学校のコンピューターでは、使ってよいか先生に確かめましょう。"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}

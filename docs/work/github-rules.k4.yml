@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "二人で作り始めたら、確認していない変更がmainに入って、ネコが動かなくなった！"
+        text: "二人で作り始めたら、確認してない変更がmainに入って、ネコが動かなくなった！ 鍋に知らない調味料が入ってた気分。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "責めるより、間違いが入りにくい仕組みを作ろう。"
+        text: "それは驚きましたね。だれかを責めるより、間違いが入りにくい仕組みを作りましょう。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,22 +46,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "一緒に作る人は、共同編集者として招待するよ。相手が招待を受けると、書き込めるようになる。"
+        text: "一緒に作る人は、共同編集者として招待します。相手が招待を受けると、書き込めるようになりますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: "ルールセットでは、mainに入れる前に「だれかの承認」や「検査の成功」を必要にできる。"
+        text: "さらにルールセットでは、mainに入れる前に「だれかの承認」や「検査の成功」を必要にできます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-3
-        text: "口で約束するだけじゃなくて、GitHubが止めてくれるんだ。"
+        text: "へえ、GitHubが止めてくれるんだ。口で約束するだけだと、ぼく、忘れるもんね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-4
-        text: "無料のプランでルールセットを使えるのは、公開リポジトリだけ。使えないときは、チームの約束として守ろう。"
+        text: "頼もしいですよね。ただ、無料のプランでルールセットを使えるのは、公開リポジトリだけです。使えないときは、チームの約束として守りましょう。"
         waitFor: advance
     - goto: practice
   practice:
@@ -74,39 +74,39 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: puraSend}
-        text: "今は承認が0、検査は失敗。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "今は承認が0、検査は失敗です。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
-        text: "承認が足りなくてマージできない。"
+        text: "承認が足りなくてマージできない、だって。門番みたいだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: edit, input: VALUE}
-        text: "承認の数を「1」に変えよう。"
+        text: "では、承認の数を「1」に変えてみてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "次は「検査が通っていない」で止まった。"
+        text: "えー、今度は「検査が通っていない」で止まった。門番、二人いるの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
         point: {block: edit2, input: VALUE}
-        text: "検査を「成功」に変えて、もう一度。"
+        text: "はい、二人目もお願いします。検査を「成功」に変えて、もう一度どうぞ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-6
-        text: "両方そろって、マージできる！"
+        text: "両方そろったら、マージできた！ これなら、変な変更は入ってこないね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-7
-        text: "本物は、招待はSettingsの「Collaborators」、ルールは「Rules」の「Rulesets」で決めるよ。"
+        text: "本物は、招待はSettingsの「Collaborators」、ルールは「Rules」の「Rulesets」で決めます。検査はActionsで自動にもでき、これがまた楽しく……あ、先へ進みますね。"
         waitFor: advance
     - goto: more
   more:
@@ -118,17 +118,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: more-1
-        text: "一人で作っているときも、承認を1にする？"
+        text: "一人で作ってるときも、承認を1にしといたほうがいい？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-2
-        text: "自分のPRは自分では承認できないから、進めなくなってしまう。一人なら、まず検査だけを条件にするといいよ。"
+        text: "自分のPRは自分では承認できないので、進めなくなってしまいます。お一人なら、まず検査だけを条件にするとよいですよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-3
-        text: "Issueを作り、ブランチを分け、PRを確認してマージする手順は、Git教室で練習できるよ。"
+        text: "Issueを作り、ブランチを分け、PRを確認してマージする手順は、Git教室で練習できます。よろしければ、どうぞ。"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}

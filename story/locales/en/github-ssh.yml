@@ -55,47 +55,47 @@ strings:
   en: Did you keep the public and private keys straight, and explain the steps for when a key gets out?
 lines:
   motivation-1:
-    ja: ターミナルのGitで送ろうとしたら、「Permission denied (publickey)」だって。
-    en: I tried to push with Git in the terminal, and it said "Permission denied (publickey)".
+    ja: ターミナルのGitで送ろうとしたら、「Permission denied (publickey)」だって。門前払いされたよ。
+    en: I tried to push with Git in the terminal, and it said "Permission denied (publickey)". It shut the door in my face.
   motivation-2:
-    ja: GitHubが、だれからの接続か確かめられなかったんだね。鍵を見てみよう。
-    en: GitHub couldn't check who was connecting. Let's look at the keys.
+    ja: GitHubが、だれからの接続か確かめられなかったようですね。鍵を見てみましょう。
+    en: It seems GitHub could not check who was connecting. Let us look at the keys.
   feature-1:
-    ja: SSH鍵は二つで一組。公開鍵はGitHubに登録し、秘密鍵は自分のコンピューターから出さないよ。
-    en: SSH keys come in pairs. You register the public key on GitHub, and the private key never leaves your computer.
+    ja: SSH鍵は二つで一組です。公開鍵はGitHubに登録し、秘密鍵は自分のコンピューターから出さないでください。
+    en: SSH keys come in pairs. You register the public key on GitHub. Please never let the private key leave your computer.
   feature-2:
-    ja: どっちのファイルか、どう見分けるの？
-    en: How do I tell which file is which?
+    ja: 似たようなファイルが二つあるよ。どっちがどっちか、どう見分けるの？
+    en: I've got two files that look alike. How do I tell which is which?
   feature-3:
-    ja: よくある名前なら、「id_ed25519.pub」が公開鍵で、「.pub」が付かない「id_ed25519」が秘密鍵。
-    en: With the usual names, "id_ed25519.pub" is the public key, and "id_ed25519", without ".pub", is the private key.
+    ja: よくある名前なら、「id_ed25519.pub」が公開鍵で、「.pub」が付かない「id_ed25519」が秘密鍵です。ed25519は楕円曲線を使う署名方式で……すみません、つい。
+    en: With the usual names, "id_ed25519.pub" is the public key, and "id_ed25519", without ".pub", is the private key. Ed25519 is a way of signing that uses an elliptic curve, and... sorry, I got carried away.
   feature-4:
-    ja: Plus EditorのGitHub接続を使うなら、SSH鍵はなくても大丈夫。ターミナルなど、外部のGitで使うときに用意しよう。
-    en: If you use the GitHub connection in Plus Editor, you don't need an SSH key. Make one when you use Git somewhere else, such as in the terminal.
+    ja: Plus EditorのGitHub接続を使うなら、SSH鍵はなくても大丈夫です。ターミナルなど、外部のGitで使うときに用意しましょう。
+    en: If you use the GitHub connection in Plus Editor, you do not need an SSH key. Please make one when you use Git somewhere else, such as in the terminal.
   practice-1:
-    ja: 手元の秘密鍵は「鍵A」。GitHubには「鍵B」が登録されている。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
-    en: Your private key is "key A". GitHub has "key B" registered. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+    ja: 手元の秘密鍵は「鍵A」、GitHubに登録されているのは「鍵B」です。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。
+    en: Your private key is "key A", and GitHub has "key B" registered. Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
   practice-2:
-    ja: エラーと同じ表示だ。組が違うんだね。
-    en: It's the same message as my error. The keys aren't a pair.
+    ja: うわ、ぼくのエラーと同じ表示だ。そっか、AとBじゃ組が違うんだね。
+    en: Whoa, it's the same message as my error. Oh, I see. A and B aren't a pair.
   practice-3:
-    ja: GitHubの公開鍵を「鍵A」に変えよう。
-    en: Change the public key on GitHub to "key A".
+    ja: よく気づきましたね。では、GitHubの公開鍵を「鍵A」に変えてください。
+    en: Well spotted. Now please change the public key on GitHub to "key A".
   practice-4:
-    ja: 接続できた！
-    en: It connected!
+    ja: 接続できた！ ちゃんと組になってる鍵じゃないと、開かないんだね。
+    en: It connected! The door only opens when the keys are a proper pair.
   practice-5:
-    ja: 本物は「ssh-keygen」で鍵を作り、「.pub」の中身をGitHubのSettingsの「SSH and GPG keys」に登録するよ。最後に「ssh -T git@github.com」で試そう。
-    en: For real keys, make a pair with "ssh-keygen", and register what's in the ".pub" file under "SSH and GPG keys" in Settings on GitHub. Then test it with "ssh -T git@github.com".
+    ja: 本物は「ssh-keygen」で鍵を作り、「.pub」の中身をGitHubのSettingsの「SSH and GPG keys」に登録します。最後に「ssh -T git@github.com」で試しましょう。
+    en: For real keys, please make a pair with "ssh-keygen", and register what is in the ".pub" file under "SSH and GPG keys" in Settings on GitHub. Then test it with "ssh -T git@github.com".
   practice-6:
-    ja: 初めてつなぐと、相手が本物か聞かれる。GitHubが公開しているフィンガープリントと同じか、確かめてから進もう。
-    en: The first time you connect, you're asked whether the other side is really GitHub. Before you go on, check that the fingerprint matches the one GitHub publishes.
+    ja: 初めてつなぐと、相手が本物か聞かれます。GitHubが公開しているフィンガープリントと同じか、必ず確かめてから進んでください。
+    en: The first time you connect, you are asked whether the other side is really GitHub. Before you go on, please always check that the fingerprint matches the one GitHub publishes.
   more-1:
-    ja: 友だちも送れるように、秘密鍵をコピーして渡せばいい？
-    en: Can I give my friend a copy of my private key, so they can push too?
+    ja: 友だちも送れるように、秘密鍵をコピーして渡せばいい？ 作るの、めんどくさそうだし。
+    en: Can I give my friend a copy of my private key, so they can push too? Making keys looks like a pain.
   more-2:
-    ja: それはだめ。秘密鍵を持つ人は、モコとして接続できてしまう。友だちは自分の鍵を作って、共同編集者になろう。
-    en: No, never. Anyone who has your private key can connect as you. Your friend should make their own key and become a collaborator.
+    ja: それはいけません。秘密鍵を持つ人は、モコとして接続できてしまいます。友だちには、自分の鍵を作って、共同編集者になってもらいましょう。
+    en: Please never do that. Anyone who has your private key can connect as you, Moko. Please have your friend make their own key and become a collaborator.
   more-3:
-    ja: もし秘密鍵を見せたり送ったりしたら、GitHubから対応する公開鍵を削除して、新しい鍵を作ろう。学校のコンピューターでは、使ってよいか先生に確かめてね。
-    en: If you ever showed or sent your private key to someone, delete the matching public key from GitHub and make a new pair. On a school computer, ask your teacher whether you may use SSH keys.
+    ja: もし秘密鍵を見せたり送ったりしたら、GitHubから対応する公開鍵を削除して、新しい鍵を作ってください。学校のコンピューターでは、使ってよいか先生に確かめましょう。
+    en: If you ever showed or sent your private key to someone, please delete the matching public key from GitHub and make a new pair. On a school computer, please ask your teacher whether you may use SSH keys.

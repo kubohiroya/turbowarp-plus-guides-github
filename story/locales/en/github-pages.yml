@@ -49,50 +49,50 @@ strings:
   en: Does the place of the entrance match the publishing source, and did you leave out information that must not be public?
 lines:
   motivation-1:
-    ja: ファイルをダウンロードしなくても、リンクを開くだけで遊べたらいいのに。
-    en: I wish people could play just by opening a link, without downloading a file.
+    ja: ダウンロードして、開いて……って、めんどくさいよね。リンクを開くだけで遊べたらいいのに。
+    en: Download the file, open it... what a pain. I wish people could play just by opening a link.
   motivation-2:
-    ja: 作品をHTMLにして、GitHub Pagesで公開すればできるよ。
-    en: They can, if you turn your project into HTML and publish it with GitHub Pages.
+    ja: できますよ！ 作品をHTMLにして、GitHub Pagesで公開すればよいのです。
+    en: They can! You turn your project into HTML and publish it with GitHub Pages.
   feature-1:
-    ja: GitHub Pagesは、リポジトリのファイルをWebサイトとして見せる機能。入り口には「index.html」を置く。
-    en: GitHub Pages shows the files of a repository as a website. The entrance is a file called "index.html".
+    ja: GitHub Pagesは、リポジトリのファイルをWebサイトとして見せる機能です。入り口には「index.html」を置いてください。
+    en: GitHub Pages shows the files of a repository as a website. Please put a file called "index.html" at the entrance.
   feature-2:
-    ja: どのファイルを見せるか、どう決めるの？
-    en: How does it know which files to show?
+    ja: ファイルがいっぱいあるけど、どれを見せるかって、どう決めるの？
+    en: There are lots of files, though. How does it know which ones to show?
   feature-3:
-    ja: ブランチと、フォルダーを選ぶよ。フォルダーは、いちばん上の「/」か「/docs」。
+    ja: ブランチと、フォルダーを選びます。フォルダーは、いちばん上の「/」か「/docs」のどちらかです。
     en: You choose a branch and a folder. The folder is either "/", the top one, or "/docs".
   feature-4:
-    ja: 無料のプランで使えるのは、公開リポジトリだけだよ。
-    en: On the free plan, it only works with public repositories.
+    ja: 大事な注意です。無料のプランで使えるのは、公開リポジトリだけですよ。
+    en: Here is an important note. On the free plan, it only works with public repositories.
   practice-1:
-    ja: 実習では、index.htmlは「/docs」にある。まず、そのまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
-    en: In this practice, index.html is in "/docs". First, try it as it is. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+    ja: 実習では、index.htmlは「/docs」にあります。まず、そのまま試しましょう。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。
+    en: In this practice, index.html is in "/docs". First, let us try it as it is. Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
   practice-2:
-    ja: 「作品のページが見つからない」だって。
-    en: It says "The project page isn't found".
+    ja: えー、「作品のページが見つからない」だって。定食屋の地図をもらったのに、別の通りに来ちゃった感じ。
+    en: Aww, it says "The project page isn't found". It's like having a map to the diner and walking down the wrong street.
   practice-3:
-    ja: 公開するフォルダーを、index.htmlがある「/docs」に合わせよう。
-    en: Change the folder to publish to "/docs", where index.html is.
+    ja: では、正しい通りへ行きましょう。公開するフォルダーを、index.htmlがある「/docs」に合わせてください。
+    en: Then let us find the right street. Please change the folder to publish to "/docs", where index.html is.
   practice-4:
-    ja: 今度は表示された！
-    en: Now it appears!
+    ja: 今度は表示された！ フォルダーが合ってなかっただけなんだ。
+    en: Now it appears! It was just the wrong folder.
   practice-5:
-    ja: 本物は、Settingsの「Pages」で「Deploy from a branch」を選び、ブランチとフォルダーを決めて「Save」を押すよ。
-    en: For a real site, open "Pages" in Settings, choose "Deploy from a branch", set the branch and the folder, and click "Save".
+    ja: 本物は、Settingsの「Pages」で「Deploy from a branch」を選び、ブランチとフォルダーを決めて「Save」を押してください。
+    en: For a real site, please open "Pages" in Settings, choose "Deploy from a branch", set the branch and the folder, and click "Save".
   practice-6:
-    ja: すぐ開いたら、まだ見られなかった。
-    en: I opened it right away, but it wasn't there yet.
+    ja: 「Save」を押して、すぐ開いたのに、まだ見られなかったよ。なんで？
+    en: I clicked "Save" and opened it right away, but it wasn't there yet. Why?
   practice-7:
-    ja: 公開には少し時間がかかる。Actionsの画面で進み具合を見られるから、終わってから開き直そう。
-    en: Publishing takes a little while. You can watch the progress on the Actions page, so open the site again when it's done.
+    ja: 公開には少し時間がかかるんです。裏では、ファイルをまとめて配信用の場所へ……いえ、Actionsの画面で進み具合を見て、終わってから開き直しましょう。
+    en: Publishing takes a little while. Behind the scenes, the files are packed up and sent to... no, please just watch the progress on the Actions page, and open the site again when it is done.
   more-1:
-    ja: プランによっては非公開のリポジトリからも公開できるけど、サイトはふつうインターネットのだれでも見られるよ。
-    en: On some plans you can publish from a private repository too, but the site itself can usually be seen by anyone on the internet.
+    ja: プランによっては非公開のリポジトリからも公開できます。でも、サイトはふつうインターネットのだれでも見られますので、ご注意ください。
+    en: "On some plans you can publish from a private repository too. But please be careful: the site itself can usually be seen by anyone on the internet."
   more-2:
-    ja: リポジトリがPrivateでも、サイトは秘密じゃないんだね。
-    en: So even if the repository is Private, the site isn't a secret.
+    ja: リポジトリがPrivateでも、サイトは秘密じゃないんだ。そこは勘違いしないようにする。
+    en: So even if the repository is Private, the site isn't a secret. I'll make sure I don't mix those up.
   more-3:
-    ja: そう。公開するフォルダーに、見せたくないファイルが入っていないか確かめよう。
-    en: Right. Check that the folder you publish has no files you don't want people to see.
+    ja: はい。公開するフォルダーに、見せたくないファイルが入っていないか、必ず確かめてください。
+    en: Right. Please always check that the folder you publish has no files you do not want people to see.

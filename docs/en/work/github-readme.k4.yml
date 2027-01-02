@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: People looked at my repository, but they asked me, "How do you play this?"
+        text: People looked at my repository, but they asked me, "How do you play this?" I thought they'd just know.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: With only a list of files, nobody can tell what the project is. Let's put an explanation at the entrance.
+        text: With only a list of files, nobody can tell what the project is. Let us put an explanation at the entrance.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,19 +110,19 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: What does ".md" mean?
+        text: What does that ".md" mean? Melon Deluxe?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: It means the file is written in Markdown. Start a line with "# " for a heading, or with "- " for a bullet list.
+        text: Sadly, no. It means the file is written in Markdown. Start a line with "# " for a heading, or with "- " for a bullet list. It was born in 2004, and... oh, let me go on.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-4
-        text: "Start with three things: the project name, how to play, and the author and materials. Then even newcomers can find their way."
+        text: "Let us start with three things: the project name, how to play, and the author and materials. Then even newcomers can find their way."
         waitFor: advance
     - goto: practice
   practice:
@@ -160,7 +160,7 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: The README in this practice only has the project name so far. Change line 2 to "how to play".
+        text: The README in this practice only has the project name so far. Please change line 2 to "how to play".
         waitFor: advance
     - Moko.say:
         styles:
@@ -169,7 +169,7 @@ scenes:
         point:
           block: edit2
           input: VALUE
-        text: Line 3 is "author and materials", right?
+        text: Done! Line 3 is... the last of those three, so "author and materials".
         waitFor: advance
     - Pura.say:
         styles:
@@ -177,19 +177,19 @@ scenes:
         anchor: practice-3
         point:
           block: puraSend
-        text: That's it. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: That is right. When you are done, please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: The number missing is 0, and it says "Clear to newcomers"!
+        text: The number missing is 0, and it says "Clear to newcomers"! Just three things. Even I can do that.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-5
-        text: For a real README, put the file in your project folder, commit it, and send it to GitHub. If you wrote it directly on the GitHub page, bring it back to your computer too.
+        text: For a real README, please put the file in your project folder, commit it, and send it to GitHub. If you wrote it directly on the GitHub page, please remember to bring it back to your computer, too.
         waitFor: advance
     - goto: more
   more:
@@ -224,19 +224,19 @@ scenes:
         styles:
           - moko
         anchor: more-1
-        text: If I change the controls, what about the README?
+        text: If I change the controls later, what about the README? Can't I just leave it?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-2
-        text: Update it together with the project. An old explanation can cause more trouble than none.
+        text: Please update it together with the project. An old explanation can cause more trouble than none.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: more-3
-        text: I changed the arrow keys to the space key, so I'll fix "how to play" right away.
+        text: Instructions past their best-before date... I just changed the arrow keys to the space key, so I'll fix "how to play" right now!
         waitFor: advance
 bubbleStyles:
   pura:

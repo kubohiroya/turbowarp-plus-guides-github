@@ -24,12 +24,12 @@
         {
           "id": "motivation-1",
           "actor": "moko",
-          "text": "I wrote how to beat every stage in the README, and now nobody can find how to play."
+          "text": "I wrote how to beat every stage in the README, and now nobody can find how to play. And I worked so hard on it..."
         },
         {
           "id": "motivation-2",
           "actor": "pura",
-          "text": "Let's separate the explanation at the entrance from the detailed notes."
+          "text": "It must be quite a piece of work. Let us separate the explanation at the entrance from the detailed notes."
         }
       ]
     },
@@ -40,22 +40,22 @@
         {
           "id": "feature-1",
           "actor": "pura",
-          "text": "In a wiki, you can split long explanations over many pages. It's good for walkthroughs, notes about characters, and records of how you made things."
+          "text": "In a wiki, you can split long explanations over many pages. It is good for walkthroughs, notes about characters, and records of how you made things."
         },
         {
           "id": "feature-2",
           "actor": "moko",
-          "text": "Is that different from writing an issue?"
+          "text": "So many places to write. Is that different from writing an issue?"
         },
         {
           "id": "feature-3",
           "actor": "pura",
-          "text": "An issue is for talking about one thing to fix or do, and you close it when it's done. A wiki holds notes that people come back to read."
+          "text": "An issue is for talking about one thing to fix or do, and you close it when it is done. A wiki holds notes that people come back to read."
         },
         {
           "id": "feature-4",
           "actor": "pura",
-          "text": "On the free plan, you can only use a wiki with public repositories."
+          "text": "Please note that on the free plan, you can only use a wiki with public repositories."
         }
       ]
     },
@@ -66,7 +66,7 @@
         {
           "id": "practice-1",
           "actor": "pura",
-          "text": "First, see where a \"first explanation\" belongs. Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "text": "First, let us see where a \"first explanation\" belongs. Please click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
           "point": {
             "block": "puraSend"
           }
@@ -74,12 +74,12 @@
         {
           "id": "practice-2",
           "actor": "moko",
-          "text": "It's the README."
+          "text": "It's the README. So that's the menu board at the entrance of a restaurant."
         },
         {
           "id": "practice-3",
           "actor": "pura",
-          "text": "What if you change it to \"long walkthrough\"?",
+          "text": "What if you change it to \"long walkthrough\"? Please try it.",
           "point": {
             "block": "edit",
             "input": "VALUE"
@@ -88,12 +88,12 @@
         {
           "id": "practice-4",
           "actor": "moko",
-          "text": "Now it's the wiki."
+          "text": "Now it's the wiki. My masterpiece is moving over there."
         },
         {
           "id": "practice-5",
           "actor": "pura",
-          "text": "Try \"bug to fix\" too.",
+          "text": "While you are at it, please try \"bug to fix\", too.",
           "point": {
             "block": "edit",
             "input": "VALUE"
@@ -102,12 +102,12 @@
         {
           "id": "practice-6",
           "actor": "moko",
-          "text": "This one is an issue!"
+          "text": "This one is an issue! It's the kind you close once it's fixed."
         },
         {
           "id": "practice-7",
           "actor": "pura",
-          "text": "For a real wiki, make the first page from the \"Wiki\" tab of the repository. If there's no tab, check in Settings that it's turned on.",
+          "text": "For a real wiki, please make the first page from the \"Wiki\" tab of the repository. If there is no tab, check in Settings that it is turned on.",
           "links": [
             {
               "label": "GitHub Docs: About wikis",
@@ -132,17 +132,17 @@
         {
           "id": "more-1",
           "actor": "moko",
-          "text": "Can anyone change a wiki?"
+          "text": "Hey, can anyone change a wiki? I don't want people writing lies in my walkthrough."
         },
         {
           "id": "more-2",
           "actor": "pura",
-          "text": "At first, only people who can write to the repository. For a public repository, you can also change the setting so that anyone can edit it."
+          "text": "At first, only people who can write to the repository can. For a public repository, you can also change the setting so that anyone can edit it."
         },
         {
           "id": "more-3",
           "actor": "pura",
-          "text": "The history of a wiki is kept apart from the project. If an explanation must always match a version of the project, keep it inside the repository."
+          "text": "The history of a wiki is kept apart from the project. In fact, a wiki is a Git repository itself, and... ahem. If an explanation must always match a version of the project, please keep it inside the repository."
         }
       ]
     }

@@ -63,44 +63,44 @@ strings:
   en: Did you choose only things that every project uses, and is it clear what to change?
 lines:
   motivation-1:
-    ja: 作品を作るたびに、フォルダーとREADMEとLICENSEを用意するのが大変。
-    en: Every time I start a project, I have to prepare folders, a README and a LICENSE. It's a lot of work.
+    ja: 作品を作るたびに、フォルダーとREADMEとLICENSEを用意するの、めんどくさい！ 作る前に疲れちゃうよ。
+    en: Every time I start a project, I have to prepare folders, a README and a LICENSE. What a pain! I'm tired before I even begin.
   motivation-2:
-    ja: 毎回同じ準備をするなら、ひな形にしておこう。
-    en: If you prepare the same things each time, make a template.
+    ja: 毎回同じ準備をするなら、ひな形にしておきましょう。次からは、ぐっと楽になりますよ。
+    en: If you prepare the same things each time, let us make a template. It will be much easier from then on.
   feature-1:
-    ja: テンプレートリポジトリからは、同じフォルダーとファイルを持つ新しいリポジトリを作れるよ。
+    ja: テンプレートリポジトリからは、同じフォルダーとファイルを持つ新しいリポジトリを作れます。
     en: From a template repository, you can make a new repository with the same folders and files.
   feature-2:
-    ja: フォークとは違うの？
-    en: Is that different from a fork?
+    ja: たい焼きの型だ！ でもそれ、フォークとは違うの？
+    en: It's a cookie cutter! But is that different from a fork?
   feature-3:
-    ja: フォークは元の履歴ごと引き継ぐ。元の作品に変更を提案したいときに便利。テンプレートは、新しい作品を始めるためのものだよ。
-    en: A fork keeps all of the original history. It's useful when you want to suggest changes to the original project. A template is for starting a new project.
+    ja: フォークは元の履歴ごと引き継ぐので、元の作品に変更を提案したいときに便利です。テンプレートは、新しい作品を始めるためのものですよ。
+    en: A fork keeps all of the original history, so it is useful when you want to suggest changes to the original project. A template is for starting a new project.
   practice-1:
-    ja: まず「フォーク」のまま試そう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
-    en: First, try it as it is, with "fork". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+    ja: まず「フォーク」のまま試しましょう。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。
+    en: First, let us try it as it is, with "fork". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
   practice-2:
-    ja: 元の履歴をすべて引き継いでいる。
-    en: It keeps all of the original history.
+    ja: 元の履歴をすべて引き継いでる。昔の変更まで、ぜんぶ付いてきた！
+    en: It keeps all of the original history. Even the old changes came along!
   practice-3:
-    ja: 作り方を「テンプレート」に変えて、比べてみて。
-    en: Change the way to start to "template", and compare.
+    ja: コミットのIDまで元と同じなんですよ。IDは中身から計算するので……あ、次は作り方を「テンプレート」に変えて、くらべてみてください。
+    en: Even the commit IDs are the same as in the original. An ID is calculated from the contents, so... oh, next, please change the way to start to "template", and compare.
   practice-4:
-    ja: コミット1個から始まった。まっさらな作品みたい！
-    en: It started with one commit. It's like a brand-new project!
+    ja: コミット1個から始まった。まっさらな作品みたい！ なのに、準備はもう終わってる。
+    en: It started with one commit. It's like a brand-new project! And all the preparing is already done.
   practice-5:
-    ja: 本物は、テンプレートのページで「Use this template」から「Create a new repository」を選ぶよ。
-    en: For a real one, open the page of the template, click "Use this template", and choose "Create a new repository".
+    ja: 本物は、テンプレートのページで「Use this template」から「Create a new repository」を選んでください。
+    en: For a real one, please open the page of the template, click "Use this template", and choose "Create a new repository".
   practice-6:
-    ja: 自分のリポジトリをひな形にするなら、Settingsで「Template repository」にチェックを付ける。
-    en: To make your own repository a template, check "Template repository" in Settings.
+    ja: 自分のリポジトリをひな形にするなら、Settingsで「Template repository」にチェックを付けましょう。
+    en: To make your own repository a template, please check "Template repository" in Settings.
   more-1:
-    ja: できたら、すぐ作り始めていい？
-    en: Once I have it, can I start making things right away?
+    ja: よし、できた！ もうすぐ作り始めていい？ 早くあんこを入れたい。
+    en: Okay, got it! Can I start making things right away? I want to get to the icing.
   more-2:
-    ja: 先に、作品名、README、LICENSEの作者名を自分の作品に合わせよう。ひな形のままだと、別の作品の説明が残ってしまう。
-    en: First, change the project name, the README and the author's name in LICENSE to match your project. Otherwise the explanation of another project stays in yours.
+    ja: 先に、作品名、README、LICENSEの作者名を自分の作品に合わせましょう。念のため、ひな形のままだと、別の作品の説明が残ってしまいますよ。
+    en: First, please change the project name, the README and the author's name in LICENSE to match your project. Otherwise the explanation of another project stays in yours.
   more-3:
-    ja: ひな形を後で直しても、もう作ったリポジトリには自動では届かないことも覚えておいてね。
-    en: 'Remember this too: if you change the template later, the repositories you already made from it don''t change by themselves.'
+    ja: ひな形を後で直しても、もう作ったリポジトリには自動では届きません。こちらも覚えておいてくださいね。
+    en: "Please remember this, too: if you change the template later, the repositories you already made from it do not change by themselves."

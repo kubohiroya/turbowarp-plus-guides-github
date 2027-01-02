@@ -24,12 +24,12 @@
         {
           "id": "motivation-1",
           "actor": "moko",
-          "text": "I tried to push with Git in the terminal, and it said \"Permission denied (publickey)\"."
+          "text": "I tried to push with Git in the terminal, and it said \"Permission denied (publickey)\". It shut the door in my face."
         },
         {
           "id": "motivation-2",
           "actor": "pura",
-          "text": "GitHub couldn't check who was connecting. Let's look at the keys."
+          "text": "It seems GitHub could not check who was connecting. Let us look at the keys."
         }
       ]
     },
@@ -40,22 +40,22 @@
         {
           "id": "feature-1",
           "actor": "pura",
-          "text": "SSH keys come in pairs. You register the public key on GitHub, and the private key never leaves your computer."
+          "text": "SSH keys come in pairs. You register the public key on GitHub. Please never let the private key leave your computer."
         },
         {
           "id": "feature-2",
           "actor": "moko",
-          "text": "How do I tell which file is which?"
+          "text": "I've got two files that look alike. How do I tell which is which?"
         },
         {
           "id": "feature-3",
           "actor": "pura",
-          "text": "With the usual names, \"id_ed25519.pub\" is the public key, and \"id_ed25519\", without \".pub\", is the private key."
+          "text": "With the usual names, \"id_ed25519.pub\" is the public key, and \"id_ed25519\", without \".pub\", is the private key. Ed25519 is a way of signing that uses an elliptic curve, and... sorry, I got carried away."
         },
         {
           "id": "feature-4",
           "actor": "pura",
-          "text": "If you use the GitHub connection in Plus Editor, you don't need an SSH key. Make one when you use Git somewhere else, such as in the terminal."
+          "text": "If you use the GitHub connection in Plus Editor, you do not need an SSH key. Please make one when you use Git somewhere else, such as in the terminal."
         }
       ]
     },
@@ -66,7 +66,7 @@
         {
           "id": "practice-1",
           "actor": "pura",
-          "text": "Your private key is \"key A\". GitHub has \"key B\" registered. Click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
+          "text": "Your private key is \"key A\", and GitHub has \"key B\" registered. Please click \"broadcast Start practice\". To see the result, switch to \"Variables\" at the top.",
           "point": {
             "block": "puraSend"
           }
@@ -74,12 +74,12 @@
         {
           "id": "practice-2",
           "actor": "moko",
-          "text": "It's the same message as my error. The keys aren't a pair."
+          "text": "Whoa, it's the same message as my error. Oh, I see. A and B aren't a pair."
         },
         {
           "id": "practice-3",
           "actor": "pura",
-          "text": "Change the public key on GitHub to \"key A\".",
+          "text": "Well spotted. Now please change the public key on GitHub to \"key A\".",
           "point": {
             "block": "edit",
             "input": "VALUE"
@@ -88,12 +88,12 @@
         {
           "id": "practice-4",
           "actor": "moko",
-          "text": "It connected!"
+          "text": "It connected! The door only opens when the keys are a proper pair."
         },
         {
           "id": "practice-5",
           "actor": "pura",
-          "text": "For real keys, make a pair with \"ssh-keygen\", and register what's in the \".pub\" file under \"SSH and GPG keys\" in Settings on GitHub. Then test it with \"ssh -T git@github.com\".",
+          "text": "For real keys, please make a pair with \"ssh-keygen\", and register what is in the \".pub\" file under \"SSH and GPG keys\" in Settings on GitHub. Then test it with \"ssh -T git@github.com\".",
           "links": [
             {
               "label": "GitHub Docs: Generating a new SSH key",
@@ -116,7 +116,7 @@
         {
           "id": "practice-6",
           "actor": "pura",
-          "text": "The first time you connect, you're asked whether the other side is really GitHub. Before you go on, check that the fingerprint matches the one GitHub publishes."
+          "text": "The first time you connect, you are asked whether the other side is really GitHub. Before you go on, please always check that the fingerprint matches the one GitHub publishes."
         }
       ]
     },
@@ -127,17 +127,17 @@
         {
           "id": "more-1",
           "actor": "moko",
-          "text": "Can I give my friend a copy of my private key, so they can push too?"
+          "text": "Can I give my friend a copy of my private key, so they can push too? Making keys looks like a pain."
         },
         {
           "id": "more-2",
           "actor": "pura",
-          "text": "No, never. Anyone who has your private key can connect as you. Your friend should make their own key and become a collaborator."
+          "text": "Please never do that. Anyone who has your private key can connect as you, Moko. Please have your friend make their own key and become a collaborator."
         },
         {
           "id": "more-3",
           "actor": "pura",
-          "text": "If you ever showed or sent your private key to someone, delete the matching public key from GitHub and make a new pair. On a school computer, ask your teacher whether you may use SSH keys."
+          "text": "If you ever showed or sent your private key to someone, please delete the matching public key from GitHub and make a new pair. On a school computer, please ask your teacher whether you may use SSH keys."
         }
       ]
     }
