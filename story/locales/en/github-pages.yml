@@ -35,9 +35,9 @@ strings:
   en: The project page isn't found
 - ja: index.htmlが/docsにあります。公開元のフォルダーはどれを選ぶ？
   en: index.html is in /docs. Which folder do you choose to publish from?
-- ja: いちばん上にはindex.htmlがないよ。
+- ja: いちばん上にはindex.htmlがありません。
   en: There's no index.html at the top.
-- ja: 入り口のファイルがある場所に合わせるよ。
+- ja: 入り口のファイルがある場所に合わせます。
   en: Match it to the place of the entrance file.
 - ja: 公開元のフォルダーの中に、入り口のindex.htmlを置きます。
   en: Put the entrance file, index.html, in the folder you publish from.

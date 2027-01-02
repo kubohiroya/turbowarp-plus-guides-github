@@ -47,11 +47,11 @@ strings:
   en: https://semver.org/
 - ja: 1.2.3に新しいステージを足しました。これまでの遊び方やデータはそのまま使えます。次は？
   en: You added a new stage to 1.2.3. The controls and the saved data still work as before. What comes next?
-- ja: 機能の追加なので真ん中を増やし、右を0に戻すよ。
+- ja: 機能の追加なので真ん中を増やし、右を0に戻します。
   en: It's a new feature, so the middle number goes up and the right one goes back to 0.
-- ja: それは不具合の修正だけのときの番号だよ。
+- ja: それは不具合の修正だけのときの番号です。
   en: That number is for when you only fixed bugs.
-- ja: 前と互換性がない変更のときに使うよ。
+- ja: 前と互換性がない変更のときに使います。
   en: That's for a change that breaks what worked before.
 - ja: 機能の追加では真ん中の番号を増やします。
   en: A new feature makes the middle number go up.

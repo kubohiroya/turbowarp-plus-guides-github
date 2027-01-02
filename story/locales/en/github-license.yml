@@ -45,11 +45,11 @@ strings:
   en: You want to change a game from a public repository without a LICENSE, and share it. What do you do?
 - ja: 公開されているので、そのまま配る
   en: Share it, because it's public
-- ja: 見られることは、配る許可とは別だよ。
+- ja: 見られることは、配る許可とは別です。
   en: Being able to see it isn't permission to share it.
 - ja: 作者に許可をもらう
   en: Ask the author for permission
-- ja: 条件が分からないときは、作者に確かめよう。
+- ja: 条件が分からないときは、作者に確かめましょう。
   en: When you don't know the conditions, check with the author.
 - ja: ライセンスがない場合、改造や配布の権利は作者に残っています。
   en: Without a license, the author keeps the rights to change and share it.

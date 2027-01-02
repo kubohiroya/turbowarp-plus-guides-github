@@ -49,9 +49,9 @@ strings:
   en: Good for starting a new project
 - ja: 友だちの作品のまちがいを直し、変更を提案したい。どちらが向いている？
   en: You want to fix a mistake in a friend's project and suggest the change. Which one suits that?
-- ja: 元の履歴とつながっているので、提案しやすいよ。
+- ja: 元の履歴とつながっているので、提案しやすくなります。
   en: It's connected to the original history, so it's easy to suggest a change.
-- ja: 履歴がつながっていないので、提案には向かないよ。
+- ja: 履歴がつながっていないので、提案には向きません。
   en: Its history isn't connected, so it doesn't suit suggestions.
 - ja: テンプレートは新しい作品を始めるときに使います。
   en: Use a template when you start a new project.

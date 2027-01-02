@@ -49,11 +49,11 @@ strings:
   en: What do you put at the start of a line to make a heading in Markdown?
 - ja: '#と空白'
   en: '# and a space'
-- ja: 「# 遊び方」のように書くよ。
+- ja: 「# 遊び方」のように書きます。
   en: Write it like "# How to play".
 - ja: -と空白
   en: '- and a space'
-- ja: それは箇条書きになるよ。
+- ja: それは箇条書きになります。
   en: That makes a bullet list.
 - ja: '#の数を増やすと、小さい見出しになります。'
   en: 'More # signs make a smaller heading.'

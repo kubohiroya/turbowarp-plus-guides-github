@@ -43,11 +43,11 @@ strings:
   en: You sent the link to a Private repository to a friend you have not invited. What happens?
 - ja: 見るだけならできる
   en: They can look at it, but nothing more
-- ja: Privateでは、見るだけでも許可が必要だよ。
+- ja: Privateでは、見るだけでも許可が必要です。
   en: With Private, you need permission even to look.
 - ja: 404と表示される
   en: They see 404
-- ja: 見る権限がない人には、あるかどうかも知らせないんだ。
+- ja: 見る権限がない人には、あるかどうかも知らせません。
   en: GitHub doesn't even tell people without permission whether it exists.
 - ja: Privateは、許可した人だけが見られる設定です。
   en: With Private, only people who have permission can see it.

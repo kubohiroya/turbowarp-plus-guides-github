@@ -24,7 +24,7 @@ strings:
   en: repository
 - ja: Git教室：この単元の参考文献
   en: 'Git course: references for this unit'
-- ja: 会話と実習の結果をもう一度見てみよう。
+- ja: 会話と実習の結果をもう一度見てみましょう。
   en: Look again at the conversation and at the result of the practice.
 # Git教室は英語版のページへ案内します。
 - ja: https://kubohiroya.github.io/turbowarp-plus-guides-git/references.html#repository

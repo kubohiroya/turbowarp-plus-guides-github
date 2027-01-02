@@ -41,9 +41,9 @@ strings:
   en: Connected
 - ja: GitHubに登録するのは、どのファイルの中身？
   en: Which file has the contents you register on GitHub?
-- ja: それは秘密鍵。だれにも見せないでね。
+- ja: それは秘密鍵です。だれにも見せないでください。
   en: That's the private key. Never show it to anyone.
-- ja: .pubが付く公開鍵を登録するよ。
+- ja: .pubが付く公開鍵を登録します。
   en: Register the public key, the one with .pub.
 - ja: 秘密鍵は手元に残し、公開鍵だけを登録します。
   en: Keep the private key with you, and register only the public key.
