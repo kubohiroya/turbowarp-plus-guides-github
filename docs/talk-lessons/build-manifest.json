@@ -4,7 +4,7 @@
   "lessons": 10,
   "sources": {
     "story/course.json": "03128b49ea1d4b55771e07f49c11a64f76906b68e86969709718a46cef0f374c",
-    "story/activities.json": "60d403516ac7d6193472b495030ec62c16cd84adec1d9143ce0a657855abd190",
+    "story/activities.json": "3d62c8c30ea5f9bb49989b97df5cf3cedaa28fecd23b1e7208406ad8d24aa476",
     "story/lessons/github-repository.k4.yml": "868636a209662f0f4b43aa7d3b2a1ec21e0399727c17ff29d5abb20cfa369bbf",
     "story/lessons/github-repository.presentation.json": "a61d2b85e12c428cb7e44be37e637d6617506b3e68681174167a32fcd273bb95",
     "story/lessons/github-readme.k4.yml": "2a54fc655986418ec5b4d99f21beccba3db264bb14a1bf12dd48a27e4ef7cba1",
@@ -28,7 +28,7 @@
   },
   "files": {
     "docs/index.html": "a1763e9d4546164835784da6a80958244bd274c68dc2d4e53c0b7dcbc1362f64",
-    "docs/talk-lessons/index.html": "641fe3d14bcfe4e68bd3e5c6b67d1732d4d00d6d006a37d7d651856f2e718e74",
+    "docs/talk-lessons/index.html": "04b83b77126923c5b4445d651ce673a2594e10621aa337ba325c93801c834a34",
     "docs/learning-path.html": "5fd0158ee12aafde70c8352b1ef55815440aff71d9a0fa26ff579e431751ee88",
     "docs/practice-guide.html": "4cc21eda3b79610130445d2dc1cdebbf6f49e35c37f7c44ea8d811299a2e8239",
     "docs/glossary.html": "7fa6cf9b4e9e31734c784089900f30d220b462b386505861b2b6d5976a64ed9a",

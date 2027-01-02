@@ -51,11 +51,11 @@ strings:
   en: The rule needs 1 approval, and you work alone. What happens to your own PR?
 - ja: 自分で承認してマージできる
   en: You approve it yourself and merge it
-- ja: 自分のPRは、自分では承認できないよ。
+- ja: 自分のPRは、自分では承認できません。
   en: You can't approve your own PR.
 - ja: 承認が足りず、止まる
   en: It stops, because there are not enough approvals
-- ja: チームの人数に合うルールを選ぼう。
+- ja: チームの人数に合うルールを選びましょう。
   en: Choose rules that suit the number of people in your team.
 - ja: 必要な承認数は、確認できる人がいるかを考えて決めます。
   en: Decide how many approvals to require by thinking about who can check the changes.
