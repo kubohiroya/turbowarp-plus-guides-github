@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: I wish people could play just by opening a link, without downloading a file.
+        text: Download the file, open it... what a pain. I wish people could play just by opening a link.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: They can, if you turn your project into HTML and publish it with GitHub Pages.
+        text: They can! You turn your project into HTML and publish it with GitHub Pages.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,13 +104,13 @@ scenes:
         styles:
           - pura
         anchor: feature-1
-        text: GitHub Pages shows the files of a repository as a website. The entrance is a file called "index.html".
+        text: GitHub Pages shows the files of a repository as a website. Please put a file called "index.html" at the entrance.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-2
-        text: How does it know which files to show?
+        text: There are lots of files, though. How does it know which ones to show?
         waitFor: advance
     - Pura.say:
         styles:
@@ -122,7 +122,7 @@ scenes:
         styles:
           - pura
         anchor: feature-4
-        text: On the free plan, it only works with public repositories.
+        text: Here is an important note. On the free plan, it only works with public repositories.
         waitFor: advance
     - goto: practice
   practice:
@@ -159,13 +159,13 @@ scenes:
         anchor: practice-1
         point:
           block: puraSend
-        text: In this practice, index.html is in "/docs". First, try it as it is. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: In this practice, index.html is in "/docs". First, let us try it as it is. Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-2
-        text: It says "The project page isn't found".
+        text: Aww, it says "The project page isn't found". It's like having a map to the diner and walking down the wrong street.
         waitFor: advance
     - Pura.say:
         styles:
@@ -174,31 +174,31 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Change the folder to publish to "/docs", where index.html is.
+        text: Then let us find the right street. Please change the folder to publish to "/docs", where index.html is.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: Now it appears!
+        text: Now it appears! It was just the wrong folder.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-5
-        text: For a real site, open "Pages" in Settings, choose "Deploy from a branch", set the branch and the folder, and click "Save".
+        text: For a real site, please open "Pages" in Settings, choose "Deploy from a branch", set the branch and the folder, and click "Save".
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-6
-        text: I opened it right away, but it wasn't there yet.
+        text: I clicked "Save" and opened it right away, but it wasn't there yet. Why?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-7
-        text: Publishing takes a little while. You can watch the progress on the Actions page, so open the site again when it's done.
+        text: Publishing takes a little while. Behind the scenes, the files are packed up and sent to... no, please just watch the progress on the Actions page, and open the site again when it is done.
         waitFor: advance
     - goto: more
   more:
@@ -233,19 +233,19 @@ scenes:
         styles:
           - pura
         anchor: more-1
-        text: On some plans you can publish from a private repository too, but the site itself can usually be seen by anyone on the internet.
+        text: "On some plans you can publish from a private repository too. But please be careful: the site itself can usually be seen by anyone on the internet."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: more-2
-        text: So even if the repository is Private, the site isn't a secret.
+        text: So even if the repository is Private, the site isn't a secret. I'll make sure I don't mix those up.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-3
-        text: Right. Check that the folder you publish has no files you don't want people to see.
+        text: Right. Please always check that the folder you publish has no files you do not want people to see.
         waitFor: advance
 bubbleStyles:
   pura:

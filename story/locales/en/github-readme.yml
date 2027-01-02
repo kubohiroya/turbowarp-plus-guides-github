@@ -65,44 +65,44 @@ strings:
   en: Can someone who has never seen the project start playing after reading only this?
 lines:
   motivation-1:
-    ja: リポジトリは見てもらえたけど、「これ、どうやって遊ぶの？」って聞かれた。
-    en: People looked at my repository, but they asked me, "How do you play this?"
+    ja: リポジトリは見てもらえたのに、「これ、どうやって遊ぶの？」って聞かれた。見れば分かると思ったのになあ。
+    en: People looked at my repository, but they asked me, "How do you play this?" I thought they'd just know.
   motivation-2:
-    ja: ファイルが並んでいるだけだと、何の作品か分からないもんね。入り口に説明を置こう。
-    en: With only a list of files, nobody can tell what the project is. Let's put an explanation at the entrance.
+    ja: ファイルが並んでいるだけだと、何の作品か分かりませんものね。入り口に説明を置きましょう。
+    en: With only a list of files, nobody can tell what the project is. Let us put an explanation at the entrance.
   feature-1:
-    ja: README.mdという名前のファイルを置くと、リポジトリを開いたときに中身が表示されるよ。
+    ja: README.mdという名前のファイルを置くと、リポジトリを開いたときに中身が表示されるんですよ。
     en: If you add a file called README.md, its contents appear when someone opens the repository.
   feature-2:
-    ja: 「.md」って何？
-    en: What does ".md" mean?
+    ja: その「.md」って何？ メロンパン・デラックス？
+    en: What does that ".md" mean? Melon Deluxe?
   feature-3:
-    ja: Markdownという書き方のしるしだよ。行の先頭に「# 」を付けると見出し、「- 」を付けると箇条書きになる。
-    en: It means the file is written in Markdown. Start a line with "# " for a heading, or with "- " for a bullet list.
+    ja: 残念ながら、Markdownという書き方のしるしです。行の先頭に「# 」を付けると見出し、「- 」を付けると箇条書きになります。2004年に生まれて……あ、続けますね。
+    en: Sadly, no. It means the file is written in Markdown. Start a line with "# " for a heading, or with "- " for a bullet list. It was born in 2004, and... oh, let me go on.
   feature-4:
-    ja: まずは三つ。作品名、遊び方、作者と素材。これで初めての人も困りにくい。
-    en: 'Start with three things: the project name, how to play, and the author and materials. Then even newcomers can find their way.'
+    ja: まずは三つ書きましょう。作品名、遊び方、作者と素材です。これで初めての人も困りにくくなります。
+    en: "Let us start with three things: the project name, how to play, and the author and materials. Then even newcomers can find their way."
   practice-1:
-    ja: 実習のREADMEには、まだ作品名しかない。2行目を「遊び方」に変えよう。
-    en: The README in this practice only has the project name so far. Change line 2 to "how to play".
+    ja: 実習のREADMEには、まだ作品名しかありません。2行目を「遊び方」に変えてください。
+    en: The README in this practice only has the project name so far. Please change line 2 to "how to play".
   practice-2:
-    ja: 3行目は「作者と素材」だね。
-    en: Line 3 is "author and materials", right?
+    ja: 変えた！ 3行目は……さっきの三つの残りだから、「作者と素材」だね。
+    en: Done! Line 3 is... the last of those three, so "author and materials".
   practice-3:
-    ja: できたら、「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
-    en: That's it. Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+    ja: そのとおりです。できたら、「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。
+    en: That is right. When you are done, please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
   practice-4:
-    ja: 足りない数が0になって、「はじめての人にも伝わる」になった！
-    en: The number missing is 0, and it says "Clear to newcomers"!
+    ja: 足りない数が0になって、「はじめての人にも伝わる」だって！ 三つ書くだけでいいなら、ぼくにもできる。
+    en: The number missing is 0, and it says "Clear to newcomers"! Just three things. Even I can do that.
   practice-5:
-    ja: 本物のREADMEは、作品のフォルダーに置いてコミットし、GitHubに送るよ。GitHubの画面で直接書いたときは、手元にも取り込んでね。
-    en: For a real README, put the file in your project folder, commit it, and send it to GitHub. If you wrote it directly on the GitHub page, bring it back to your computer too.
+    ja: 本物のREADMEは、作品のフォルダーに置いてコミットし、GitHubに送ってください。念のため、GitHubの画面で直接書いたときは、手元にも取り込んでくださいね。
+    en: For a real README, please put the file in your project folder, commit it, and send it to GitHub. If you wrote it directly on the GitHub page, please remember to bring it back to your computer, too.
   more-1:
-    ja: 操作を変えたら、READMEはどうするの？
-    en: If I change the controls, what about the README?
+    ja: あとで操作を変えたら、READMEはどうするの？ そのままじゃダメ？
+    en: If I change the controls later, what about the README? Can't I just leave it?
   more-2:
-    ja: 作品と一緒に直そう。古い説明は、説明がないより困ることもあるからね。
-    en: Update it together with the project. An old explanation can cause more trouble than none.
+    ja: 作品と一緒に直しましょう。古い説明は、説明がないより困ることもありますから。
+    en: Please update it together with the project. An old explanation can cause more trouble than none.
   more-3:
-    ja: 矢印キーからスペースキーに変えたから、遊び方もすぐ直すよ。
-    en: I changed the arrow keys to the space key, so I'll fix "how to play" right away.
+    ja: 賞味期限切れの説明書か……。矢印キーからスペースキーに変えたとこだから、遊び方もすぐ直す！
+    en: Instructions past their best-before date... I just changed the arrow keys to the space key, so I'll fix "how to play" right now!

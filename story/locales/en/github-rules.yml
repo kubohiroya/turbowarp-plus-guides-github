@@ -67,50 +67,50 @@ strings:
   en: Do the rules suit the number of people, and did you decide what happens when a check is skipped?
 lines:
   motivation-1:
-    ja: 二人で作り始めたら、確認していない変更がmainに入って、ネコが動かなくなった！
-    en: Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move!
+    ja: 二人で作り始めたら、確認してない変更がmainに入って、ネコが動かなくなった！ 鍋に知らない調味料が入ってた気分。
+    en: Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move! It's like finding a mystery spice in the pot.
   motivation-2:
-    ja: 責めるより、間違いが入りにくい仕組みを作ろう。
-    en: Instead of blaming anyone, let's make it harder for mistakes to get in.
+    ja: それは驚きましたね。だれかを責めるより、間違いが入りにくい仕組みを作りましょう。
+    en: That must have been a surprise. Instead of blaming anyone, let us make it harder for mistakes to get in.
   feature-1:
-    ja: 一緒に作る人は、共同編集者として招待するよ。相手が招待を受けると、書き込めるようになる。
-    en: Invite the people you work with as collaborators. When they accept the invitation, they can write to the repository.
+    ja: 一緒に作る人は、共同編集者として招待します。相手が招待を受けると、書き込めるようになりますよ。
+    en: Please invite the people you work with as collaborators. When they accept the invitation, they can write to the repository.
   feature-2:
-    ja: ルールセットでは、mainに入れる前に「だれかの承認」や「検査の成功」を必要にできる。
-    en: With a ruleset, you can require "someone's approval" or "passing checks" before a change goes into main.
+    ja: さらにルールセットでは、mainに入れる前に「だれかの承認」や「検査の成功」を必要にできます。
+    en: With a ruleset, you can also require "someone's approval" or "passing checks" before a change goes into main.
   feature-3:
-    ja: 口で約束するだけじゃなくて、GitHubが止めてくれるんだ。
-    en: So it's not just a promise. GitHub stops it for us.
+    ja: へえ、GitHubが止めてくれるんだ。口で約束するだけだと、ぼく、忘れるもんね。
+    en: Oh, so GitHub stops it for us. If it's just a promise, I'd forget it.
   feature-4:
-    ja: 無料のプランでルールセットを使えるのは、公開リポジトリだけ。使えないときは、チームの約束として守ろう。
-    en: On the free plan, rulesets only work with public repositories. If you can't use them, keep the rules as a promise in your team.
+    ja: 頼もしいですよね。ただ、無料のプランでルールセットを使えるのは、公開リポジトリだけです。使えないときは、チームの約束として守りましょう。
+    en: It is a great help. However, on the free plan, rulesets only work with public repositories. If you cannot use them, please keep the rules as a promise in your team.
   practice-1:
-    ja: 今は承認が0、検査は失敗。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
-    en: Now there are 0 approvals, and the check is "failed". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+    ja: 今は承認が0、検査は失敗です。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。
+    en: Now there are 0 approvals, and the check is "failed". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
   practice-2:
-    ja: 承認が足りなくてマージできない。
-    en: I can't merge, because there aren't enough approvals.
+    ja: 承認が足りなくてマージできない、だって。門番みたいだ。
+    en: It says I can't merge, because there aren't enough approvals. It's like a gatekeeper.
   practice-3:
-    ja: 承認の数を「1」に変えよう。
-    en: Change approvals to "1".
+    ja: では、承認の数を「1」に変えてみてください。
+    en: Now please change approvals to "1".
   practice-4:
-    ja: 次は「検査が通っていない」で止まった。
-    en: Now it stopped because the check hasn't passed.
+    ja: えー、今度は「検査が通っていない」で止まった。門番、二人いるの？
+    en: Aww, now it stopped because the check hasn't passed. Are there two gatekeepers?
   practice-5:
-    ja: 検査を「成功」に変えて、もう一度。
-    en: Change the check to "passed", and run it again.
+    ja: はい、二人目もお願いします。検査を「成功」に変えて、もう一度どうぞ。
+    en: Yes, so please satisfy the second one, too. Change the check to "passed", and run it again.
   practice-6:
-    ja: 両方そろって、マージできる！
-    en: With both, I can merge!
+    ja: 両方そろったら、マージできた！ これなら、変な変更は入ってこないね。
+    en: With both, I can merge! Now strange changes have a hard time getting in.
   practice-7:
-    ja: 本物は、招待はSettingsの「Collaborators」、ルールは「Rules」の「Rulesets」で決めるよ。
-    en: For a real repository, invite people under "Collaborators" in Settings, and set the rules under "Rulesets" in "Rules".
+    ja: 本物は、招待はSettingsの「Collaborators」、ルールは「Rules」の「Rulesets」で決めます。検査はActionsで自動にもでき、これがまた楽しく……あ、先へ進みますね。
+    en: For a real repository, invite people under "Collaborators" in Settings, and set the rules under "Rulesets" in "Rules". You can even run the checks automatically with Actions, which is such fun that... oh, let us move on.
   more-1:
-    ja: 一人で作っているときも、承認を1にする？
+    ja: 一人で作ってるときも、承認を1にしといたほうがいい？
     en: Should I require 1 approval when I work alone, too?
   more-2:
-    ja: 自分のPRは自分では承認できないから、進めなくなってしまう。一人なら、まず検査だけを条件にするといいよ。
-    en: You can't approve your own PR, so you'd get stuck. If you work alone, start by requiring only the checks.
+    ja: 自分のPRは自分では承認できないので、進めなくなってしまいます。お一人なら、まず検査だけを条件にするとよいですよ。
+    en: You cannot approve your own PR, so you would get stuck. If you work alone, please start by requiring only the checks.
   more-3:
-    ja: Issueを作り、ブランチを分け、PRを確認してマージする手順は、Git教室で練習できるよ。
-    en: 'You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it.'
+    ja: Issueを作り、ブランチを分け、PRを確認してマージする手順は、Git教室で練習できます。よろしければ、どうぞ。
+    en: "You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it. Please try it if you like."

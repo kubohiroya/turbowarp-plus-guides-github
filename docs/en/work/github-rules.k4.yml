@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move!
+        text: Two of us started working together, and a change nobody had checked went into main. Now the cat doesn't move! It's like finding a mystery spice in the pot.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: Instead of blaming anyone, let's make it harder for mistakes to get in.
+        text: That must have been a surprise. Instead of blaming anyone, let us make it harder for mistakes to get in.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,25 +104,25 @@ scenes:
         styles:
           - pura
         anchor: feature-1
-        text: Invite the people you work with as collaborators. When they accept the invitation, they can write to the repository.
+        text: Please invite the people you work with as collaborators. When they accept the invitation, they can write to the repository.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-2
-        text: With a ruleset, you can require "someone's approval" or "passing checks" before a change goes into main.
+        text: With a ruleset, you can also require "someone's approval" or "passing checks" before a change goes into main.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-3
-        text: So it's not just a promise. GitHub stops it for us.
+        text: Oh, so GitHub stops it for us. If it's just a promise, I'd forget it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-4
-        text: On the free plan, rulesets only work with public repositories. If you can't use them, keep the rules as a promise in your team.
+        text: It is a great help. However, on the free plan, rulesets only work with public repositories. If you cannot use them, please keep the rules as a promise in your team.
         waitFor: advance
     - goto: practice
   practice:
@@ -159,13 +159,13 @@ scenes:
         anchor: practice-1
         point:
           block: puraSend
-        text: Now there are 0 approvals, and the check is "failed". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: Now there are 0 approvals, and the check is "failed". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-2
-        text: I can't merge, because there aren't enough approvals.
+        text: It says I can't merge, because there aren't enough approvals. It's like a gatekeeper.
         waitFor: advance
     - Pura.say:
         styles:
@@ -174,13 +174,13 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Change approvals to "1".
+        text: Now please change approvals to "1".
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: Now it stopped because the check hasn't passed.
+        text: Aww, now it stopped because the check hasn't passed. Are there two gatekeepers?
         waitFor: advance
     - Pura.say:
         styles:
@@ -189,19 +189,19 @@ scenes:
         point:
           block: edit2
           input: VALUE
-        text: Change the check to "passed", and run it again.
+        text: Yes, so please satisfy the second one, too. Change the check to "passed", and run it again.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-6
-        text: With both, I can merge!
+        text: With both, I can merge! Now strange changes have a hard time getting in.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-7
-        text: For a real repository, invite people under "Collaborators" in Settings, and set the rules under "Rulesets" in "Rules".
+        text: For a real repository, invite people under "Collaborators" in Settings, and set the rules under "Rulesets" in "Rules". You can even run the checks automatically with Actions, which is such fun that... oh, let us move on.
         waitFor: advance
     - goto: more
   more:
@@ -242,13 +242,13 @@ scenes:
         styles:
           - pura
         anchor: more-2
-        text: You can't approve your own PR, so you'd get stuck. If you work alone, start by requiring only the checks.
+        text: You cannot approve your own PR, so you would get stuck. If you work alone, please start by requiring only the checks.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-3
-        text: "You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it."
+        text: "You can practice the steps in the Git course: make an issue, make a branch, check the PR, and merge it. Please try it if you like."
         waitFor: advance
 bubbleStyles:
   pura:

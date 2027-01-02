@@ -63,50 +63,50 @@ strings:
   en: Does the number fit the change, and can people who used the last version see what is different?
 lines:
   motivation-1:
-    ja: 「最新版.sb3」と「本当の最新版.sb3」、どっちを渡したっけ？
-    en: '"newest.sb3" and "really newest.sb3"... which one did I give them?'
+    ja: 「最新版.sb3」と「本当の最新版.sb3」、どっちを渡したっけ？ 名前を付けたの、ぼくなんだけど。
+    en: "\"newest.sb3\" and \"really newest.sb3\"... which one did I give them? And I'm the one who named them."
   motivation-2:
-    ja: 番号を付けて、配った版を後から見つけられるようにしよう。
-    en: Use numbers, so you can find the version you shared later.
+    ja: よくあることですよ。番号を付けて、配った版を後から見つけられるようにしましょう。
+    en: It happens a lot. Let us use numbers, so that you can find the version you shared later.
   feature-1:
-    ja: リリースは、タグという目印に、説明と配るファイルを付けたものだよ。
+    ja: リリースは、タグという目印に、説明と配るファイルを付けたものです。
     en: A release is a marker called a tag, with a description and the files to share.
   feature-2:
-    ja: 番号はどう決めるの？
-    en: How do I choose the number?
+    ja: 番号かあ。1、2、3じゃないの？ どう決めるの？
+    en: Numbers, huh. Not just 1, 2, 3? How do I choose them?
   feature-3:
-    ja: よくあるのは「1.2.3」のような三つの数字。左から、前と互換性がない変更、機能の追加、不具合の修正で増やすよ。
-    en: Many projects use three numbers, like "1.2.3". From the left, they go up for a change that breaks what worked before, a new feature, and a bug fix.
+    ja: よくあるのは「1.2.3」のような三つの数字です。左から、前と互換性がない変更、機能の追加、不具合の修正で増やします。この決まりには名前もあって……いえ、次へ。
+    en: Many projects use three numbers, like "1.2.3". From the left, they go up for a change that breaks what worked before, a new feature, and a bug fix. These rules even have a name, and... no, let us go on.
   feature-4:
-    ja: 左の数字を増やしたら、その右は0に戻す。
-    en: When a number goes up, the numbers to its right go back to 0.
+    ja: ちなみに、左の数字を増やしたら、その右は0に戻します。
+    en: By the way, when a number goes up, the numbers to its right go back to 0.
   practice-1:
-    ja: 今は1.2.3。変更の種類は「修正」だよ。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。
-    en: It's 1.2.3 now, and the kind of change is "fix". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+    ja: 今は1.2.3で、変更の種類は「修正」です。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。
+    en: It is 1.2.3 now, and the kind of change is "fix". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
   practice-2:
-    ja: v1.2.4になった。
-    en: It's v1.2.4 now.
+    ja: v1.2.4になった。いちばん右が一つ増えただけだ。
+    en: It's v1.2.4 now. Only the one on the far right went up.
   practice-3:
-    ja: 「機能追加」に変えると、どうなるかな？ 先に予想してね。
-    en: What happens if you change it to "feature"? Make a guess first.
+    ja: 「機能追加」に変えると、どうなるでしょうか？ 先に予想してから、試してみてくださいね。
+    en: What happens if you change it to "feature"? Please make a guess first, and then try it.
   practice-4:
-    ja: v1.3.0！ 最後の数字は0に戻るんだ。
-    en: v1.3.0! The last number goes back to 0.
+    ja: v1.3.0！ 最後の数字は0に戻るんだ。新しい袋を開けたら、また一枚目から、みたいな感じだね。
+    en: v1.3.0! The last number goes back to 0. Open a new bag of cookies, and you start from the first one again.
   practice-5:
-    ja: 最後に「互換性なし」。前のセーブデータが使えなくなるような変更だよ。
-    en: Last, try "breaking". That's a change that makes old save data useless, for example.
+    ja: 最後に「互換性なし」です。前のセーブデータが使えなくなるような変更のことですよ。
+    en: Last, please try "breaking". That is a change that makes old save data useless, for example.
   practice-6:
-    ja: v2.0.0だね。
-    en: It's v2.0.0.
+    ja: v2.0.0だ。右の二つが、いっぺんに0になった！
+    en: It's v2.0.0. The two on the right both went to 0 at once!
   practice-7:
-    ja: 作品がGitHubにつながっていれば、「ファイル」メニューの「リリース…」から準備できるよ。変わったことを書いて、SB3を添えよう。
-    en: If your project is connected to GitHub, you can prepare a release from "Releases…" in the "File" menu. Write what changed, and attach the SB3 file.
+    ja: 作品がGitHubにつながっていれば、「ファイル」メニューの「リリース…」から準備できます。変わったことを書いて、SB3を添えましょう。
+    en: If your project is connected to GitHub, you can prepare a release from "Releases…" in the "File" menu. Please write what changed, and attach the SB3 file.
   more-1:
-    ja: リリースした後で間違いを見つけたら、ファイルだけ差し替える？
-    en: If I find a mistake after the release, can I just swap the file?
+    ja: リリースした後で間違いを見つけたら？ ファイルだけこっそり差し替えれば、楽じゃない？
+    en: What if I find a mistake after the release? Wouldn't it be easier to quietly swap the file?
   more-2:
-    ja: 同じ番号で中身が違うと、また迷ってしまう。直して、新しい番号で出そう。
-    en: If the same number can mean different files, people get confused again. Fix it, and release it with a new number.
+    ja: 同じ番号で中身が違うと、また迷ってしまいます。直して、新しい番号で出しましょう。
+    en: If the same number can mean different files, people get confused again. Please fix it, and release it with a new number.
   more-3:
-    ja: 公開する前に、添えるファイルを開き直して、最初から遊べるかも確かめてね。
-    en: Before you publish, also open the attached file again and check that you can play it from the start.
+    ja: 公開する前に、添えるファイルを開き直して、最初から遊べるかも確かめてくださいね。
+    en: Before you publish, please also open the attached file again and check that you can play it from the start.

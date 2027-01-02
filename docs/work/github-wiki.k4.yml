@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "READMEに全ステージの攻略を書いたら、遊び方が見つからなくなった。"
+        text: "READMEに全ステージの攻略を書いたら、遊び方が見つからなくなった。がんばって書いたのに……。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "入り口の説明と、詳しい資料を分けよう。"
+        text: "力作だったのですね。では、入り口の説明と、詳しい資料を分けましょう。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,22 +46,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "Wikiには、長い説明を何ページにも分けて置けるよ。攻略、キャラクターの設定、作り方の記録に向いている。"
+        text: "Wikiには、長い説明を何ページにも分けて置けます。攻略、キャラクターの設定、作り方の記録に向いていますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: "Issueに書くのとは違う？"
+        text: "書くとこ、いっぱいあるなあ。Issueに書くのとは違うの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: "Issueは、直したいことや、やることを一つずつ話し合って、終わったら閉じる場所。Wikiは読み返す資料だよ。"
+        text: "Issueは、直したいことや、やることを一つずつ話し合って、終わったら閉じる場所です。Wikiは、読み返すための資料ですよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-4
-        text: "無料のプランでWikiを使えるのは、公開リポジトリだけだよ。"
+        text: "念のため、無料のプランでWikiを使えるのは、公開リポジトリだけです。"
         waitFor: advance
     - goto: practice
   practice:
@@ -74,39 +74,39 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: puraSend}
-        text: "まず「最初の説明」の置き場所を見てみよう。「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "まず「最初の説明」の置き場所を見てみましょう。「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
-        text: "READMEだね。"
+        text: "READMEだね。お店の入り口にあるメニューの看板ってことか。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: edit, input: VALUE}
-        text: "「長い攻略資料」に変えると？"
+        text: "「長い攻略資料」に変えると、どうなるでしょうか？ 試してみてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "Wikiになった。"
+        text: "Wikiになった。ぼくの力作は、こっちに引っ越しだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
         point: {block: edit, input: VALUE}
-        text: "「直したい不具合」も試そう。"
+        text: "ついでに、「直したい不具合」も試してみましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-6
-        text: "これはIssue！"
+        text: "これはIssue！ 直したら閉じちゃうやつだもんね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-7
-        text: "本物は、リポジトリの「Wiki」タブから最初のページを作るよ。タブがなければ、Settingsで有効になっているか確かめて。"
+        text: "本物は、リポジトリの「Wiki」タブから最初のページを作ります。タブがなければ、Settingsで有効になっているか確かめてください。"
         waitFor: advance
     - goto: more
   more:
@@ -118,17 +118,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: more-1
-        text: "Wikiはだれでも書き換えられるの？"
+        text: "ねえ、Wikiってだれでも書き換えられるの？ 攻略にうそを書かれたら困るんだけど。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-2
-        text: "はじめは、リポジトリに書き込める人だけ。公開リポジトリでは、だれでも編集できる設定にも変えられるよ。"
+        text: "はじめは、リポジトリに書き込める人だけです。公開リポジトリでは、だれでも編集できる設定にも変えられます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-3
-        text: "Wikiの履歴は、作品とは別に残る。作品の版と必ずそろえたい説明は、リポジトリの中に置こう。"
+        text: "Wikiの履歴は、作品とは別に残ります。実はWikiもGitのリポジトリで……こほん。作品の版と必ずそろえたい説明は、リポジトリの中に置きましょう。"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}

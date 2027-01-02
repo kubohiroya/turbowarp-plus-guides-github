@@ -19,10 +19,10 @@
   "artifacts": [
     {
       "filename": "github-repository-4.0.sb3",
-      "bytes": 83182,
-      "sha256": "0f5ffbf8d35ca14528bfbf31fd39c7a6565eb8c1f80bd9279ff96d0dabfea02e",
+      "bytes": 83531,
+      "sha256": "78a842ec3568a804f3d6193846c827d674e59758a3d3eeeb6b2811b3fb4cbadd",
       "source": "docs/en/work/github-repository.k4.yml",
-      "sourceSha256": "361b53c66d850b84cdc466ca061abaa0b0f2aaebed6a8088985d56eba9b6cbd3",
+      "sourceSha256": "8e1bc4aecbcecc49a46b13212a3b19a72d7cf6bda6158fd49db1df2bed8fa3d3",
       "sections": 4,
       "speeches": 16,
       "targets": [
@@ -36,10 +36,10 @@
     },
     {
       "filename": "github-readme-4.0.sb3",
-      "bytes": 82818,
-      "sha256": "aeffec0dba84cd316fae24da48e023f97ab772d87ab96156132899c89fd9621a",
+      "bytes": 83230,
+      "sha256": "3370ad58fecf06e43b52e7c5046982ddea44482aee6b5659b0bacc27b6454ba0",
       "source": "docs/en/work/github-readme.k4.yml",
-      "sourceSha256": "83e65c3df54521fc23a8f37de75399007430fcd19edb2e644612e3603ddcae31",
+      "sourceSha256": "0a54f2519cb518f8eeb5fb8603582ddf3ff9d816654279b99880875d244952ca",
       "sections": 4,
       "speeches": 14,
       "targets": [
@@ -53,10 +53,10 @@
     },
     {
       "filename": "github-license-4.0.sb3",
-      "bytes": 83056,
-      "sha256": "c6dd5927170319eb5d4ed88846dee73f390c320912d1e1d6e027fb15a76fd931",
+      "bytes": 83498,
+      "sha256": "6ea4bbf793837356be286c458f81561b8bd5a1289a3a6f6915cf2ee276d895bf",
       "source": "docs/en/work/github-license.k4.yml",
-      "sourceSha256": "5511956a9582b5316d4c57b577a81e9bb4ba93f793dd6318f0e27d003b661628",
+      "sourceSha256": "9949dd951aac323aaf9d3d747a69b24a5557d560dec2756b406495a0d421a65a",
       "sections": 4,
       "speeches": 16,
       "targets": [
@@ -70,10 +70,10 @@
     },
     {
       "filename": "github-template-4.0.sb3",
-      "bytes": 82490,
-      "sha256": "900f55d7a7b543eddfc674b5caa92fcfcddbe0f2bfb0d83d32d9b4369b0b195a",
+      "bytes": 82861,
+      "sha256": "527594ea5bedfe50e6f9df42c9869d4e3acb832a5aceb57fce3b3a2244a3767f",
       "source": "docs/en/work/github-template.k4.yml",
-      "sourceSha256": "fa7c61af935a156234a2c4412d76158da3f1298697b3a85a4e7a7f4599a43cee",
+      "sourceSha256": "5d7239c684dfb8b17987f2e47c571fbe61417b46647753db05e2e9ae978eec03",
       "sections": 4,
       "speeches": 14,
       "targets": [
@@ -87,10 +87,10 @@
     },
     {
       "filename": "github-release-4.0.sb3",
-      "bytes": 83359,
-      "sha256": "7467b92c5d0dbf7faf1e36e81e885bb4c09268e04b3cdc3f904656ad5e137cd7",
+      "bytes": 83786,
+      "sha256": "e9c37ca100f72edefc56099fa2ed9149193810782df7b0a4fc9903193d295af7",
       "source": "docs/en/work/github-release.k4.yml",
-      "sourceSha256": "518f86fe20bcfc56bbaaec57f83e44d7018bfa7b789ced0643727fdeba041c70",
+      "sourceSha256": "8ca605edaf48c8f1296356b0ebca84a11e819f2d5ead896d1d9a6a4fe96a2a18",
       "sections": 4,
       "speeches": 16,
       "targets": [
@@ -104,10 +104,10 @@
     },
     {
       "filename": "github-pages-4.0.sb3",
-      "bytes": 82827,
-      "sha256": "258e5d49b7d0fca2f32cdb22362eec8c42770b24f644dca0b679f7df5dc1f9c7",
+      "bytes": 83296,
+      "sha256": "f5ae70df78cd1fc8bf6e276cd145ae0aa044a4e373a4717ddc386cd26e95181d",
       "source": "docs/en/work/github-pages.k4.yml",
-      "sourceSha256": "c44d2f772e23ddc74a2614bcc544d8624a90f54f233bbd4f85f50dcff0f93f24",
+      "sourceSha256": "e1c2e1396955530fab306acf64c969d78efc6eaab6b7386840993a3216b27df7",
       "sections": 4,
       "speeches": 16,
       "targets": [
@@ -121,10 +121,10 @@
     },
     {
       "filename": "github-wiki-4.0.sb3",
-      "bytes": 82871,
-      "sha256": "bf79b68957cd3c8756bc30146b0e803382bb06003932089000c9a17e1a35a7f7",
+      "bytes": 83330,
+      "sha256": "0ddf539fd7b9d7029732229a4cb008a07b5fac67bdb1e1962556080f21388c82",
       "source": "docs/en/work/github-wiki.k4.yml",
-      "sourceSha256": "da3702d4a9d60682fc8dc36a473bd8701ac3c2890ffec5fdb5dd5c2d1bef2081",
+      "sourceSha256": "66cd470e0c99c0040a23612a9636de219421ce3c0d16469bc9b111896ad4ebe4",
       "sections": 4,
       "speeches": 16,
       "targets": [
@@ -138,10 +138,10 @@
     },
     {
       "filename": "github-rules-4.0.sb3",
-      "bytes": 83004,
-      "sha256": "215448ab43dce2241f4a8cabe7a2da3c527291bf067ccd38ed268739a485d041",
+      "bytes": 83531,
+      "sha256": "5848e45c0a0c822f33c755fdb82746e2f556c73730f7bd40d31236a598473c05",
       "source": "docs/en/work/github-rules.k4.yml",
-      "sourceSha256": "bb990ae216f6bd67f81efaea5c1652992500e84094fd07eec4c158245561d64a",
+      "sourceSha256": "d2934d77a60c861716c6d348c88955f2cb950d1f8a03cbbe29e88cd2209d80f1",
       "sections": 4,
       "speeches": 16,
       "targets": [
@@ -155,10 +155,10 @@
     },
     {
       "filename": "github-ssh-4.0.sb3",
-      "bytes": 82920,
-      "sha256": "12ba6b1557d7bd08f57198b28376733aa1b077457430631d099fac6f3d1abbe5",
+      "bytes": 83307,
+      "sha256": "fce76fa031706b54fcc3f9874dfdd2088fb9a27e08488002adc67abb3bcd2431",
       "source": "docs/en/work/github-ssh.k4.yml",
-      "sourceSha256": "ba0758178e42e859e6f811dad1ae02e60df4627a8e701eaed31025c7e8b7d778",
+      "sourceSha256": "5be4a0257ea8afabda9386f5467da8d06311c13789af67301942062e556abe1b",
       "sections": 4,
       "speeches": 15,
       "targets": [
@@ -172,10 +172,10 @@
     },
     {
       "filename": "github-education-4.0.sb3",
-      "bytes": 83107,
-      "sha256": "ced55b5b7f5cd79b0c3106a67ee87b991cc4b53569ac96a93ac5d5079f48af0c",
+      "bytes": 83488,
+      "sha256": "2966f1baacba76dc4841da27b166442536e53b218b492a5d2abb738d91f71092",
       "source": "docs/en/work/github-education.k4.yml",
-      "sourceSha256": "8812978bffc227e0bb6e0cc38b4b9bbcc51cd7e5183a19bddb04fb721e280f2c",
+      "sourceSha256": "d9c54fdd6b019725372c7f51bf924d449330544f4695423640aa19784cfab393",
       "sections": 4,
       "speeches": 15,
       "targets": [

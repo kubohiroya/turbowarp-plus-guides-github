@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: I heard that students get more tools. Can any student use them right away?
+        text: I heard that students get more tools. Is it like free large servings at the school cafeteria? Can any student use them right away?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: You have to apply, and GitHub checks your application. Let's look at the conditions first.
+        text: It is a nice benefit, but you have to apply, and GitHub checks your application. Let us look at the conditions first.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,19 +110,19 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: How do I show that I'm a student?
+        text: How do I show that I'm a student? Can't I just say "I really am one"?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: With a dated student ID, a class schedule, a transcript or an enrollment letter, for example. You may also need a school email address.
+        text: "You show it with a document: a dated student ID, a class schedule, a transcript or an enrollment letter, for example. You may also need a school email address."
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-4
-        text: If you're not sure that your course counts, for example in junior high school, check the official page with a teacher or your family.
+        text: If you are not sure that your course counts, for example in junior high school, please check the official page with a teacher or your family.
         waitFor: advance
     - goto: practice
   practice:
@@ -159,13 +159,13 @@ scenes:
         anchor: practice-1
         point:
           block: puraSend
-        text: The person in this practice is 15 and a student. But the proof is "not yet". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: The person in this practice is 15 and a student. But the proof is "not yet". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-2
-        text: It says to prepare a document that shows you're a student.
+        text: It says to prepare a document that shows you're a student. So just saying it really isn't enough.
         waitFor: advance
     - Pura.say:
         styles:
@@ -174,19 +174,19 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Change the proof to "ready", and run it again.
+        text: Now please change the proof to "ready", and run it again.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: It's ready to apply!
+        text: It's ready to apply! One document makes that much difference.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-5
-        text: For a real application, choose "Start an application" in the "Education benefits" settings on GitHub. Fill in what's needed, and send it with "Submit application".
+        text: For a real application, please choose "Start an application" in the "Education benefits" settings on GitHub. Fill in what is needed, and send it with "Submit application".
         waitFor: advance
     - goto: more
   more:
@@ -221,25 +221,25 @@ scenes:
         styles:
           - pura
         anchor: more-1
-        text: A student ID shows your name, your photo and a number. Talk to your family or a teacher before you apply, and send it only through GitHub's application page.
+        text: A student ID shows your name, your photo and a number. Please talk to your family or a teacher before you apply, and send it only through GitHub's application page.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: more-2
-        text: So I mustn't put it in an issue or a chat. What if it's not accepted?
+        text: I'll never put it in an issue or a chat. So what do I do if it's not accepted?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-3
-        text: Read the reason, fix the document or the school email address, and apply again. The conditions and benefits change, so look at the latest official page.
+        text: Please read the reason, fix the document or the school email address, and apply again. The conditions and benefits change, so please look at the latest official page to be safe.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: more-4
-        text: Even without the benefits, I can start most of what we tried in this course for free.
+        text: But hey, even without the benefits, I can start most of what we tried in this course for free. So why wait? Let's start!
         waitFor: advance
 bubbleStyles:
   pura:

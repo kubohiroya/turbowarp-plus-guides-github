@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: Every time I start a project, I have to prepare folders, a README and a LICENSE. It's a lot of work.
+        text: Every time I start a project, I have to prepare folders, a README and a LICENSE. What a pain! I'm tired before I even begin.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: If you prepare the same things each time, make a template.
+        text: If you prepare the same things each time, let us make a template. It will be much easier from then on.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,13 +110,13 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: Is that different from a fork?
+        text: It's a cookie cutter! But is that different from a fork?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: A fork keeps all of the original history. It's useful when you want to suggest changes to the original project. A template is for starting a new project.
+        text: A fork keeps all of the original history, so it is useful when you want to suggest changes to the original project. A template is for starting a new project.
         waitFor: advance
     - goto: practice
   practice:
@@ -153,13 +153,13 @@ scenes:
         anchor: practice-1
         point:
           block: puraSend
-        text: First, try it as it is, with "fork". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: First, let us try it as it is, with "fork". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-2
-        text: It keeps all of the original history.
+        text: It keeps all of the original history. Even the old changes came along!
         waitFor: advance
     - Pura.say:
         styles:
@@ -168,25 +168,25 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Change the way to start to "template", and compare.
+        text: Even the commit IDs are the same as in the original. An ID is calculated from the contents, so... oh, next, please change the way to start to "template", and compare.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: It started with one commit. It's like a brand-new project!
+        text: It started with one commit. It's like a brand-new project! And all the preparing is already done.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-5
-        text: For a real one, open the page of the template, click "Use this template", and choose "Create a new repository".
+        text: For a real one, please open the page of the template, click "Use this template", and choose "Create a new repository".
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-6
-        text: To make your own repository a template, check "Template repository" in Settings.
+        text: To make your own repository a template, please check "Template repository" in Settings.
         waitFor: advance
     - goto: more
   more:
@@ -221,19 +221,19 @@ scenes:
         styles:
           - moko
         anchor: more-1
-        text: Once I have it, can I start making things right away?
+        text: Okay, got it! Can I start making things right away? I want to get to the icing.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-2
-        text: First, change the project name, the README and the author's name in LICENSE to match your project. Otherwise the explanation of another project stays in yours.
+        text: First, please change the project name, the README and the author's name in LICENSE to match your project. Otherwise the explanation of another project stays in yours.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-3
-        text: "Remember this too: if you change the template later, the repositories you already made from it don't change by themselves."
+        text: "Please remember this, too: if you change the template later, the repositories you already made from it do not change by themselves."
         waitFor: advance
 bubbleStyles:
   pura:

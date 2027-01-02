@@ -63,13 +63,13 @@ scenes:
         styles:
           - moko
         anchor: motivation-1
-        text: I found a game that's public. I can swap the cat for a dog and share it, right?
+        text: I found a game that's public. Making one from scratch is a pain, so I can swap the cat for a dog and share it, right?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: motivation-2
-        text: Being able to see it doesn't mean you may change it and share it. Let's look for a license.
+        text: Just a moment, please. Being able to see it does not mean you may change it and share it. Let us look for a license.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,25 +104,25 @@ scenes:
         styles:
           - pura
         anchor: feature-1
-        text: "A license is the author's conditions: \"You may use it like this.\" It's usually in a file called \"LICENSE\"."
+        text: "A license is the author's conditions: \"You may use it like this.\" It is usually in a file called \"LICENSE\"."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-2
-        text: What if there isn't one?
+        text: Hmm. And what if there isn't one? Can I do whatever I like?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: You can still view it on GitHub and fork it. But if you want to share a changed version, ask the author for permission.
+        text: No. You can still view it on GitHub and fork it. But if you want to share a changed version, please ask the author for permission.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-4
-        text: For programs, MIT and MPL-2.0 are common. For pictures and sounds, people often use Creative Commons.
+        text: For programs, MIT and MPL-2.0 are common. By the way, for pictures and sounds, people often use Creative Commons.
         waitFor: advance
     - goto: practice
   practice:
@@ -159,13 +159,13 @@ scenes:
         anchor: practice-1
         point:
           block: puraSend
-        text: First, try it as it is, with "none". Click "broadcast Start practice". To see the result, switch to "Variables" at the top.
+        text: First, let us try it as it is, with "none". Please click "broadcast Start practice". To see the result, switch to "Variables" at the top.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-2
-        text: So I need the author's permission before I share it.
+        text: It says I need the author's permission before I share it. Like a pudding in the fridge. I can see it, but it's somebody's.
         waitFor: advance
     - Pura.say:
         styles:
@@ -174,13 +174,13 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Change the license to "MIT", and run it again.
+        text: Now please change the license to "MIT", and run it again.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-4
-        text: If I keep the copyright notice and the license text, I can change it and share it.
+        text: Oh, now I can share it! If I keep the copyright notice and the license text, I can change it, too.
         waitFor: advance
     - Pura.say:
         styles:
@@ -189,19 +189,19 @@ scenes:
         point:
           block: edit
           input: VALUE
-        text: Try "MPL-2.0" too.
+        text: Please try "MPL-2.0", too. Its conditions apply file by file, which is a clever design, and... yes, let us run it first.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-6
-        text: When I share it, I also publish the source of the files I changed, under the same license.
+        text: When I share it, I also publish the source of the files I changed, under the same license. That's one more thing to do than with MIT.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-7
-        text: For a real project, put the full text of the license you chose in a file called LICENSE. This practice shows only some of the conditions, so read the license itself or a guide before you choose.
+        text: For a real project, please put the full text of the license you chose in a file called LICENSE. This practice shows only some of the conditions, so please read the license itself or a guide before you choose.
         waitFor: advance
     - goto: more
   more:
@@ -236,19 +236,19 @@ scenes:
         styles:
           - moko
         anchor: more-1
-        text: Can I put MIT on a picture my friend drew?
+        text: So can I put MIT on a picture my friend drew, too?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-2
-        text: The person who drew it decides that. Ask your friend, and write the author and the conditions in the README. The same goes for any material you borrowed.
+        text: The person who drew it decides that. Please ask your friend, and write the author and the conditions in the README. The same goes for any material you borrowed.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: more-3
-        text: If you're not sure, ask a teacher or your family before you make it public.
+        text: If you are not sure, please ask a teacher or your family before you make it public.
         waitFor: advance
 bubbleStyles:
   pura:

@@ -29,12 +29,12 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: motivation-1
-        text: "リポジトリは見てもらえたけど、「これ、どうやって遊ぶの？」って聞かれた。"
+        text: "リポジトリは見てもらえたのに、「これ、どうやって遊ぶの？」って聞かれた。見れば分かると思ったのになあ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: motivation-2
-        text: "ファイルが並んでいるだけだと、何の作品か分からないもんね。入り口に説明を置こう。"
+        text: "ファイルが並んでいるだけだと、何の作品か分かりませんものね。入り口に説明を置きましょう。"
         waitFor: advance
     - goto: feature
   feature:
@@ -46,22 +46,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: "README.mdという名前のファイルを置くと、リポジトリを開いたときに中身が表示されるよ。"
+        text: "README.mdという名前のファイルを置くと、リポジトリを開いたときに中身が表示されるんですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: "「.md」って何？"
+        text: "その「.md」って何？ メロンパン・デラックス？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: "Markdownという書き方のしるしだよ。行の先頭に「# 」を付けると見出し、「- 」を付けると箇条書きになる。"
+        text: "残念ながら、Markdownという書き方のしるしです。行の先頭に「# 」を付けると見出し、「- 」を付けると箇条書きになります。2004年に生まれて……あ、続けますね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-4
-        text: "まずは三つ。作品名、遊び方、作者と素材。これで初めての人も困りにくい。"
+        text: "まずは三つ書きましょう。作品名、遊び方、作者と素材です。これで初めての人も困りにくくなります。"
         waitFor: advance
     - goto: practice
   practice:
@@ -74,29 +74,29 @@ scenes:
         styles: [pura]
         anchor: practice-1
         point: {block: edit, input: VALUE}
-        text: "実習のREADMEには、まだ作品名しかない。2行目を「遊び方」に変えよう。"
+        text: "実習のREADMEには、まだ作品名しかありません。2行目を「遊び方」に変えてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-2
         point: {block: edit2, input: VALUE}
-        text: "3行目は「作者と素材」だね。"
+        text: "変えた！ 3行目は……さっきの三つの残りだから、「作者と素材」だね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-3
         point: {block: puraSend}
-        text: "できたら、「実習スタートを送る」をクリックしてね。上の「変数」に切り替えると、結果を確かめられるよ。"
+        text: "そのとおりです。できたら、「実習スタートを送る」をクリックしてください。上の「変数」に切り替えると、結果を確かめられますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-4
-        text: "足りない数が0になって、「はじめての人にも伝わる」になった！"
+        text: "足りない数が0になって、「はじめての人にも伝わる」だって！ 三つ書くだけでいいなら、ぼくにもできる。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-5
-        text: "本物のREADMEは、作品のフォルダーに置いてコミットし、GitHubに送るよ。GitHubの画面で直接書いたときは、手元にも取り込んでね。"
+        text: "本物のREADMEは、作品のフォルダーに置いてコミットし、GitHubに送ってください。念のため、GitHubの画面で直接書いたときは、手元にも取り込んでくださいね。"
         waitFor: advance
     - goto: more
   more:
@@ -108,17 +108,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: more-1
-        text: "操作を変えたら、READMEはどうするの？"
+        text: "あとで操作を変えたら、READMEはどうするの？ そのままじゃダメ？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: more-2
-        text: "作品と一緒に直そう。古い説明は、説明がないより困ることもあるからね。"
+        text: "作品と一緒に直しましょう。古い説明は、説明がないより困ることもありますから。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: more-3
-        text: "矢印キーからスペースキーに変えたから、遊び方もすぐ直すよ。"
+        text: "賞味期限切れの説明書か……。矢印キーからスペースキーに変えたとこだから、遊び方もすぐ直す！"
         waitFor: advance
 bubbleStyles:
   pura: {fillColor: "#cfe2ff"}
